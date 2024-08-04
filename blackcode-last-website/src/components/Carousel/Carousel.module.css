@@ -8,8 +8,6 @@
   justify-content: space-around;
   scrollbar-color: transparent transparent;
   user-select: none;
-  position: relative; /* Create a stacking context */
-  z-index: 2;
 }
 
 .carousel::-webkit-scrollbar {
