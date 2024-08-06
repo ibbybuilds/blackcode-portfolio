@@ -18,8 +18,11 @@ export const Hero = () => {
           ></video>
           <svg className={styles.svg}>
             <clipPath id="text-overlay" className={styles.clip}>
-              <text x={0} y={"-160px"} dy={"1.58em"}>
-                OCEAN
+              <text x={"100px"} y={"-80px"} dy={"1.28em"}>
+                GLOBAL{" "}
+                <tspan x={0} dy="1.28em">
+                  PRESENCE
+                </tspan>
               </text>
             </clipPath>
           </svg>

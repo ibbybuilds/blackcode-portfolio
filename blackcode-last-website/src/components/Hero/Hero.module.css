@@ -33,11 +33,13 @@
 }
 
 video {
-  width: 100%;
+  transform: translateY(-100px);
+  width: 160%;
   height: auto;
 }
 
 .clipped-video {
+  border: 1px solid rgb(234, 255, 0);
   -webkit-clip-path: url("#text-overlay");
   clip-path: url("#text-overlay");
 }
@@ -53,7 +55,7 @@ video {
 .svg text {
   font-family: sans-serif;
   font-weight: bold;
-  font-size: 16vw;
+  font-size: 12vw;
 }
 
 .clip {
