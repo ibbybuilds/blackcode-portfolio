@@ -21,7 +21,7 @@
   overflow: hidden;
   background-image: url("/row-1-column-1.jpg");
   background-size: cover;
-  background-position: center center;
+  background-position: bottom center;
   background-repeat: no-repeat;
 }
 
@@ -63,6 +63,14 @@ video {
 }
 
 /* VIDEO STYLES FINISH HERE */
+
+.section:nth-child(4) {
+  overflow: hidden;
+  background-image: url("/row-2-column-1.jpg");
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+}
 
 .section:nth-child(6) {
   background-color: yellowgreen;
