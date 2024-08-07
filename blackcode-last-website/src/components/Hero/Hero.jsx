@@ -1,6 +1,6 @@
 import { Carousel } from "../Carousel/Carousel";
 import styles from "./Hero.module.css";
-import lettersVideo from "/temporary-background.mp4";
+import lettersVideo from "/back-video-letters.mp4";
 
 export const Hero = () => {
   return (
@@ -18,9 +18,14 @@ export const Hero = () => {
           ></video>
           <svg className={styles.svg}>
             <clipPath id="text-overlay" className={styles.clip}>
-              <text x={"100px"} y={"-80px"} dy={"1.28em"}>
-                GLOBAL{" "}
-                <tspan x={0} dy="1.28em">
+              <text
+                x="50%"
+                y="40%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+              >
+                GLOBAL
+                <tspan x="50%" dy="1.2em">
                   PRESENCE
                 </tspan>
               </text>
