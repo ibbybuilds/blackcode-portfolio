@@ -121,7 +121,43 @@ export const Hero = () => {
           </svg>
         </div>
       </div>
-      <div className={`${styles.section} ${styles.sticky}`}>Sticky 2</div>
+      {/* <div className={`${styles.section} ${styles.sticky}`}>Sticky 2</div> */}
+      <div
+        className={`${styles.section} ${styles.sticky} ${styles["blackcode-section-3"]}`}
+      >
+        <div className={styles.gridContainer}>
+          <div className={styles.gridCell}>
+            <p className={styles.cityName}>Renens</p>
+            <p className={styles.countryName}>Switzerland</p>
+            <span className={styles.timeDisplay}>14:40:12</span>
+          </div>
+          <div className={styles.gridCell}>
+            <p className={styles.cityName}>Novi Sad</p>
+            <p className={styles.countryName}>Serbia</p>
+            <span className={styles.timeDisplay}>19:40:12</span>
+          </div>
+          <div className={styles.gridCell}>
+            <p className={styles.cityName}>Dhaka</p>
+            <p className={styles.countryName}>Bangladesh</p>
+            <span className={styles.timeDisplay}>03:40:12</span>
+          </div>
+          <div className={styles.gridCell}>
+            <p className={styles.cityName}>Jakarta</p>
+            <p className={styles.countryName}>Indonesia</p>
+            <span className={styles.timeDisplay}>05:40:12</span>
+          </div>
+          <div className={styles.gridCell}>
+            <p className={styles.cityName}>Warsaw</p>
+            <p className={styles.countryName}>Poland</p>
+            <span className={styles.timeDisplay}>20:40:12</span>
+          </div>
+          <div className={styles.gridCell}>
+            <p className={styles.cityName}>Neuchatel</p>
+            <p className={styles.countryName}>Switzerland</p>
+            <span className={styles.timeDisplay}>22:40:12</span>
+          </div>
+        </div>
+      </div>
       <div className={styles.section}>Section 3</div>
       <div className={`${styles.section} ${styles.sticky}`}>
         <Carousel />
