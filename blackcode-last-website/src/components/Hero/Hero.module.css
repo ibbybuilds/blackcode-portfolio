@@ -118,7 +118,7 @@
   margin-bottom: 40px;
 }
 
-/* LETTERS VIDEO STYLES */
+/* GLOBAL PRESENCE SECTION STYLES */
 
 .section:nth-child(3) {
   overflow: hidden;
@@ -142,9 +142,9 @@ video {
   height: 100%;
 }
 
-.clipped-video {
-  -webkit-clip-path: url("#text-overlay");
-  clip-path: url("#text-overlay");
+.clipped-video-global {
+  -webkit-clip-path: url("#text-overlay-global");
+  clip-path: url("#text-overlay-global");
 }
 
 .svg {
@@ -165,7 +165,7 @@ video {
   font-size: 10vw;
 }
 
-/* COUNTRIES PRESENCE STYLES */
+/* COUNTRIES PRESENCE SECTION STYLES */
 
 .blackcode-section-3 {
   color: white;
@@ -198,6 +198,31 @@ video {
 }
 .countryName {
   margin-top: 0;
+}
+
+/* PREMIUM CLIENTS SECTION STYLES */
+
+.section:nth-child(5) {
+  overflow: hidden;
+  background-image: url("/row-1-column-1.jpg");
+  background-size: cover;
+  background-position: bottom center;
+  background-repeat: no-repeat;
+}
+
+.clipped-video-premium {
+  -webkit-clip-path: url("#text-overlay-premium");
+  clip-path: url("#text-overlay-premium");
+}
+
+/* BRANDS CAROUSEL SECTION STYLES */
+
+.section:nth-child(6) {
+  overflow: hidden;
+  background-image: url("/row-2-column-1.jpg");
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
 }
 
 /* OTHER STYLES */

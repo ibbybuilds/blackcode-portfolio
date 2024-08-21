@@ -73,7 +73,6 @@ export const Hero = () => {
           muted
           className={styles.backgroundVideo}
         ></video>
-
         <div className={styles.contentWrapper}>
           <div className={styles.leftSection}>
             <h2 className={styles.title}>SWISS BOUTIQUE AGENCY</h2>
@@ -102,10 +101,10 @@ export const Hero = () => {
             autoPlay
             muted
             loop
-            className={styles["clipped-video"]}
+            className={styles["clipped-video-global"]}
           ></video>
           <svg className={styles.svg}>
-            <clipPath id="text-overlay" className={styles.clip}>
+            <clipPath id="text-overlay-global" className={styles.clip}>
               <text
                 x="50%"
                 y="40%"
@@ -121,7 +120,6 @@ export const Hero = () => {
           </svg>
         </div>
       </div>
-      {/* <div className={`${styles.section} ${styles.sticky}`}>Sticky 2</div> */}
       <div
         className={`${styles.section} ${styles.sticky} ${styles["blackcode-section-3"]}`}
       >
@@ -158,7 +156,32 @@ export const Hero = () => {
           </div>
         </div>
       </div>
-      <div className={styles.section}>Section 3</div>
+      <div className={styles.section}>
+        <div className={styles.wrapper}>
+          <video
+            src={lettersVideo}
+            autoPlay
+            muted
+            loop
+            className={styles["clipped-video-premium"]}
+          ></video>
+          <svg className={styles.svg}>
+            <clipPath id="text-overlay-premium" className={styles.clip}>
+              <text
+                x="50%"
+                y="40%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+              >
+                PREMIUM
+                <tspan x="50%" dy="1.2em">
+                  CLIENTS
+                </tspan>
+              </text>
+            </clipPath>
+          </svg>
+        </div>
+      </div>
       <div className={`${styles.section} ${styles.sticky}`}>
         <Carousel />
       </div>
