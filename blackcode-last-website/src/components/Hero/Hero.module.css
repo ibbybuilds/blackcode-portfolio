@@ -217,6 +217,11 @@ video {
 
 /* BRANDS CAROUSEL SECTION STYLES */
 
+.brands-carousel-section {
+  display: flex;
+  flex-direction: column;
+}
+
 .section:nth-child(6) {
   overflow: hidden;
   background-image: url("/row-2-column-1.jpg");

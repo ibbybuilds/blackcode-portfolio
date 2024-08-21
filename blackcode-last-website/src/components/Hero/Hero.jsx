@@ -182,7 +182,10 @@ export const Hero = () => {
           </svg>
         </div>
       </div>
-      <div className={`${styles.section} ${styles.sticky}`}>
+      <div
+        className={`${styles.section} ${styles.sticky} ${styles["brands-carousel-section"]}`}
+      >
+        <Carousel />
         <Carousel />
       </div>
       <div className={`${styles.section} ${styles.sticky}`}>Sticky 4</div>
