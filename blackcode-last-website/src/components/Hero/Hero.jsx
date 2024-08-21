@@ -62,7 +62,39 @@ export const Hero = () => {
           </a>
         </div>
       </div>
-      <div className={`${styles.section} ${styles.sticky}`}>Sticky 1</div>
+      {/* <div className={`${styles.section} ${styles.sticky}`}>Sticky 1</div> */}
+      <div
+        className={`${styles.section} ${styles.sticky} ${styles["blackcode-section-2"]}`}
+      >
+        <video
+          src={placeholderBgVideo}
+          autoPlay
+          loop
+          muted
+          className={styles.backgroundVideo}
+        ></video>
+
+        <div className={styles.contentWrapper}>
+          <div className={styles.leftSection}>
+            <h2 className={styles.title}>SWISS BOUTIQUE AGENCY</h2>
+          </div>
+          <div className={styles.rightSection}>
+            <p>
+              First paragraph of text goes here. This paragraph should describe
+              some aspect of your Swiss boutique agency. Make sure to highlight
+              what makes your agency unique and appealing to potential clients.
+              What makes your agency unique and appealing to potential clients
+              appealing to potential clients.
+            </p>
+            <p>
+              Second paragraph continues here. Use this space to further
+              elaborate on your agencys strengths, services, or philosophy. This
+              two-paragraph format allows you to provide a concise yet
+              informative introduction to your agency.
+            </p>
+          </div>
+        </div>
+      </div>
       <div className={styles.section}>
         <div className={styles.wrapper}>
           <video
