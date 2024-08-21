@@ -5,6 +5,7 @@
 }
 
 .section {
+  position: relative;
   width: 100%;
   height: 100vh;
   background-color: rgb(200, 91, 91);
@@ -13,6 +14,56 @@
   align-items: center;
   font-size: 2rem;
   color: rgb(0, 0, 0);
+}
+
+/* BLACKCODE SECTION STYLES */
+
+.blackcode-section {
+  flex-direction: column;
+}
+
+.backgroundVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.brandName {
+  font-size: 7rem;
+  color: white;
+}
+
+.socialIcons {
+  position: absolute;
+  bottom: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  margin: 2rem;
+}
+
+.socialIcons a {
+  color: white;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.socialIcons a:hover {
+  color: #ddd;
 }
 
 /* VIDEO STYLES */
