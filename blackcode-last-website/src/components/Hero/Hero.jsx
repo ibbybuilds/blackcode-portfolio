@@ -8,6 +8,13 @@ import {
   FaWhatsapp,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
+import { FaReact } from "react-icons/fa";
+import {
+  SiThreedotjs,
+  SiUnrealengine,
+  SiTensorflow,
+  SiUnity,
+} from "react-icons/si";
 import placeholderBgVideo from "/placeholder-bg-video.mp4";
 
 export const Hero = () => {
@@ -188,7 +195,44 @@ export const Hero = () => {
         <Carousel />
         <Carousel />
       </div>
-      <div className={`${styles.section} ${styles.sticky}`}>Sticky 4</div>
+      {/* <div className={`${styles.section} ${styles.sticky}`}>Sticky 4</div> */}
+      <div
+        className={`${styles.section} ${styles.sticky} ${styles.nextGenSection}`}
+      >
+        <video
+          src={placeholderBgVideo}
+          autoPlay
+          loop
+          muted
+          className={styles.backgroundVideo}
+        ></video>
+        <h2 className={styles.nextGenTitle}>
+          <span className={styles["nextGen-title"]}>NEXT GEN</span>
+          <span className={styles["technology-title"]}>TECHNOLOGY</span>
+        </h2>
+        <div className={styles.technologiesContainer}>
+          <div className={styles.technology}>
+            <SiThreedotjs className={styles.techIcon} />
+            <span>three.js</span>
+          </div>
+          <div className={styles.technology}>
+            <SiUnrealengine className={styles.techIcon} />
+            <span>Unreal Engine 5</span>
+          </div>
+          <div className={styles.technology}>
+            <SiTensorflow className={styles.techIcon} />
+            <span>TensorFlow</span>
+          </div>
+          <div className={styles.technology}>
+            <FaReact className={styles.techIcon} />
+            <span>PlayCanvas</span>
+          </div>
+          <div className={styles.technology}>
+            <SiUnity className={styles.techIcon} />
+            <span>Unity</span>
+          </div>
+        </div>
+      </div>
       <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
         Sticky 5
       </div>

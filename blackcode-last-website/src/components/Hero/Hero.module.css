@@ -230,6 +230,63 @@ video {
   background-repeat: no-repeat;
 }
 
+/* NEXT GEN SECTION STYLES */
+
+.nextGenSection {
+  /* background-image: url("/row-1-column-1.jpg");
+  background-size: cover; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #000; /* Assuming a dark background */
+  color: #fff;
+}
+
+.nextGenTitle {
+  text-align: center;
+  margin-bottom: 2rem;
+  z-index: 1;
+}
+
+.nextGen-title {
+  display: block;
+  font-size: 70px;
+  font-weight: 900;
+}
+
+.technology-title {
+  display: block;
+  font-size: 100px;
+  font-weight: bold;
+}
+
+.technologiesContainer {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  z-index: 1;
+}
+
+.technology {
+  margin: 60px 10px 0 10px;
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #888;
+}
+
+.technology:hover {
+  color: white;
+  transform: scale(1.2);
+}
+
+.techIcon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
 /* OTHER STYLES */
 
 .section:nth-child(4) {
