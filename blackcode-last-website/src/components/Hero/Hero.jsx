@@ -33,35 +33,35 @@ export const Hero = () => {
         </div>
         <div className={styles.socialIcons}>
           <a
-            href="https://linkedin.com/your-profile"
+            /* href="https://linkedin.com/your-profile" */
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaLinkedin />
           </a>
           <a
-            href="https://twitter.com/your-profile"
+            /* href="https://twitter.com/your-profile" */
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaXTwitter />
           </a>
           <a
-            href="https://instagram.com/your-profile"
+            /* href="https://instagram.com/your-profile" */
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaInstagram />
           </a>
           <a
-            href="https://facebook.com/your-profile"
+            /* href="https://facebook.com/your-profile" */
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaFacebook />
           </a>
           <a
-            href="https://wa.me/your-whatsapp-number"
+            /* href="https://wa.me/your-whatsapp-number" */
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -233,8 +233,58 @@ export const Hero = () => {
           </div>
         </div>
       </div>
-      <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
+      {/* <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
         Sticky 5
+      </div> */}
+      <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
+        <div className={styles.btnContainer}>
+          <button className={styles.sayHiButton}>Say Hi</button>
+        </div>
+        <div className={styles.footer}>
+          <div className={styles["footer-left"]}>
+            <p className={styles["footer-brand-name"]}>b/ackcode_</p>
+          </div>
+          <div className={styles["footer-right"]}>
+            <span className={styles.email}>inquiries@blackcode.ch</span>
+            <div className={styles.socialIcons2}>
+              <a
+                /* href="https://linkedin.com/your-profile" */
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaLinkedin />
+              </a>
+              <a
+                /* href="https://twitter.com/your-profile" */
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaXTwitter />
+              </a>
+              <a
+                /* href="https://instagram.com/your-profile" */
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaInstagram />
+              </a>
+              <a
+                /* href="https://facebook.com/your-profile" */
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaFacebook />
+              </a>
+              <a
+                /* href="https://wa.me/your-whatsapp-number" */
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaWhatsapp />
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );

@@ -57,13 +57,14 @@
 }
 
 .socialIcons a {
-  color: white;
+  color: rgb(101, 101, 101);
   font-size: 1.5rem;
   transition: color 0.3s ease;
 }
 
 .socialIcons a:hover {
   color: #ddd;
+  cursor: pointer;
 }
 
 /* SWISS BOUTIQUE AGENCY SECTION STYLES */
@@ -287,6 +288,84 @@ video {
   margin-bottom: 0.5rem;
 }
 
+/* SAY HI SECTION STYLES */
+
+.section:nth-child(8) {
+  background-image: url("/row-2-column-1.jpg");
+  background-size: cover;
+}
+
+.last {
+  display: flex;
+  flex-direction: column;
+}
+
+.btnContainer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.sayHiButton {
+  font-size: 2rem;
+  padding: 3rem 9rem;
+  background-color: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sayHiButton:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  margin-bottom: 60px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  color: white;
+}
+
+.email {
+  font-size: 18px;
+}
+
+.footer-brand-name {
+  font-weight: 600;
+}
+
+.footer-right {
+  display: flex;
+  justify-content: center;
+}
+
+.socialIcons2 {
+  position: absolute;
+  bottom: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.socialIcons2 a {
+  color: white;
+  font-size: 1.5rem;
+}
+
+.socialIcons2 a:hover {
+  cursor: pointer;
+}
+
 /* OTHER STYLES */
 
 .section:nth-child(4) {
@@ -309,5 +388,5 @@ video {
 }
 
 .last {
-  background-color: black;
+  background-color: rgb(209, 35, 35);
 }
