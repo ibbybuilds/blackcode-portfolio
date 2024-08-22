@@ -1,6 +1,7 @@
 import { Carousel } from "../Carousel/Carousel";
 import styles from "./Hero.module.css";
-import lettersVideo from "/back-video-letters.mp4";
+import lettersVideo from "/letters-video-comp.mp4";
+import placeholderBgVideo from "/placeholder-bg-video-comp.mp4";
 import {
   FaLinkedin,
   FaInstagram,
@@ -15,7 +16,6 @@ import {
   SiTensorflow,
   SiUnity,
 } from "react-icons/si";
-import placeholderBgVideo from "/placeholder-bg-video.mp4";
 
 export const Hero = () => {
   return (
@@ -26,6 +26,8 @@ export const Hero = () => {
           autoPlay
           loop
           muted
+          playsInline
+          preload="auto"
           className={styles.backgroundVideo}
         ></video>
         <div className={styles.content}>
@@ -69,7 +71,6 @@ export const Hero = () => {
           </a>
         </div>
       </div>
-      {/* <div className={`${styles.section} ${styles.sticky}`}>Sticky 1</div> */}
       <div
         className={`${styles.section} ${styles.sticky} ${styles["blackcode-section-2"]}`}
       >
@@ -86,17 +87,18 @@ export const Hero = () => {
           </div>
           <div className={styles.rightSection}>
             <p>
-              First paragraph of text goes here. This paragraph should describe
-              some aspect of your Swiss boutique agency. Make sure to highlight
-              what makes your agency unique and appealing to potential clients.
-              What makes your agency unique and appealing to potential clients
-              appealing to potential clients.
+              We specialize in creating bespoke software solutions tailored to
+              meet the unique needs of luxury brands and enterprises. Our team
+              of expert developers and designers is dedicated to delivering
+              excellence in every project. Our mission is to elevate businesses
+              through innovative, high-quality software solutions that drive
+              success and growth.
             </p>
             <p>
-              Second paragraph continues here. Use this space to further
-              elaborate on your agencys strengths, services, or philosophy. This
-              two-paragraph format allows you to provide a concise yet
-              informative introduction to your agency.
+              b/ackcode is dedicated to pushing the boundaries of technology.
+              Our team of talented professionals delivers customized software
+              solutions that not only meet but exceed the expectations of our
+              high-end clients.
             </p>
           </div>
         </div>
@@ -141,7 +143,7 @@ export const Hero = () => {
             <p className={styles.countryName}>Serbia</p>
             <span className={styles.timeDisplay}>19:40:12</span>
           </div>
-          <div className={styles.gridCell}>
+          {/* <div className={styles.gridCell}>
             <p className={styles.cityName}>Dhaka</p>
             <p className={styles.countryName}>Bangladesh</p>
             <span className={styles.timeDisplay}>03:40:12</span>
@@ -155,7 +157,7 @@ export const Hero = () => {
             <p className={styles.cityName}>Warsaw</p>
             <p className={styles.countryName}>Poland</p>
             <span className={styles.timeDisplay}>20:40:12</span>
-          </div>
+          </div> */}
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Neuchatel</p>
             <p className={styles.countryName}>Switzerland</p>
@@ -195,7 +197,6 @@ export const Hero = () => {
         <Carousel />
         <Carousel />
       </div>
-      {/* <div className={`${styles.section} ${styles.sticky}`}>Sticky 4</div> */}
       <div
         className={`${styles.section} ${styles.sticky} ${styles.nextGenSection}`}
       >
@@ -233,9 +234,6 @@ export const Hero = () => {
           </div>
         </div>
       </div>
-      {/* <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
-        Sticky 5
-      </div> */}
       <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
         <div className={styles.btnContainer}>
           <button className={styles.sayHiButton}>Say Hi</button>
