@@ -104,8 +104,8 @@ export const Hero = () => {
           </div>
         </div>
       </div>
-      <div className={styles.section}>
-        <div className={styles.wrapper}>
+      <div className={`${styles.section} ${styles["global-presence-section"]}`}>
+        <div className={styles.wrapperGlobal}>
           <video
             src={lettersVideo}
             autoPlay
@@ -130,10 +130,6 @@ export const Hero = () => {
             </clipPath>
           </svg>
         </div>
-      </div>
-      <div
-        className={`${styles.section} ${styles.sticky} ${styles["blackcode-section-3"]}`}
-      >
         <div className={styles.gridContainer}>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
@@ -145,21 +141,6 @@ export const Hero = () => {
             <p className={styles.countryName}>Serbia</p>
             <span className={styles.timeDisplay}>19:40:12</span>
           </div>
-          {/* <div className={styles.gridCell}>
-            <p className={styles.cityName}>Dhaka</p>
-            <p className={styles.countryName}>Bangladesh</p>
-            <span className={styles.timeDisplay}>03:40:12</span>
-          </div>
-          <div className={styles.gridCell}>
-            <p className={styles.cityName}>Jakarta</p>
-            <p className={styles.countryName}>Indonesia</p>
-            <span className={styles.timeDisplay}>05:40:12</span>
-          </div>
-          <div className={styles.gridCell}>
-            <p className={styles.cityName}>Warsaw</p>
-            <p className={styles.countryName}>Poland</p>
-            <span className={styles.timeDisplay}>20:40:12</span>
-          </div> */}
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Neuchatel</p>
             <p className={styles.countryName}>Switzerland</p>
