@@ -1,10 +1,5 @@
-/* html,
-body {
-  width: 100vw;
-  overflow-x: hidden;
-} */
-
 html,
 body {
-  contain: paint;
+  width: 100vw;
+  overflow-x: clip;
 }
