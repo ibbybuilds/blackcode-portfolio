@@ -1,17 +1,15 @@
 .carousel {
-  /* border: 1px solid red; */
   width: 100%;
   height: 300px;
   display: flex;
-  overflow-x: auto;
+  overflow-x: hidden;
   align-items: center;
   justify-content: space-around;
-  scrollbar-color: transparent transparent;
   user-select: none;
-  scrollbar-width: none; /* For Firefox */
+  scrollbar-width: 100px; /* For Firefox */
   -ms-overflow-style: none; /* For Internet Explorer and Edge */
   outline: none;
-  border: none;
+  /* border: none; */
   box-shadow: none;
   background-color: transparent;
 }
