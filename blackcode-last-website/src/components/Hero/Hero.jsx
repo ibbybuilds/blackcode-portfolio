@@ -79,6 +79,7 @@ export const Hero = () => {
           autoPlay
           loop
           muted
+          playsInline
           className={styles.backgroundVideo}
         ></video>
         <div className={styles.contentWrapper}>
@@ -110,6 +111,7 @@ export const Hero = () => {
             autoPlay
             muted
             loop
+            playsInline
             className={styles["clipped-video-global"]}
           ></video>
           <svg className={styles.svg}>
@@ -172,6 +174,7 @@ export const Hero = () => {
             autoPlay
             muted
             loop
+            playsInline
             className={styles["clipped-video-premium"]}
           ></video>
           <svg className={styles.svg}>
@@ -205,6 +208,7 @@ export const Hero = () => {
           autoPlay
           loop
           muted
+          playsInline
           className={styles.backgroundVideo}
         ></video>
         <h2 className={styles.nextGenTitle}>
