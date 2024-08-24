@@ -19,6 +19,8 @@ import boutiqueBgVideo from "/2nd_Section_Background.webm";
 import nextGenBgVideo from "/6th_Section_Background.webm";
 import globalPresenceBgVideo from "/Video_Global_Text_2~1.webm";
 import premiumClientsBgVideo from "/Video_For_Premium.webm";
+import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
+import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 
 export const Hero = () => {
   return (
@@ -90,20 +92,12 @@ export const Hero = () => {
             <h2 className={styles.title}>SWISS BOUTIQUE AGENCY</h2>
           </div>
           <div className={styles.rightSection}>
-            <p>
-              We specialize in creating bespoke software solutions tailored to
-              meet the unique needs of luxury brands and enterprises. Our team
-              of expert developers and designers is dedicated to delivering
-              excellence in every project. Our mission is to elevate businesses
-              through innovative, high-quality software solutions that drive
-              success and growth.
-            </p>
-            <p>
-              b/ackcode is dedicated to pushing the boundaries of technology.
-              Our team of talented professionals delivers customized software
-              solutions that not only meet but exceed the expectations of our
-              high-end clients.
-            </p>
+            <AnimatedDescription
+              paragraphs={[
+                "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.",
+                "b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
+              ]}
+            />
           </div>
         </div>
       </div>
@@ -197,7 +191,7 @@ export const Hero = () => {
         ></video>
         <h2 className={styles.nextGenTitle}>
           <span className={styles["nextGen-title"]}>NEXT GEN</span>
-          <span className={styles["technology-title"]}>TECHNOLOGY</span>
+          <AnimatedWord text="TECHNOLOGY" />
         </h2>
         <div className={styles.technologiesContainer}>
           <div className={styles.technology}>

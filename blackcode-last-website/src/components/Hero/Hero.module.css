@@ -297,15 +297,13 @@ video {
   font-family: "Poppins", sans-serif;
   display: block;
   font-size: 70px;
-  font-weight: 900;
 }
 
-.technology-title {
+/* .technology-title {
   font-family: "Poppins", sans-serif;
   display: block;
   font-size: 100px;
-  font-weight: bold;
-}
+} */
 
 .technologiesContainer {
   display: flex;
