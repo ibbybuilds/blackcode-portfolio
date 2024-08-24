@@ -1,7 +1,5 @@
 import { Carousel } from "../Carousel/Carousel";
 import styles from "./Hero.module.css";
-import lettersVideo from "/letters-video-comp.mp4";
-import placeholderBgVideo from "/placeholder-bg-video-comp.mp4";
 import {
   FaLinkedin,
   FaInstagram,
@@ -16,13 +14,18 @@ import {
   SiTensorflow,
   SiUnity,
 } from "react-icons/si";
+import blackcodeBgVideo from "/Hero_Section_Background.webm";
+import boutiqueBgVideo from "/2nd_Section_Background.webm";
+import nextGenBgVideo from "/6th_Section_Background.webm";
+import globalPresenceBgVideo from "/Video_Global_Text_2~1.webm";
+import premiumClientsBgVideo from "/Video_For_Premium.webm";
 
 export const Hero = () => {
   return (
     <div className={styles.container}>
       <div className={`${styles.section} ${styles["blackcode-section"]}`}>
         <video
-          src={placeholderBgVideo}
+          src={blackcodeBgVideo}
           autoPlay
           loop
           muted
@@ -75,7 +78,7 @@ export const Hero = () => {
         className={`${styles.section} ${styles.sticky} ${styles["blackcode-section-2"]}`}
       >
         <video
-          src={placeholderBgVideo}
+          src={boutiqueBgVideo}
           autoPlay
           loop
           muted
@@ -107,7 +110,7 @@ export const Hero = () => {
       <div className={`${styles.section} ${styles["global-presence-section"]}`}>
         <div className={styles.wrapperGlobal}>
           <video
-            src={lettersVideo}
+            src={globalPresenceBgVideo}
             autoPlay
             muted
             loop
@@ -151,7 +154,7 @@ export const Hero = () => {
       <div className={styles.section}>
         <div className={styles.wrapper}>
           <video
-            src={lettersVideo}
+            src={premiumClientsBgVideo}
             autoPlay
             muted
             loop
@@ -185,7 +188,7 @@ export const Hero = () => {
         className={`${styles.section} ${styles.sticky} ${styles.nextGenSection}`}
       >
         <video
-          src={placeholderBgVideo}
+          src={nextGenBgVideo}
           autoPlay
           loop
           muted

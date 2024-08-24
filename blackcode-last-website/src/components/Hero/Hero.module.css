@@ -1,3 +1,5 @@
+/* HIGH-LEVEL STYLES */
+
 .container {
   position: relative;
   z-index: 0;
@@ -128,10 +130,11 @@
 
 .section:nth-child(3) {
   overflow: hidden;
-  background-image: url("/row-1-column-1.jpg");
+  background-color: #000;
+  /* background-image: url("/row-1-column-1.jpg");
   background-size: cover;
   background-position: bottom center;
-  background-repeat: no-repeat;
+  background-repeat: no-repeat; */
 }
 
 .wrapperGlobal {
@@ -198,7 +201,7 @@
 
 .section:nth-child(4) {
   overflow: hidden;
-  background-image: url("/row-1-column-1.jpg");
+  background-image: url("../../assets/4th_Section_Background.png");
   background-size: cover;
   background-position: bottom center;
   background-repeat: no-repeat;
@@ -247,15 +250,7 @@ video {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  background-image: url("/row-2-column-1.jpg");
-  background-size: cover;
-  background-position: top center;
-  background-repeat: no-repeat;
-}
-
-.section:nth-child(6) {
-  overflow: hidden;
-  background-image: url("/row-2-column-1.jpg");
+  background-image: url("../../assets/5th_Section_Background.png");
   background-size: cover;
   background-position: top center;
   background-repeat: no-repeat;
@@ -321,7 +316,7 @@ video {
 /* SAY HI SECTION STYLES */
 
 .section:nth-child(7) {
-  background-image: url("/row-2-column-1.jpg");
+  background-image: url("../../assets/7th_Section_Background.png");
   background-size: cover;
 }
 
