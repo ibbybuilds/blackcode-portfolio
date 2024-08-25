@@ -120,7 +120,7 @@ export const Hero = () => {
                 dominantBaseline="middle"
               >
                 GLOBAL
-                <tspan x="50%" dy="1.2em">
+                <tspan x="50%" dy="14.375rem">
                   PRESENCE
                 </tspan>
               </text>
@@ -164,7 +164,7 @@ export const Hero = () => {
                 dominantBaseline="middle"
               >
                 PREMIUM
-                <tspan x="50%" dy="1.2em">
+                <tspan x="50%" dy="14.375rem">
                   CLIENTS
                 </tspan>
               </text>
@@ -221,12 +221,10 @@ export const Hero = () => {
           <button className={styles.sayHiButton}>Say Hi</button>
         </div>
         <div className={styles.footer}>
-          <div className={styles["footer-left"]}>
-            <p className={styles["footer-brand-name"]}>b/ackcode_</p>
-          </div>
-          <div className={styles["footer-right"]}>
-            <span className={styles.email}>inquiries@blackcode.ch</span>
+          <p className={styles["footer-brand-name"]}>b/ackcode_</p>
+          <div className={styles.contactSection}>
             <div className={styles.socialIcons2}>
+              <span className={styles.email}>inquiries@blackcode.ch</span>
               <a
                 /* href="https://linkedin.com/your-profile" */
                 target="_blank"
