@@ -1,7 +1,5 @@
 import { Carousel } from "../Carousel/Carousel";
 import styles from "./Hero.module.css";
-import lettersVideo from "/letters-video-comp.mp4";
-import placeholderBgVideo from "/placeholder-bg-video-comp.mp4";
 import {
   FaLinkedin,
   FaInstagram,
@@ -16,13 +14,20 @@ import {
   SiTensorflow,
   SiUnity,
 } from "react-icons/si";
+import blackcodeBgVideo from "/Hero_Section_Background.webm";
+import boutiqueBgVideo from "/2nd_Section_Background.webm";
+import nextGenBgVideo from "/6th_Section_Background.webm";
+import globalPresenceBgVideo from "/Video_Global_Text_2~1.webm";
+import premiumClientsBgVideo from "/Video_For_Premium.webm";
+import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
+import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 
 export const Hero = () => {
   return (
     <div className={styles.container}>
       <div className={`${styles.section} ${styles["blackcode-section"]}`}>
         <video
-          src={placeholderBgVideo}
+          src={blackcodeBgVideo}
           autoPlay
           loop
           muted
@@ -75,7 +80,7 @@ export const Hero = () => {
         className={`${styles.section} ${styles.sticky} ${styles["blackcode-section-2"]}`}
       >
         <video
-          src={placeholderBgVideo}
+          src={boutiqueBgVideo}
           autoPlay
           loop
           muted
@@ -87,27 +92,19 @@ export const Hero = () => {
             <h2 className={styles.title}>SWISS BOUTIQUE AGENCY</h2>
           </div>
           <div className={styles.rightSection}>
-            <p>
-              We specialize in creating bespoke software solutions tailored to
-              meet the unique needs of luxury brands and enterprises. Our team
-              of expert developers and designers is dedicated to delivering
-              excellence in every project. Our mission is to elevate businesses
-              through innovative, high-quality software solutions that drive
-              success and growth.
-            </p>
-            <p>
-              b/ackcode is dedicated to pushing the boundaries of technology.
-              Our team of talented professionals delivers customized software
-              solutions that not only meet but exceed the expectations of our
-              high-end clients.
-            </p>
+            <AnimatedDescription
+              paragraphs={[
+                "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.",
+                "b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
+              ]}
+            />
           </div>
         </div>
       </div>
       <div className={`${styles.section} ${styles["global-presence-section"]}`}>
         <div className={styles.wrapperGlobal}>
           <video
-            src={lettersVideo}
+            src={globalPresenceBgVideo}
             autoPlay
             muted
             loop
@@ -123,7 +120,7 @@ export const Hero = () => {
                 dominantBaseline="middle"
               >
                 GLOBAL
-                <tspan x="50%" dy="1.2em">
+                <tspan x="50%" dy="14.375rem">
                   PRESENCE
                 </tspan>
               </text>
@@ -151,7 +148,7 @@ export const Hero = () => {
       <div className={styles.section}>
         <div className={styles.wrapper}>
           <video
-            src={lettersVideo}
+            src={premiumClientsBgVideo}
             autoPlay
             muted
             loop
@@ -167,7 +164,7 @@ export const Hero = () => {
                 dominantBaseline="middle"
               >
                 PREMIUM
-                <tspan x="50%" dy="1.2em">
+                <tspan x="50%" dy="14.375rem">
                   CLIENTS
                 </tspan>
               </text>
@@ -185,7 +182,7 @@ export const Hero = () => {
         className={`${styles.section} ${styles.sticky} ${styles.nextGenSection}`}
       >
         <video
-          src={placeholderBgVideo}
+          src={nextGenBgVideo}
           autoPlay
           loop
           muted
@@ -194,7 +191,7 @@ export const Hero = () => {
         ></video>
         <h2 className={styles.nextGenTitle}>
           <span className={styles["nextGen-title"]}>NEXT GEN</span>
-          <span className={styles["technology-title"]}>TECHNOLOGY</span>
+          <AnimatedWord text="TECHNOLOGY" />
         </h2>
         <div className={styles.technologiesContainer}>
           <div className={styles.technology}>
@@ -224,12 +221,10 @@ export const Hero = () => {
           <button className={styles.sayHiButton}>Say Hi</button>
         </div>
         <div className={styles.footer}>
-          <div className={styles["footer-left"]}>
-            <p className={styles["footer-brand-name"]}>b/ackcode_</p>
-          </div>
-          <div className={styles["footer-right"]}>
-            <span className={styles.email}>inquiries@blackcode.ch</span>
+          <p className={styles["footer-brand-name"]}>b/ackcode_</p>
+          <div className={styles.contactSection}>
             <div className={styles.socialIcons2}>
+              <span className={styles.email}>inquiries@blackcode.ch</span>
               <a
                 /* href="https://linkedin.com/your-profile" */
                 target="_blank"
