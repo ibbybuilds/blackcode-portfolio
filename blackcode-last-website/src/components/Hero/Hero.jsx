@@ -16,6 +16,7 @@ import {
 } from "react-icons/si";
 import blackcodeBgVideo from "/Hero_Section_Background.webm";
 import boutiqueBgVideo from "/2nd_Section_Background.webm";
+import boutiqueBgVideoMp4 from "/second-bg-comp.mp4";
 import nextGenBgVideo from "/6th_Section_Background.webm";
 import globalPresenceBgVideo from "/Video_Global_Text_2~1.webm";
 import premiumClientsBgVideo from "/Video_For_Premium.webm";
@@ -80,13 +81,16 @@ export const Hero = () => {
         className={`${styles.section} ${styles.sticky} ${styles["blackcode-section-2"]}`}
       >
         <video
-          src={boutiqueBgVideo}
           autoPlay
           loop
           muted
           playsInline
           className={styles.backgroundVideo}
-        ></video>
+        >
+          <source src={boutiqueBgVideo} type="video/webm"></source>
+          <source src={boutiqueBgVideoMp4} type="video/mp4"></source>
+          Your browser does not support the video tag.
+        </video>
         <div className={styles.contentWrapper}>
           <div className={styles.leftSection}>
             <h2 className={styles.title}>SWISS BOUTIQUE AGENCY</h2>

@@ -432,9 +432,75 @@ video {
   z-index: -1;
 }
 
-/* STYLES FOR SMARTPHONES */
+/* TRYING OUT */
 
-@media (max-width: 768px) {
+/* Media query for 1920x1080 resolution */
+@media screen and (max-width: 1919px) {
+  /* Styles specifically for 1920px wide screens and below */
+  .brandName {
+    color: red;
+  }
+}
+
+/* Media query for 1536x864 resolution */
+@media screen and (max-width: 1535px) {
+  /* Styles specifically for 1536px wide screens and below */
+  .brandName {
+    color: rgb(255, 0, 208);
+  }
+}
+
+/* Media query for 1366x768 resolution */
+@media screen and (max-width: 1365px) {
+  /* Styles specifically for 1366px wide screens and below */
+  .brandName {
+    color: rgb(51, 0, 255);
+  }
+}
+
+/* Media query for 414x896 resolution (landscape mobile) */
+@media screen and (max-width: 895px) {
+  /* Styles specifically for 896px wide screens and below */
+  .brandName {
+    color: rgb(0, 225, 255);
+  }
+}
+
+/* Media query for 375x667 resolution (portrait mobile) */
+@media screen and (max-width: 666px) {
+  /* Styles specifically for 667px wide screens and below */
+  .brandName {
+    color: rgb(0, 255, 8);
+  }
+}
+
+/* Media query for 360x640 resolution (smaller mobile) */
+@media screen and (max-width: 639px) {
+  /* Styles specifically for 640px wide screens and below */
+  .brandName {
+    color: rgb(255, 255, 0);
+  }
+}
+
+/* STYLES FOR LAPTOP DEVICES */
+
+/* @media only screen and (min-width: 1366px) and (max-width: 1919px) {
+  
+  .brandName {
+    color: red;
+  }
+} */
+
+/* @media only screen and (min-width: 1536px) and (max-width: 1919px) {
+  
+  .brandName {
+    color: yellowgreen;
+  }
+} */
+
+/* STYLES FOR SMARTPHONE DEVICES */
+
+@media only screen and (max-width: 768px) {
   /* .backgroundVideo {
     display: none;
   } */
