@@ -20,7 +20,8 @@ import boutiqueBgVideoMp4 from "/second-bg-comp.mp4";
 import nextGenBgVideo from "/6th_Section_Background.webm";
 import globalPresenceBgVideo from "/Video_Global_Text_2~1.webm";
 import globalPresenceBgVideoMp4 from "/global-text-comp.mp4";
-import premiumClientsBgVideo from "/Video_For_Premium.webm";
+/* import premiumClientsBgVideo from "/Video_For_Premium.webm"; */
+import premiumClientsBgVideoMp4 from "/premium-letters.mp4";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 
@@ -155,7 +156,7 @@ export const Hero = () => {
       <div className={styles.section}>
         <div className={styles.wrapper}>
           <video
-            src={premiumClientsBgVideo}
+            src={premiumClientsBgVideoMp4}
             autoPlay
             muted
             loop
