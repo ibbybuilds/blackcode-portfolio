@@ -19,6 +19,7 @@ import boutiqueBgVideo from "/2nd_Section_Background.webm";
 import boutiqueBgVideoMp4 from "/second-bg-comp.mp4";
 import nextGenBgVideo from "/6th_Section_Background.webm";
 import globalPresenceBgVideo from "/Video_Global_Text_2~1.webm";
+import globalPresenceBgVideoMp4 from "/global-text-comp.mp4";
 import premiumClientsBgVideo from "/Video_For_Premium.webm";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
@@ -108,13 +109,15 @@ export const Hero = () => {
       <div className={`${styles.section} ${styles["global-presence-section"]}`}>
         <div className={styles.wrapperGlobal}>
           <video
-            src={globalPresenceBgVideo}
             autoPlay
             muted
             loop
             playsInline
             className={styles["clipped-video-global"]}
-          ></video>
+          >
+            <source src={globalPresenceBgVideo} type="video/webm"></source>
+            <source src={globalPresenceBgVideoMp4} type="video/mp4"></source>
+          </video>
           <svg className={styles.svg}>
             <clipPath id="text-overlay-global" className={styles.clip}>
               <text
