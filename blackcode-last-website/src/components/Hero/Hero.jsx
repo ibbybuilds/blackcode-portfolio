@@ -109,18 +109,19 @@ export const Hero = () => {
       </div>
       <div className={`${styles.section} ${styles["global-presence-section"]}`}>
         <div className={styles.wrapperGlobal}>
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            className={styles["clipped-video-global"]}
+          <div
+            className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
           >
-            <source src={globalPresenceBgVideo} type="video/webm"></source>
-            <source src={globalPresenceBgVideoMp4} type="video/mp4"></source>
-          </video>
-          <svg className={styles.svg}>
-            <clipPath id="text-overlay-global" className={styles.clip}>
+            <video
+              src={globalPresenceBgVideoMp4}
+              autoPlay
+              muted
+              loop
+              playsInline
+            ></video>
+          </div>
+          <svg className={styles.svgGlobal}>
+            <clipPath id="text-overlay-global" className={styles.clipGlobal}>
               <text
                 x="50%"
                 y="40%"
@@ -128,14 +129,21 @@ export const Hero = () => {
                 dominantBaseline="middle"
               >
                 GLOBAL
-                <tspan x="50%" dy="14.375rem">
-                  PRESENCE
-                </tspan>
+                {/* <tspan x="50%" dy="14.375rem">CLIENTS</tspan> */}
+              </text>
+              <text
+                x="50%"
+                y="40%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+                className={styles.clientsWord}
+              >
+                PRESENCE
               </text>
             </clipPath>
           </svg>
         </div>
-        <div className={styles.gridContainer}>
+        {/* <div className={styles.gridContainer}>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
             <p className={styles.countryName}>Switzerland</p>
@@ -151,10 +159,10 @@ export const Hero = () => {
             <p className={styles.countryName}>Switzerland</p>
             <span className={styles.timeDisplay}>22:40:12</span>
           </div>
-        </div>
+        </div> */}
       </div>
       <div className={styles.section}>
-        <div className={styles.wrapper}>
+        <div className={styles.wrapperPremium}>
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
           >
@@ -166,8 +174,8 @@ export const Hero = () => {
               playsInline
             ></video>
           </div>
-          <svg className={styles.svg}>
-            <clipPath id="text-overlay-premium" className={styles.clip}>
+          <svg className={styles.svgPremium}>
+            <clipPath id="text-overlay-premium" className={styles.clipPremium}>
               <text
                 x="50%"
                 y="40%"
