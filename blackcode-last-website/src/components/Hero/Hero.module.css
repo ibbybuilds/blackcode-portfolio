@@ -1,4 +1,4 @@
-/* HIGH-LEVEL STYLES */
+/* Base styles for 1920x1080 */
 
 .container {
   position: relative;
@@ -14,6 +14,13 @@
   align-items: center;
   color: rgb(0, 0, 0);
   overflow-x: hidden;
+  overflow-y: hidden;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  z-index: -1;
 }
 
 @font-face {
@@ -31,7 +38,17 @@
   src: url("../../assets/fonts/OverpassMono-Medium.ttf");
 }
 
-/* BLACKCODE SECTION STYLES */
+@font-face {
+  font-family: "Montserrat Bold";
+  src: url("../../assets/fonts/Montserrat-Bold.ttf");
+}
+
+@font-face {
+  font-family: "Inter Medium";
+  src: url("../../assets/fonts/Inter_24pt-Medium.ttf");
+}
+
+/* HERO SECTION */
 
 .blackcode-section {
   flex-direction: column;
@@ -57,7 +74,7 @@
 
 .brandName {
   display: inline;
-  font-family: "Poppins", sans-serif;
+  font-family: "Montserrat Bold", sans-serif;
   font-size: 7.188rem;
   color: #fff;
   margin: 0;
@@ -85,7 +102,7 @@
   cursor: pointer;
 }
 
-/* SWISS BOUTIQUE AGENCY SECTION STYLES */
+/* SWISS BOUTIQUE AGENCY SECTION */
 
 .backgroundVideo {
   position: absolute;
@@ -102,8 +119,9 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 0 4.313rem;
+  width: 100%;
   height: 100%;
-  padding: 2rem;
   color: white;
 }
 
@@ -126,20 +144,25 @@
   text-align: left;
 }
 
+/* .swissVideo {
+  height: 100%;
+  width: 100%;
+} */
+
 .rightSection p {
-  font-family: sans-serif;
+  font-family: "Inter Medium", sans-serif;
+  max-width: 47.5rem;
   margin-bottom: 1rem;
-  width: 600px;
-  line-height: 1.6;
+  line-height: 1.2;
   font-weight: 200;
-  font-size: 24px;
+  font-size: 2rem;
 }
 
 .rightSection p:first-of-type {
   margin-bottom: 40px;
 }
 
-/* GLOBAL PRESENCE SECTION STYLES */
+/* GLOBAL PRESENCE SECTION */
 
 .global-presence-section {
   display: flex;
@@ -197,7 +220,7 @@
 }
 
 .gridContainer {
-  font-family: "Overpass Mono Bold", sans-serif;
+  font-family: "Inter Medium", sans-serif;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(2, 1fr);
@@ -229,7 +252,7 @@
   margin: 0 0 1.875rem 0;
 }
 
-/* PREMIUM CLIENTS SECTION STYLES */
+/* PREMIUM CLIENTS SECTION */
 
 .section:nth-child(4) {
   overflow: hidden;
@@ -288,7 +311,7 @@
   transform: translateY(14.375rem);
 }
 
-/* BRANDS CAROUSEL SECTION STYLES */
+/* BRANDS SECTION */
 
 .brands-carousel-section {
   display: flex;
@@ -300,7 +323,7 @@
   background-repeat: no-repeat;
 }
 
-/* NEXT GEN SECTION STYLES */
+/* NEXT GEN SECTION */
 
 .nextGenSection {
   /* background-image: url("/row-1-column-1.jpg");
@@ -341,10 +364,10 @@
 }
 
 .technology {
-  font-family: sans-serif;
+  font-family: "Inter Medium", sans-serif;
   display: flex;
   align-items: center;
-  font-size: 24px;
+  font-size: 1.5rem;
   color: #888;
 }
 
@@ -359,7 +382,7 @@
   /* margin-bottom: 0.5rem; */
 }
 
-/* SAY HI SECTION STYLES */
+/* SAY HI SECTION */
 
 .section:nth-child(7) {
   background-image: url("../../assets/7th_Section_Background.png");
@@ -410,7 +433,7 @@
 
 .footer-brand-name {
   display: inline-block;
-  font-family: "Poppins", sans-serif;
+  font-family: "Montserrat Bold", sans-serif;
   font-size: 3.125rem;
   margin: 0;
   margin-left: 11rem;
@@ -433,7 +456,7 @@
   position: absolute;
   top: -76px;
   left: 8px;
-  font-family: "Overpass Mono Medium";
+  font-family: "Inter Medium", sans-serif;
   font-size: 1.5rem;
   text-decoration: underline;
 }
@@ -449,79 +472,223 @@
   cursor: pointer;
 }
 
-/* OTHER STYLES */
-
-.sticky {
-  position: sticky;
-  top: 0;
-  z-index: -1;
-}
-
-/* TRYING OUT */
-
-/* Media query for 1920x1080 resolution */
-@media screen and (max-width: 1919px) {
-  /* Styles specifically for 1920px wide screens and below */
+/* Styles for screens up to 1919px wide */
+@media only screen and (max-width: 1919px) {
   .brandName {
     color: red;
   }
 }
 
-/* Media query for 1536x864 resolution */
-@media screen and (max-width: 1535px) {
-  /* Styles specifically for 1536px wide screens and below */
+/* Styles for screens up to 1535px wide */
+@media only screen and (max-width: 1535px) {
+  /* HERO SECTION */
   .brandName {
     color: rgb(255, 0, 208);
+    font-size: 5.0316rem; /* 70% of original size */
+  }
+
+  .socialIcons {
+    gap: 1.925rem;
+    margin-bottom: 3.4566rem;
+  }
+
+  .socialIcons a {
+    font-size: 1.4441rem; /* 70% of original size */
+  }
+
+  /* SWISS BOUTIQUE AGENCY SECTION */
+
+  .contentWrapper {
+    padding: 0 3.0191rem;
+  }
+
+  .title {
+    max-width: 420px; /* 70% of original size */
+    font-size: 4.06rem; /* 70% of original size */
+  }
+
+  .rightSection p {
+    max-width: 33.25rem; /* 70% of original size */
+    font-size: 1.4rem; /* 70% of original size */
+  }
+
+  .rightSection p:first-of-type {
+    margin-bottom: 40px;
+  }
+
+  /* GLOBAL PRESENCE SECTION */
+
+  .svgGlobal text {
+    font-size: 10.9375rem;
+  }
+
+  .clientsWord {
+    transform: translateY(10.0625rem);
+  }
+
+  .gridContainer {
+    gap: 6.5625rem;
+  }
+
+  .cityName,
+  .countryName,
+  .timeDisplay {
+    font-size: 1.05rem;
+  }
+
+  .countryName {
+    margin: 0 0 1.3125rem 0;
+  }
+
+  /* PREMIUM CLIENTS SECTION */
+
+  .svgPremium text {
+    font-size: 10.9375rem;
+  }
+
+  .clientsWord {
+    transform: translateY(10.0625rem);
+  }
+
+  /* BRANDS SECTION */
+
+  /* NEXT GEN SECTION */
+
+  .nextGenTitle {
+    margin-bottom: 1.4rem;
+  }
+
+  .nextGen-title {
+    font-size: 7rem;
+  }
+
+  .technologiesContainer {
+    margin-top: 86.1px;
+    gap: 4.9rem;
+  }
+
+  .technology {
+    font-size: 1.05rem;
+  }
+
+  .techIcon {
+    font-size: 2.1rem;
+    margin-right: 11.2px;
+  }
+
+  /* SAY HI SECTION */
+
+  .sayHiButton {
+    font-size: 4.375rem;
+    width: 34.5625rem;
+    height: 11.375rem;
+    border: 0.4375rem solid #fff;
+  }
+
+  .footer {
+    margin-bottom: 4.9441rem;
+  }
+
+  .footer-brand-name {
+    font-size: 2.1875rem;
+    margin-left: 7.7rem;
+  }
+
+  .socialIcons2 {
+    gap: 1.925rem;
+    margin-right: 7.7rem;
+  }
+
+  .email {
+    top: -53.2px;
+    left: 5.6px;
+    font-size: 1.05rem;
+  }
+
+  .socialIcons2 a {
+    font-size: 1.4441rem;
   }
 }
 
-/* Media query for 1366x768 resolution */
-@media screen and (max-width: 1365px) {
-  /* Styles specifically for 1366px wide screens and below */
+/* Styles for screens up to 1365px wide */
+@media only screen and (max-width: 1365px) {
   .brandName {
     color: rgb(51, 0, 255);
   }
+  /* HERO SECTION */
+
+  /* SWISS BOUTIQUE AGENCY SECTION */
+
+  /* GLOBAL PRESENCE SECTION */
+
+  /* PREMIUM CLIENTS SECTION */
+
+  /* BRANDS SECTION */
+
+  /* NEXT GEN SECTION */
+
+  /* SAY HI SECTION */
 }
 
-/* Media query for 414x896 resolution (landscape mobile) */
-@media screen and (max-width: 895px) {
-  /* Styles specifically for 896px wide screens and below */
+/* Styles for screens up to 895px wide */
+@media only screen and (max-width: 895px) {
   .brandName {
     color: rgb(0, 225, 255);
   }
+  /* HERO SECTION */
+
+  /* SWISS BOUTIQUE AGENCY SECTION */
+
+  /* GLOBAL PRESENCE SECTION */
+
+  /* PREMIUM CLIENTS SECTION */
+
+  /* BRANDS SECTION */
+
+  /* NEXT GEN SECTION */
+
+  /* SAY HI SECTION */
 }
 
-/* Media query for 375x667 resolution (portrait mobile) */
-@media screen and (max-width: 666px) {
-  /* Styles specifically for 667px wide screens and below */
+/* Styles for screens up to 666px wide */
+@media only screen and (max-width: 666px) {
   .brandName {
     color: rgb(0, 255, 8);
   }
+  /* HERO SECTION */
+
+  /* SWISS BOUTIQUE AGENCY SECTION */
+
+  /* GLOBAL PRESENCE SECTION */
+
+  /* PREMIUM CLIENTS SECTION */
+
+  /* BRANDS SECTION */
+
+  /* NEXT GEN SECTION */
+
+  /* SAY HI SECTION */
 }
 
-/* Media query for 360x640 resolution (smaller mobile) */
-@media screen and (max-width: 639px) {
-  /* Styles specifically for 640px wide screens and below */
+/* Styles for screens up to 639px wide */
+@media only screen and (max-width: 639px) {
   .brandName {
     color: rgb(255, 255, 0);
   }
+  /* HERO SECTION */
+
+  /* SWISS BOUTIQUE AGENCY SECTION */
+
+  /* GLOBAL PRESENCE SECTION */
+
+  /* PREMIUM CLIENTS SECTION */
+
+  /* BRANDS SECTION */
+
+  /* NEXT GEN SECTION */
+
+  /* SAY HI SECTION */
 }
-
-/* STYLES FOR LAPTOP DEVICES */
-
-/* @media only screen and (min-width: 1366px) and (max-width: 1919px) {
-  
-  .brandName {
-    color: red;
-  }
-} */
-
-/* @media only screen and (min-width: 1536px) and (max-width: 1919px) {
-  
-  .brandName {
-    color: yellowgreen;
-  }
-} */
 
 /* STYLES FOR SMARTPHONE DEVICES */
 
