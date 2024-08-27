@@ -143,7 +143,7 @@ export const Hero = () => {
             </clipPath>
           </svg>
         </div>
-        {/* <div className={styles.gridContainer}>
+        <div className={styles.gridContainer}>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
             <p className={styles.countryName}>Switzerland</p>
@@ -159,7 +159,7 @@ export const Hero = () => {
             <p className={styles.countryName}>Switzerland</p>
             <span className={styles.timeDisplay}>22:40:12</span>
           </div>
-        </div> */}
+        </div>
       </div>
       <div className={styles.section}>
         <div className={styles.wrapperPremium}>
