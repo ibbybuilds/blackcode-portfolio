@@ -18,12 +18,13 @@ import blackcodeBgVideo from "/Hero_Section_Background.webm";
 import boutiqueBgVideo from "/2nd_Section_Background.webm";
 import boutiqueBgVideoMp4 from "/second-bg-comp.mp4";
 import nextGenBgVideo from "/6th_Section_Background.webm";
-import globalPresenceBgVideo from "/Video_Global_Text_2~1.webm";
+/* import globalPresenceBgVideo from "/Video_Global_Text_2~1.webm"; */
 import globalPresenceBgVideoMp4 from "/global-text-comp.mp4";
 /* import premiumClientsBgVideo from "/Video_For_Premium.webm"; */
 import premiumClientsBgVideoMp4 from "/Video_For_Premium.mp4";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
+/* import swissVideo from "/Agency_Animation.webm"; */
 
 export const Hero = () => {
   return (
@@ -95,6 +96,14 @@ export const Hero = () => {
         </video>
         <div className={styles.contentWrapper}>
           <div className={styles.leftSection}>
+            {/* <video
+              src={swissVideo}
+              autoPlay
+              muted
+              loop
+              playsInline
+              className={styles.swissVideo}
+            ></video> */}
             <h2 className={styles.title}>SWISS BOUTIQUE AGENCY</h2>
           </div>
           <div className={styles.rightSection}>
@@ -109,18 +118,19 @@ export const Hero = () => {
       </div>
       <div className={`${styles.section} ${styles["global-presence-section"]}`}>
         <div className={styles.wrapperGlobal}>
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            className={styles["clipped-video-global"]}
+          <div
+            className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
           >
-            <source src={globalPresenceBgVideo} type="video/webm"></source>
-            <source src={globalPresenceBgVideoMp4} type="video/mp4"></source>
-          </video>
-          <svg className={styles.svg}>
-            <clipPath id="text-overlay-global" className={styles.clip}>
+            <video
+              src={globalPresenceBgVideoMp4}
+              autoPlay
+              muted
+              loop
+              playsInline
+            ></video>
+          </div>
+          <svg className={styles.svgGlobal}>
+            <clipPath id="text-overlay-global" className={styles.clipGlobal}>
               <text
                 x="50%"
                 y="40%"
@@ -128,9 +138,16 @@ export const Hero = () => {
                 dominantBaseline="middle"
               >
                 GLOBAL
-                <tspan x="50%" dy="14.375rem">
-                  PRESENCE
-                </tspan>
+                {/* <tspan x="50%" dy="14.375rem">CLIENTS</tspan> */}
+              </text>
+              <text
+                x="50%"
+                y="40%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+                className={styles.clientsWord}
+              >
+                PRESENCE
               </text>
             </clipPath>
           </svg>
@@ -154,7 +171,7 @@ export const Hero = () => {
         </div>
       </div>
       <div className={styles.section}>
-        <div className={styles.wrapper}>
+        <div className={styles.wrapperPremium}>
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
           >
@@ -166,8 +183,8 @@ export const Hero = () => {
               playsInline
             ></video>
           </div>
-          <svg className={styles.svg}>
-            <clipPath id="text-overlay-premium" className={styles.clip}>
+          <svg className={styles.svgPremium}>
+            <clipPath id="text-overlay-premium" className={styles.clipPremium}>
               <text
                 x="50%"
                 y="40%"
