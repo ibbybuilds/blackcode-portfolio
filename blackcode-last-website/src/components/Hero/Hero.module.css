@@ -398,10 +398,10 @@
   color: #888;
 }
 
-.technology:hover {
+/* .technology:hover {
   color: white;
   transform: scale(1.2);
-}
+} */
 
 .techIcon {
   font-size: 3rem;
