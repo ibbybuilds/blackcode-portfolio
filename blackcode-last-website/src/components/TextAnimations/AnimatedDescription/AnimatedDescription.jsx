@@ -1,5 +1,5 @@
 /* eslint-disable react/prop-types */
-import { motion, useInView } from "framer-motion";
+/* import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 
 const AnimatedDescription = ({ paragraphs, className }) => {
@@ -40,6 +40,124 @@ const AnimatedDescription = ({ paragraphs, className }) => {
         </motion.p>
       ))}
     </div>
+  );
+};
+
+export default AnimatedDescription; */
+/* import styles from "./AnimatedDescription.module.css";
+import { useTypewriter, Cursor } from "react-simple-typewriter";
+
+const AnimatedDescription = () => {
+  const [text] = useTypewriter({
+    words: [
+      "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.<div style='margin-top: 10px;'><br><br></div>b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
+    ],
+    loop: {},
+    typeSpeed: 10,
+    deleteSpeed: 1,
+    delaySpeed: 1000,
+  });
+
+  return (
+    <p className={styles.description}>
+      <span dangerouslySetInnerHTML={{ __html: text }} />
+      <Cursor />
+    </p>
+  );
+};
+
+export default AnimatedDescription; */
+/* import { useEffect, useRef } from "react";
+import Typewriter from "typewriter-effect/dist/core";
+import styles from "./AnimatedDescription.module.css";
+
+const AnimatedDescription = () => {
+  const typewriterRef = useRef(null);
+
+  useEffect(() => {
+    const typewriter = new Typewriter(typewriterRef.current, {
+      delay: -1,
+      cursor: "|",
+    });
+
+    typewriter
+      .typeString(
+        "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth."
+      )
+      .typeString("<div style='margin-top: 10px;'><br><br></div>")
+      .typeString(
+        "b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients."
+      )
+      .pauseFor(2000)
+      .deleteAll(-1)
+      .start();
+
+    return () => {
+      typewriter.stop();
+    };
+  }, []);
+
+  return <p ref={typewriterRef} className={styles["description"]}></p>;
+};
+
+export default AnimatedDescription; */
+import { useEffect, useState, useRef } from "react";
+import { motion } from "framer-motion";
+import { ReactTyped } from "react-typed";
+import styles from "./AnimatedDescription.module.css";
+
+const useOnScreen = (ref) => {
+  const [isIntersecting, setIntersecting] = useState(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => setIntersecting(entry.isIntersecting),
+      {
+        threshold: 0.5, // Trigger when 50% of the element is in view
+      }
+    );
+
+    if (ref.current) {
+      observer.observe(ref.current);
+    }
+
+    return () => {
+      if (ref.current) {
+        observer.unobserve(ref.current);
+      }
+    };
+  }, [ref]);
+
+  return isIntersecting;
+};
+
+const AnimatedDescription = () => {
+  const ref = useRef();
+  const isVisible = useOnScreen(ref);
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: isVisible ? 1 : 0 }}
+      transition={{ duration: 0.5 }}
+    >
+      {isVisible && (
+        <p className={styles.description}>
+          <ReactTyped
+            strings={[
+              "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.<div style='margin-top: 10px;'><br><br></div>b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
+            ]}
+            typeSpeed={1}
+            backSpeed={1}
+            backDelay={2000}
+            loop
+            showCursor
+            cursorChar="|"
+          />
+        </p>
+      )}
+    </motion.div>
   );
 };
 

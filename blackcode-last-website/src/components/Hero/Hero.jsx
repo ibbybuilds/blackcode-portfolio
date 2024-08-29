@@ -22,11 +22,23 @@ import nextGenBgVideo from "/6th_Section_Background.webm";
 import globalPresenceBgVideoMp4 from "/global-text-comp.mp4";
 /* import premiumClientsBgVideo from "/Video_For_Premium.webm"; */
 import premiumClientsBgVideoMp4 from "/Video_For_Premium.mp4";
-import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
+/* import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription"; */
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 /* import swissVideo from "/Agency_Animation.webm"; */
+import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
+import { useEffect, useState } from "react";
 
 export const Hero = () => {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveIndex((prevIndex) => (prevIndex + 1) % 5); // 5 technologies
+    }, 1000); // Adjust timing as needed
+
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <div className={styles.container}>
       <div className={`${styles.section} ${styles["blackcode-section"]}`}>
@@ -108,10 +120,10 @@ export const Hero = () => {
           </div>
           <div className={styles.rightSection}>
             <AnimatedDescription
-              paragraphs={[
+            /*  paragraphs={[
                 "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.",
                 "b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
-              ]}
+              ]} */
             />
           </div>
         </div>
@@ -226,26 +238,48 @@ export const Hero = () => {
         ></video>
         <h2 className={styles.nextGenTitle}>
           <span className={styles["nextGen-title"]}>NEXT GEN</span>
-          <AnimatedWord text="TECHNOLOGY" />
+          <div className={styles["animatedWordContainer"]}>
+            <AnimatedWord />
+          </div>
         </h2>
         <div className={styles.technologiesContainer}>
-          <div className={styles.technology}>
+          <div
+            className={`${styles.technology} ${
+              activeIndex === 0 ? styles.active : ""
+            }`}
+          >
             <SiThreedotjs className={styles.techIcon} />
             <span>three.js</span>
           </div>
-          <div className={styles.technology}>
+          <div
+            className={`${styles.technology} ${
+              activeIndex === 1 ? styles.active : ""
+            }`}
+          >
             <SiUnrealengine className={styles.techIcon} />
             <span>Unreal Engine 5</span>
           </div>
-          <div className={styles.technology}>
+          <div
+            className={`${styles.technology} ${
+              activeIndex === 2 ? styles.active : ""
+            }`}
+          >
             <SiTensorflow className={styles.techIcon} />
             <span>TensorFlow</span>
           </div>
-          <div className={styles.technology}>
+          <div
+            className={`${styles.technology} ${
+              activeIndex === 3 ? styles.active : ""
+            }`}
+          >
             <FaReact className={styles.techIcon} />
             <span>PlayCanvas</span>
           </div>
-          <div className={styles.technology}>
+          <div
+            className={`${styles.technology} ${
+              activeIndex === 4 ? styles.active : ""
+            }`}
+          >
             <SiUnity className={styles.techIcon} />
             <span>Unity</span>
           </div>

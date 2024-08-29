@@ -1,7 +1,7 @@
 /* eslint-disable react/prop-types */
-import { motion, useInView } from "framer-motion";
+/* import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import styles from "./AnimatedWord.module.css"
+import styles from "./AnimatedWord.module.css";
 
 const AnimatedWord = ({ text }) => {
   const ref = useRef(null);
@@ -32,6 +32,85 @@ const AnimatedWord = ({ text }) => {
         </motion.span>
       ))}
     </motion.p>
+  );
+};
+
+export default AnimatedWord; */
+/* import styles from "./AnimatedWord.module.css";
+import { useTypewriter, Cursor } from "react-simple-typewriter";
+
+const AnimatedWord = () => {
+  const [word] = useTypewriter({
+    words: ["TECHNOLOGY", "SOLUTIONS", "SYSTEM", "INNOVATION"],
+    loop: {},
+  });
+
+  return (
+    <div className={styles.wordContainer}>
+      <span className={styles.word}>
+        {word}
+        <Cursor />
+      </span>
+    </div>
+  );
+};
+
+export default AnimatedWord; */
+import { useEffect, useState, useRef } from "react";
+import { motion } from "framer-motion";
+import { ReactTyped } from "react-typed";
+import styles from "./AnimatedWord.module.css";
+
+const useOnScreen = (ref) => {
+  const [isIntersecting, setIntersecting] = useState(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => setIntersecting(entry.isIntersecting),
+      {
+        threshold: 0.5, // Trigger when 50% of the element is in view
+      }
+    );
+
+    if (ref.current) {
+      observer.observe(ref.current);
+    }
+
+    return () => {
+      if (ref.current) {
+        observer.unobserve(ref.current);
+      }
+    };
+  }, [ref]);
+
+  return isIntersecting;
+};
+
+const AnimatedWord = () => {
+  const ref = useRef();
+  const isVisible = useOnScreen(ref);
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: isVisible ? 1 : 0 }}
+      transition={{ duration: 0.5 }}
+    >
+      {isVisible && (
+        <span className={styles.word}>
+          <ReactTyped
+            strings={["TECHNOLOGY", "SOLUTIONS", "SYSTEM", "INNOVATION"]}
+            typeSpeed={50}
+            backSpeed={50}
+            backDelay={2000}
+            loop
+            showCursor
+            cursorChar="|"
+          />
+        </span>
+      )}
+    </motion.div>
   );
 };
 

@@ -48,6 +48,16 @@
   src: url("../../assets/fonts/Inter_24pt-Medium.ttf");
 }
 
+@font-face {
+  font-family: "Inter Regular";
+  src: url("../../assets/fonts/Inter_24pt-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Inter Light";
+  src: url("../../assets/fonts/Inter_24pt-Light.ttf");
+}
+
 /* HERO SECTION */
 
 .blackcode-section {
@@ -111,6 +121,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  opacity: 0.45;
 }
 
 .contentWrapper {
@@ -128,7 +139,7 @@
 .leftSection {
   width: 50%;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
 }
 
@@ -140,27 +151,16 @@
   font-family: "Poppins", sans-serif;
   max-width: 600px;
   margin: 0;
-  font-size: 5.8rem;
+  margin-left: 5.36rem;
+  font-size: 8.66rem;
   text-align: left;
+  line-height: 1;
 }
 
 /* .swissVideo {
   height: 100%;
   width: 100%;
 } */
-
-.rightSection p {
-  font-family: "Inter Medium", sans-serif;
-  max-width: 47.5rem;
-  margin-bottom: 1rem;
-  line-height: 1.2;
-  font-weight: 200;
-  font-size: 2rem;
-}
-
-.rightSection p:first-of-type {
-  margin-bottom: 40px;
-}
 
 /* GLOBAL PRESENCE SECTION */
 
@@ -355,6 +355,10 @@
   font-size: 100px;
 } */
 
+.animatedWordContainer {
+  height: 247px;
+}
+
 .technologiesContainer {
   margin-top: 123px;
   display: flex;
@@ -379,7 +383,11 @@
 .techIcon {
   font-size: 3rem;
   margin-right: 16px;
-  /* margin-bottom: 0.5rem; */
+}
+
+.active {
+  color: white;
+  transform: scale(1.2);
 }
 
 /* SAY HI SECTION */
@@ -472,12 +480,11 @@
   cursor: pointer;
 }
 
-/* Styles for screens up to 1919px wide */
-@media only screen and (max-width: 1919px) {
+/* Styles for screens up to 1919px wide */ /* 88% of original size */
+@media only screen and (min-width: 1536px) and (max-width: 1919px) {
   /* HERO SECTION */
 
   .brandName {
-    color: red;
     font-size: 6.32544rem;
   }
 
@@ -497,17 +504,9 @@
   }
 
   .title {
+    margin-left: 4.7168rem;
     max-width: 528px;
-    font-size: 5.104rem;
-  }
-
-  .rightSection p {
-    max-width: 41.8rem;
-    font-size: 1.76rem;
-  }
-
-  .rightSection p:first-of-type {
-    margin-bottom: 35.2px;
+    font-size: 7.6208rem;
   }
 
   /* GLOBAL PRESENCE SECTION */
@@ -552,6 +551,10 @@
 
   .nextGen-title {
     font-size: 8.8rem;
+  }
+
+  .animatedWordContainer {
+    height: 217.36px;
   }
 
   .technologiesContainer {
@@ -602,12 +605,11 @@
   }
 }
 
-/* Styles for screens up to 1535px wide */
-@media only screen and (max-width: 1535px) {
+/* Styles for screens up to 1535px wide */ /* 70% of original size */
+@media only screen and (min-width: 1366px) and (max-width: 1535px) {
   /* HERO SECTION */
   .brandName {
-    color: rgb(255, 0, 208);
-    font-size: 5.0316rem; /* 70% of original size */
+    font-size: 5.0316rem;
   }
 
   .socialIcons {
@@ -616,27 +618,19 @@
   }
 
   .socialIcons a {
-    font-size: 1.4441rem; /* 70% of original size */
+    font-size: 1.4441rem;
   }
 
   /* SWISS BOUTIQUE AGENCY SECTION */
 
   .contentWrapper {
-    padding: 0 3.0191rem;
+    padding: 0 3rem;
   }
 
   .title {
-    max-width: 420px; /* 70% of original size */
-    font-size: 4.06rem; /* 70% of original size */
-  }
-
-  .rightSection p {
-    max-width: 33.25rem; /* 70% of original size */
-    font-size: 1.4rem; /* 70% of original size */
-  }
-
-  .rightSection p:first-of-type {
-    margin-bottom: 40px;
+    margin-left: 3.75rem;
+    max-width: 420px;
+    font-size: 6.06rem;
   }
 
   /* GLOBAL PRESENCE SECTION */
@@ -683,6 +677,10 @@
 
   .nextGen-title {
     font-size: 7rem;
+  }
+
+  .animatedWordContainer {
+    height: 172.9px;
   }
 
   .technologiesContainer {
@@ -733,12 +731,11 @@
   }
 }
 
-/* Styles for screens up to 1365px wide */
-@media only screen and (max-width: 1365px) {
+/* Styles for screens up to 1365px wide */ /* 66% of original size */
+@media only screen and (min-width: 896px) and (max-width: 1365px) {
   /* HERO SECTION */
 
   .brandName {
-    color: blue;
     font-size: 4.74408rem;
   }
 
@@ -759,16 +756,7 @@
 
   .title {
     max-width: 396px;
-    font-size: 3.828rem;
-  }
-
-  .rightSection p {
-    max-width: 31.35rem;
-    font-size: 1.32rem;
-  }
-
-  .rightSection p:first-of-type {
-    margin-bottom: 26.4px;
+    font-size: 5.7156rem;
   }
 
   /* GLOBAL PRESENCE SECTION */
@@ -813,6 +801,10 @@
 
   .nextGen-title {
     font-size: 6.6rem;
+  }
+
+  .animatedWordContainer {
+    height: 163.02px;
   }
 
   .technologiesContainer {
@@ -863,12 +855,11 @@
   }
 }
 
-/* Styles for screens up to 895px wide */
-@media only screen and (max-width: 895px) {
+/* Styles for screens up to 895px wide */ /* 60% of original size */
+@media only screen and (min-width: 667px) and (max-width: 895px) {
   /* HERO SECTION */
 
   .brandName {
-    color: rgb(0, 200, 255);
     font-size: 4.3128rem;
   }
 
@@ -889,16 +880,7 @@
 
   .title {
     max-width: 360px;
-    font-size: 3.48rem;
-  }
-
-  .rightSection p {
-    max-width: 28.5rem;
-    font-size: 1.2rem;
-  }
-
-  .rightSection p:first-of-type {
-    margin-bottom: 24px;
+    font-size: 5.196em;
   }
 
   /* GLOBAL PRESENCE SECTION */
@@ -943,6 +925,10 @@
 
   .nextGen-title {
     font-size: 6rem;
+  }
+
+  .animatedWordContainer {
+    height: 148.2px;
   }
 
   .technologiesContainer {
