@@ -22,9 +22,10 @@ import nextGenBgVideo from "/6th_Section_Background.webm";
 import globalPresenceBgVideoMp4 from "/global-text-comp.mp4";
 /* import premiumClientsBgVideo from "/Video_For_Premium.webm"; */
 import premiumClientsBgVideoMp4 from "/Video_For_Premium.mp4";
-import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
+/* import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription"; */
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 /* import swissVideo from "/Agency_Animation.webm"; */
+import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 
 export const Hero = () => {
   return (
@@ -108,10 +109,10 @@ export const Hero = () => {
           </div>
           <div className={styles.rightSection}>
             <AnimatedDescription
-              paragraphs={[
+            /*  paragraphs={[
                 "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.",
                 "b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
-              ]}
+              ]} */
             />
           </div>
         </div>

@@ -1,7 +1,7 @@
 /* eslint-disable react/prop-types */
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import styles from "./AnimatedWord.module.css"
+import styles from "./AnimatedWord.module.css";
 
 const AnimatedWord = ({ text }) => {
   const ref = useRef(null);
@@ -36,3 +36,23 @@ const AnimatedWord = ({ text }) => {
 };
 
 export default AnimatedWord;
+/* import styles from "./AnimatedWord.module.css";
+import { useTypewriter, Cursor } from "react-simple-typewriter";
+
+const AnimatedWord = () => {
+  const [word] = useTypewriter({
+    words: ["TECHNOLOGY", "SOLUTIONS", "SYSTEM", "INNOVATION"],
+    loop: {},
+  });
+
+  return (
+    <div className={styles.wordContainer}>
+      <span className={styles.word}>
+        {word}
+        <Cursor />
+      </span>
+    </div>
+  );
+};
+
+export default AnimatedWord; */
