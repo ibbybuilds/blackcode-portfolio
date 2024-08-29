@@ -157,7 +157,7 @@ export const Hero = () => {
                 y="40%"
                 textAnchor="middle"
                 dominantBaseline="middle"
-                className={styles.clientsWord}
+                className={styles.presenceWord}
               >
                 PRESENCE
               </text>

@@ -90,12 +90,23 @@
   margin: 0;
 }
 
-.socialIcons {
+/* .socialIcons {
   position: absolute;
   bottom: 0;
   z-index: 1;
   display: flex;
   justify-content: center;
+  gap: 2.75rem;
+  margin-bottom: 4.938rem;
+} */
+
+.socialIcons {
+  position: absolute;
+  bottom: 0;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(1, 1fr);
   gap: 2.75rem;
   margin-bottom: 4.938rem;
 }
@@ -215,15 +226,16 @@
   font-size: 15.625rem;
 }
 
-.clientsWord {
-  transform: translateY(14.375rem);
+.presenceWord {
+  -webkit-transform: translateY(14.375rem);
+  transform: translateY(14.375rem); /* This is not working in Safari */
 }
 
 .gridContainer {
   font-family: "Inter Medium", sans-serif;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: repeat(2, 1fr);
+  grid-template-rows: repeat(1, 1fr);
   gap: 9.375rem;
   height: 30%;
   /* max-width: 80%;
@@ -308,7 +320,8 @@
 }
 
 .clientsWord {
-  transform: translateY(14.375rem);
+  -webkit-transform: translateY(14.375rem);
+  transform: translateY(14.375rem); /* This is not working in Safari */
 }
 
 /* BRANDS SECTION */
@@ -359,10 +372,19 @@
   height: 247px;
 }
 
-.technologiesContainer {
+/* .technologiesContainer {
   margin-top: 123px;
   display: flex;
   justify-content: center;
+  gap: 7rem; // This is not working in Safari
+  z-index: 1;
+} */
+
+.technologiesContainer {
+  margin-top: 123px;
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  grid-template-rows: repeat(1, 1fr);
   gap: 7rem;
   z-index: 1;
 }
@@ -370,6 +392,7 @@
 .technology {
   font-family: "Inter Medium", sans-serif;
   display: flex;
+  justify-content: center;
   align-items: center;
   font-size: 1.5rem;
   color: #888;
@@ -452,10 +475,20 @@
   align-items: center;
 }
 
-.socialIcons2 {
+/* .socialIcons2 {
   position: relative;
   z-index: 1;
   display: flex;
+  gap: 2.75rem;
+  margin-right: 11rem;
+} */
+
+.socialIcons2 {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(1, 1fr);
   gap: 2.75rem;
   margin-right: 11rem;
 }
@@ -515,7 +548,7 @@
     font-size: 13.75rem;
   }
 
-  .clientsWord {
+  .presenceWord {
     transform: translateY(12.65rem);
   }
 
@@ -639,7 +672,7 @@
     font-size: 10.9375rem;
   }
 
-  .clientsWord {
+  .presenceWord {
     transform: translateY(10.0625rem);
   }
 
@@ -765,7 +798,7 @@
     font-size: 10.3125rem;
   }
 
-  .clientsWord {
+  .presenceWord {
     transform: translateY(9.4875rem);
   }
 
@@ -889,7 +922,7 @@
     font-size: 9.375rem;
   }
 
-  .clientsWord {
+  .presenceWord {
     transform: translateY(8.625rem);
   }
 
