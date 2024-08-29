@@ -383,7 +383,11 @@
 .techIcon {
   font-size: 3rem;
   margin-right: 16px;
-  /* margin-bottom: 0.5rem; */
+}
+
+.active {
+  color: white;
+  transform: scale(1.2);
 }
 
 /* SAY HI SECTION */
