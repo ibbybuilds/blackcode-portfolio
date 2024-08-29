@@ -355,11 +355,8 @@
   font-size: 100px;
 } */
 
-.word {
-  font-family: "Poppins", sans-serif;
-  display: block;
-  font-size: 11rem;
-  margin: 0;
+.animatedWordContainer {
+  height: 247px;
 }
 
 .technologiesContainer {
@@ -552,6 +549,10 @@
     font-size: 8.8rem;
   }
 
+  .animatedWordContainer {
+    height: 217.36px;
+  }
+
   .technologiesContainer {
     margin-top: 108.24px;
     gap: 6.16rem;
@@ -674,6 +675,10 @@
     font-size: 7rem;
   }
 
+  .animatedWordContainer {
+    height: 172.9px;
+  }
+
   .technologiesContainer {
     margin-top: 86.1px;
     gap: 4.9rem;
@@ -794,6 +799,10 @@
     font-size: 6.6rem;
   }
 
+  .animatedWordContainer {
+    height: 163.02px;
+  }
+
   .technologiesContainer {
     margin-top: 81.18px;
     gap: 4.62rem;
@@ -912,6 +921,10 @@
 
   .nextGen-title {
     font-size: 6rem;
+  }
+
+  .animatedWordContainer {
+    height: 148.2px;
   }
 
   .technologiesContainer {

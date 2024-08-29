@@ -227,7 +227,9 @@ export const Hero = () => {
         ></video>
         <h2 className={styles.nextGenTitle}>
           <span className={styles["nextGen-title"]}>NEXT GEN</span>
-          <AnimatedWord text="TECHNOLOGY" />
+          <div className={styles["animatedWordContainer"]}>
+            <AnimatedWord />
+          </div>
         </h2>
         <div className={styles.technologiesContainer}>
           <div className={styles.technology}>
