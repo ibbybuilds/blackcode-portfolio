@@ -14,17 +14,16 @@ import {
   SiTensorflow,
   SiUnity,
 } from "react-icons/si";
-import blackcodeBgVideo from "/Hero_Section_Background.webm";
-import boutiqueBgVideo from "/2nd_Section_Background.webm";
-import boutiqueBgVideoMp4 from "/second-bg-comp.mp4";
-import nextGenBgVideo from "/6th_Section_Background.webm";
-/* import globalPresenceBgVideo from "/Video_Global_Text_2~1.webm"; */
-import globalPresenceBgVideoMp4 from "/global-text-comp.mp4";
-/* import premiumClientsBgVideo from "/Video_For_Premium.webm"; */
-import premiumClientsBgVideoMp4 from "/Video_For_Premium.mp4";
-/* import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription"; */
+import blackcodeBgVideoWebm from "/Blackcode-W.webm";
+import blackcodeBgVideoMp4 from "/Blackcode-M.mp4";
+import agencyBgVideoMp4 from "/Agency-M.mp4"; /* For this we're just using mp4 format */
+import globalBgVideoWebm from "/Global-W.webm";
+import globalBgVideoMp4 from "/Global-M.mp4";
+import premiumBgVideoWebm from "/Premium-W.webm";
+import premiumBgVideoMp4 from "/Premium-M.mp4";
+import nextGenBgVideoWebm from "/NextGen-W.webm";
+import nextGenBgVideoMp4 from "/NextGen-M.mp4";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
-/* import swissVideo from "/Agency_Animation.webm"; */
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import { useEffect, useState } from "react";
 
@@ -43,14 +42,17 @@ export const Hero = () => {
     <div className={styles.container}>
       <div className={`${styles.section} ${styles["blackcode-section"]}`}>
         <video
-          src={blackcodeBgVideo}
           autoPlay
           loop
           muted
           playsInline
           preload="auto"
           className={styles.backgroundVideo}
-        ></video>
+        >
+          <source src={blackcodeBgVideoWebm} type="video/webm"></source>
+          <source src={blackcodeBgVideoMp4} type="video/mp4"></source>
+          Your browser does not support the video tag.
+        </video>
         <div className={styles.content}>
           <h1 className={styles.brandName}>b/ackcode_</h1>
         </div>
@@ -102,8 +104,7 @@ export const Hero = () => {
           playsInline
           className={styles.backgroundVideo}
         >
-          <source src={boutiqueBgVideo} type="video/webm"></source>
-          <source src={boutiqueBgVideoMp4} type="video/mp4"></source>
+          <source src={agencyBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
         <div className={styles.contentWrapper}>
@@ -133,13 +134,11 @@ export const Hero = () => {
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
           >
-            <video
-              src={globalPresenceBgVideoMp4}
-              autoPlay
-              muted
-              loop
-              playsInline
-            ></video>
+            <video autoPlay muted loop playsInline>
+              <source src={globalBgVideoWebm} type="video/webm"></source>
+              <source src={globalBgVideoMp4} type="video/mp4"></source>
+              Your browser does not support the video tag.
+            </video>
           </div>
           <svg className={styles.svgGlobal}>
             <clipPath id="text-overlay-global" className={styles.clipGlobal}>
@@ -187,13 +186,11 @@ export const Hero = () => {
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
           >
-            <video
-              src={premiumClientsBgVideoMp4}
-              autoPlay
-              muted
-              loop
-              playsInline
-            ></video>
+            <video autoPlay muted loop playsInline>
+              <source src={premiumBgVideoWebm} type="video/webm"></source>
+              <source src={premiumBgVideoMp4} type="video/mp4"></source>
+              Your browser does not support the video tag.
+            </video>
           </div>
           <svg className={styles.svgPremium}>
             <clipPath id="text-overlay-premium" className={styles.clipPremium}>
@@ -229,13 +226,16 @@ export const Hero = () => {
         className={`${styles.section} ${styles.sticky} ${styles.nextGenSection}`}
       >
         <video
-          src={nextGenBgVideo}
           autoPlay
           loop
           muted
           playsInline
           className={styles.backgroundVideo}
-        ></video>
+        >
+          <source src={nextGenBgVideoWebm} type="video/webm"></source>
+          <source src={nextGenBgVideoMp4} type="video/mp4"></source>
+          Your browser does not support the video tag.
+        </video>
         <h2 className={styles.nextGenTitle}>
           <span className={styles["nextGen-title"]}>NEXT GEN</span>
           <div className={styles["animatedWordContainer"]}>
