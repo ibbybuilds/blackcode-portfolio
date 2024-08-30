@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { /* useEffect, */ useRef, useState } from "react";
 import styles from "./Carousel.module.css";
 
 export const Carousel = () => {
@@ -7,13 +7,13 @@ export const Carousel = () => {
   const [startX, setStartX] = useState(0);
   const [scrollLeft, setScrollLeft] = useState(0);
 
-  useEffect(() => {
+  /* useEffect(() => {
     if (itemsRef.current) {
       const scrollWidth = itemsRef.current.scrollWidth;
       const clientWidth = itemsRef.current.clientWidth;
       itemsRef.current.scrollLeft = (scrollWidth - clientWidth) / 2;
     }
-  }, []);
+  }, []); */
 
   const handleOnMouseDown = (e) => {
     setIsMouseDown(true);
