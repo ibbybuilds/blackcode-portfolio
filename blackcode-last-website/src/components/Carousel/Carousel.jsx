@@ -7,6 +7,8 @@ export const Carousel = () => {
   const [startX, setStartX] = useState(0);
   const [scrollLeft, setScrollLeft] = useState(0);
 
+  /* The following useEffect I commented out it's useful for setting the starting position of the carousel */
+
   /* useEffect(() => {
     if (itemsRef.current) {
       const scrollWidth = itemsRef.current.scrollWidth;

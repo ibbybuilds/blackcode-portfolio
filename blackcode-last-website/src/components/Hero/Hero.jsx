@@ -26,9 +26,11 @@ import nextGenBgVideoMp4 from "/NextGen-M.mp4";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import { useEffect, useState } from "react";
+import { motion } from "framer-motion";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [isHovered, setIsHovered] = useState(false);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -287,7 +289,9 @@ export const Hero = () => {
       </div>
       <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
         <div className={styles.btnContainer}>
-          <button className={styles.sayHiButton}>Say Hi</button>
+          <motion.button className={styles["animated-button"]}>
+            <span className={styles.buttonText}>Say Hi</span>
+          </motion.button>
         </div>
         <div className={styles.footer}>
           <p className={styles["footer-brand-name"]}>b/ackcode_</p>
