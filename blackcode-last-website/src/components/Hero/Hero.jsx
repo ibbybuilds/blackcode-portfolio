@@ -5,15 +5,11 @@ import {
   FaInstagram,
   FaFacebook,
   FaWhatsapp,
+  FaUnity,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
-import { FaReact } from "react-icons/fa";
-import {
-  SiThreedotjs,
-  SiUnrealengine,
-  SiTensorflow,
-  SiUnity,
-} from "react-icons/si";
+import { SiPlaycanvas } from "react-icons/si";
+import { SiThreedotjs, SiUnrealengine, SiTensorflow } from "react-icons/si";
 import blackcodeBgVideoWebm from "/Blackcode-W.webm";
 import blackcodeBgVideoMp4 from "/Blackcode-M.mp4";
 import agencyBgVideoMp4 from "/Agency-M.mp4"; /* For this we're just using mp4 format */
@@ -27,10 +23,10 @@ import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
+import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [isHovered, setIsHovered] = useState(false);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -111,23 +107,10 @@ export const Hero = () => {
         </video>
         <div className={styles.contentWrapper}>
           <div className={styles.leftSection}>
-            {/* <video
-              src={swissVideo}
-              autoPlay
-              muted
-              loop
-              playsInline
-              className={styles.swissVideo}
-            ></video> */}
-            <h2 className={styles.title}>SWISS BOUTIQUE AGENCY</h2>
+            <AgencyAnimation />
           </div>
           <div className={styles.rightSection}>
-            <AnimatedDescription
-            /*  paragraphs={[
-                "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.",
-                "b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
-              ]} */
-            />
+            <AnimatedDescription />
           </div>
         </div>
       </div>
@@ -274,7 +257,7 @@ export const Hero = () => {
               activeIndex === 3 ? styles.active : ""
             }`}
           >
-            <FaReact className={styles.techIcon} />
+            <SiPlaycanvas className={styles.techIcon} />
             <span>PlayCanvas</span>
           </div>
           <div
@@ -282,7 +265,7 @@ export const Hero = () => {
               activeIndex === 4 ? styles.active : ""
             }`}
           >
-            <SiUnity className={styles.techIcon} />
+            <FaUnity className={styles.techIcon} />
             <span>Unity</span>
           </div>
         </div>

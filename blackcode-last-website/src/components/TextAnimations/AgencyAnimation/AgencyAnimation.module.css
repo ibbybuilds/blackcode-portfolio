@@ -1,0 +1,45 @@
+.agency {
+  font-family: "Poppins", sans-serif;
+  max-width: 600px;
+  margin: 0;
+  margin-left: 5.36rem;
+  font-size: 8.66rem;
+  text-align: left;
+  line-height: 1;
+}
+
+/* Styles for screens up to 1919px wide */ /* 88% of original size */
+@media only screen and (min-width: 1536px) and (max-width: 1919px) {
+  .agency {
+    margin-left: 4.7168rem;
+    max-width: 528px;
+    font-size: 7.6208rem;
+  }
+}
+
+/* Styles for screens up to 1535px wide */ /* 70% of original size */
+@media only screen and (min-width: 1366px) and (max-width: 1535px) {
+  .agency {
+    margin-left: 3.75rem;
+    max-width: 420px;
+    font-size: 6.06rem;
+  }
+}
+
+/* Styles for screens up to 1365px wide */ /* 66% of original size */
+@media only screen and (min-width: 896px) and (max-width: 1365px) {
+  .agency {
+    margin-left: 3.54rem;
+    max-width: 396px;
+    font-size: 5.7156rem;
+  }
+}
+
+/* Styles for screens up to 895px wide */ /* 60% of original size */
+@media only screen and (min-width: 667px) and (max-width: 895px) {
+  .agency {
+    margin-left: 3.22rem;
+    max-width: 360px;
+    font-size: 5.196em;
+  }
+}
