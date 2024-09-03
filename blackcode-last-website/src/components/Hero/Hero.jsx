@@ -186,7 +186,6 @@ export const Hero = () => {
                 dominantBaseline="middle"
               >
                 PREMIUM
-                {/* <tspan x="50%" dy="14.375rem">CLIENTS</tspan> */}
               </text>
               <text
                 x="50%"

@@ -270,6 +270,15 @@
   background-repeat: no-repeat;
 }
 
+.wrapperPremiumContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .wrapperPremium {
   position: relative;
   width: 100%;

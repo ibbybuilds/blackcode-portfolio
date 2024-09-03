@@ -172,11 +172,6 @@ const AnimatedDescription = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.1 });
 
-  /* const variants = {
-    hidden: { opacity: 0 },
-    visible: { opacity: 1 },
-  }; */
-
   return (
     <motion.div
       ref={ref}
