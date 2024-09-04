@@ -39,9 +39,28 @@ import swatchVideo from "/Portfolio/Edited_Swatch BBold.webm";
 import metatribesVikingVideo from "/Portfolio/Edited_Metatribes Trailer Viking Final Voiceover v 2.webm";
 import paulForrestVideo from "/Portfolio/Edited_Paul Forrest - Hearts Passion.webm";
 import montbrillantVideo from "/Portfolio/Edited_Montbrillant.webm";
+import { DateTime } from "luxon";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
+
+  const nowSwitzerland = DateTime.now().setZone("Europe/Zurich");
+  const {
+    hour: hourSwitzerland,
+    minute: minuteSwitzerland,
+    second: secondSwitzerland,
+  } = nowSwitzerland.reconfigure({
+    numberingSystem: "beng",
+  });
+
+  const nowSerbia = DateTime.now().setZone("Europe/Belgrade");
+  const {
+    hour: hourSerbia,
+    minute: minuteSerbia,
+    second: secondSerbia,
+  } = nowSerbia.reconfigure({
+    numberingSystem: "beng",
+  });
 
   const firstCarouselVideos = [
     bojanVideo,
@@ -198,17 +217,23 @@ export const Hero = () => {
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
             <p className={styles.countryName}>Switzerland</p>
-            <span className={styles.timeDisplay}>14:40:12</span>
+            <span
+              className={styles.timeDisplay}
+            >{`${hourSwitzerland}:${minuteSwitzerland}:${secondSwitzerland}`}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Novi Sad</p>
             <p className={styles.countryName}>Serbia</p>
-            <span className={styles.timeDisplay}>19:40:12</span>
+            <span
+              className={styles.timeDisplay}
+            >{`${hourSerbia}:${minuteSerbia}:${secondSerbia}`}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Neuchatel</p>
             <p className={styles.countryName}>Switzerland</p>
-            <span className={styles.timeDisplay}>22:40:12</span>
+            <span
+              className={styles.timeDisplay}
+            >{`${hourSwitzerland}:${minuteSwitzerland}:${secondSwitzerland}`}</span>
           </div>
         </div>
       </div>

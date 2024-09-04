@@ -354,9 +354,7 @@
 }
 
 .brands-carousel-section.sticky {
-  position: sticky;
   top: -200px;
-  z-index: -1;
 }
 
 /* NEXT GEN SECTION */
