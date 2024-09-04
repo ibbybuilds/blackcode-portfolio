@@ -26,9 +26,41 @@ import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedD
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
+import bojanVideo from "/Portfolio/Edited_Bojan.webm";
+import norqainVideo from "/Portfolio/Edited_Norqain.webm";
+import challengerVideo from "/Portfolio/Edited_Engineer M Challenger_first chronometer ma.webm";
+import laMaisonVideo from "/Portfolio/Edited_Fête à la maison.webm";
+import laPierretteVideo from "/Portfolio/Edited_La Pierrette 2016.webm";
+import lacosteVideo from "/Portfolio/Edited_LACOSTE 12 12.webm";
+import louisMoinetVideo from "/Portfolio/Edited_Louis Moinet - Memoris 200th Anniversary.webm";
+import metatribesSamuraiVideo from "/Portfolio/Metatribes-Trailer-Samurai-v-1-3.webm";
+import metatribesTouaregVideo from "/Portfolio/Edited_Metatribes Trailer Touareg Final nocolo 2.webm";
+import swatchVideo from "/Portfolio/Edited_Swatch BBold.webm";
+import metatribesVikingVideo from "/Portfolio/Edited_Metatribes Trailer Viking Final Voiceover v 2.webm";
+import paulForrestVideo from "/Portfolio/Edited_Paul Forrest - Hearts Passion.webm";
+import montbrillantVideo from "/Portfolio/Edited_Montbrillant.webm";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
+
+  const firstCarouselVideos = [
+    bojanVideo,
+    norqainVideo,
+    challengerVideo,
+    laMaisonVideo,
+    laPierretteVideo,
+    lacosteVideo,
+    louisMoinetVideo,
+  ];
+
+  const secondCarouselVideos = [
+    metatribesSamuraiVideo,
+    metatribesTouaregVideo,
+    swatchVideo,
+    metatribesVikingVideo,
+    paulForrestVideo,
+    montbrillantVideo,
+  ];
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -217,8 +249,8 @@ export const Hero = () => {
       <div
         className={`${styles.section} ${styles.sticky} ${styles["brands-carousel-section"]}`}
       >
-        <Carousel />
-        <Carousel />
+        <Carousel videos={firstCarouselVideos} />
+        <Carousel videos={secondCarouselVideos} />
       </div>
       <div
         className={`${styles.section} ${styles.sticky} ${styles.nextGenSection}`}

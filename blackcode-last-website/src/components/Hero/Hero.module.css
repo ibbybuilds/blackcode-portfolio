@@ -349,6 +349,14 @@
   background-size: cover;
   background-position: top center;
   background-repeat: no-repeat;
+  background-repeat: no-repeat;
+  height: calc(100vh + 200px);
+}
+
+.brands-carousel-section.sticky {
+  position: sticky;
+  top: -200px;
+  z-index: -1;
 }
 
 /* NEXT GEN SECTION */
