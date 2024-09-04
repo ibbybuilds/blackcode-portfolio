@@ -44,6 +44,10 @@ import { DateTime } from "luxon";
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
+  const padTime = (num) => {
+    return num.toString().padStart(2, "0");
+  };
+
   const nowSwitzerland = DateTime.now().setZone("Europe/Zurich");
   const {
     hour: hourSwitzerland,
@@ -61,6 +65,14 @@ export const Hero = () => {
   } = nowSerbia.reconfigure({
     numberingSystem: "beng",
   });
+
+  // Format time strings with padding
+  const switzerlandTime = `${padTime(hourSwitzerland)}:${padTime(
+    minuteSwitzerland
+  )}:${padTime(secondSwitzerland)}`;
+  const serbiaTime = `${padTime(hourSerbia)}:${padTime(minuteSerbia)}:${padTime(
+    secondSerbia
+  )}`;
 
   const firstCarouselVideos = [
     bojanVideo,
@@ -217,23 +229,17 @@ export const Hero = () => {
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
             <p className={styles.countryName}>Switzerland</p>
-            <span
-              className={styles.timeDisplay}
-            >{`${hourSwitzerland}:${minuteSwitzerland}:${secondSwitzerland}`}</span>
+            <span className={styles.timeDisplay}>{switzerlandTime}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Novi Sad</p>
             <p className={styles.countryName}>Serbia</p>
-            <span
-              className={styles.timeDisplay}
-            >{`${hourSerbia}:${minuteSerbia}:${secondSerbia}`}</span>
+            <span className={styles.timeDisplay}>{serbiaTime}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Neuchatel</p>
             <p className={styles.countryName}>Switzerland</p>
-            <span
-              className={styles.timeDisplay}
-            >{`${hourSwitzerland}:${minuteSwitzerland}:${secondSwitzerland}`}</span>
+            <span className={styles.timeDisplay}>{switzerlandTime}</span>
           </div>
         </div>
       </div>
