@@ -56,7 +56,7 @@ export const Hero = () => {
         </div>
         <div className={styles.socialIcons}>
           <a
-            /* href="https://linkedin.com/your-profile" */
+            href="https://www.linkedin.com/company/b-ackcode-sa/mycompany/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -70,14 +70,14 @@ export const Hero = () => {
             <FaXTwitter />
           </a>
           <a
-            /* href="https://instagram.com/your-profile" */
+            href="https://instagram.com/blackcode.ch/"
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaInstagram />
           </a>
           <a
-            /* href="https://facebook.com/your-profile" */
+            href="https://www.facebook.com/profile.php?id=61564961172268"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -281,7 +281,7 @@ export const Hero = () => {
             <div className={styles.socialIcons2}>
               <span className={styles.email}>inquiries@blackcode.ch</span>
               <a
-                /* href="https://linkedin.com/your-profile" */
+                href="https://www.linkedin.com/company/b-ackcode-sa/mycompany/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -295,14 +295,14 @@ export const Hero = () => {
                 <FaXTwitter />
               </a>
               <a
-                /* href="https://instagram.com/your-profile" */
+                href="https://instagram.com/blackcode.ch/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <FaInstagram />
               </a>
               <a
-                /* href="https://facebook.com/your-profile" */
+                href="https://www.facebook.com/profile.php?id=61564961172268"
                 target="_blank"
                 rel="noopener noreferrer"
               >

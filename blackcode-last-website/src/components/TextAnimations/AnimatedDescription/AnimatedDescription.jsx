@@ -170,7 +170,7 @@ import { useRef } from "react";
 
 const AnimatedDescription = () => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, amount: 0.1 });
+  const isInView = useInView(ref, { once: true, amount: 1 });
 
   return (
     <motion.div
