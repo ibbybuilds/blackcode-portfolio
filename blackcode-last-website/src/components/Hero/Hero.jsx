@@ -13,8 +13,10 @@ import { SiThreedotjs, SiUnrealengine, SiTensorflow } from "react-icons/si";
 import blackcodeBgVideoWebm from "/Blackcode-W.webm";
 import blackcodeBgVideoMp4 from "/Blackcode-M.mp4";
 import agencyBgVideoMp4 from "/Agency-M.mp4"; /* For this we're just using mp4 format */
-import globalBgVideoWebm from "/Global-W.webm";
-import globalBgVideoMp4 from "/Global-M.mp4";
+import globalBgVideoWebm from "/Global-Bg-W.webm";
+import globalBgVideoMp4 from "/Global-Bg-M.mp4";
+import globalLettersBgVideoWebm from "/Global-W.webm";
+import globalLettersBgVideoMp4 from "/Global-M.mp4";
 import premiumBgVideoWebm from "/Premium-W.webm";
 import premiumBgVideoMp4 from "/Premium-M.mp4";
 import nextGenBgVideoWebm from "/NextGen-W.webm";
@@ -115,13 +117,25 @@ export const Hero = () => {
         </div>
       </div>
       <div className={`${styles.section} ${styles["global-presence-section"]}`}>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className={styles.globalPresenceBgVideo}
+        >
+          <source src={globalBgVideoWebm} type="video/webm"></source>
+          <source src={globalBgVideoMp4} type="video/mp4"></source>
+          Your browser does not support the video tag.
+        </video>
         <div className={styles.wrapperGlobal}>
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
           >
             <video autoPlay muted loop playsInline>
-              <source src={globalBgVideoWebm} type="video/webm"></source>
-              <source src={globalBgVideoMp4} type="video/mp4"></source>
+              <source src={globalLettersBgVideoWebm} type="video/webm"></source>
+              <source src={globalLettersBgVideoMp4} type="video/mp4"></source>
               Your browser does not support the video tag.
             </video>
           </div>
@@ -271,7 +285,12 @@ export const Hero = () => {
       </div>
       <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
         <div className={styles.btnContainer}>
-          <motion.button className={styles["animated-button"]}>
+          <motion.button
+            className={styles["animated-button"]}
+            onClick={() =>
+              (window.location.href = "mailto:inquiries@blackcode.ch")
+            }
+          >
             <span className={styles.buttonText}>Say Hi</span>
           </motion.button>
         </div>
