@@ -1,5 +1,19 @@
 import { /* useEffect, */ useRef, useState } from "react";
 import styles from "./Carousel.module.css";
+import bojanVideo from "/Portfolio/Edited_Bojan.webm";
+import norqainVideo from "/Portfolio/Edited_Norqain.webm";
+import challengerVideo from "/Portfolio/Edited_Engineer M Challenger_first chronometer ma.webm";
+import laMaisonVideo from "/Portfolio/Edited_Fête à la maison.webm";
+import laPierretteVideo from "/Portfolio/Edited_La Pierrette 2016.webm";
+import lacosteVideo from "/Portfolio/Edited_LACOSTE 12 12.webm";
+import louisMoinetVideo from "/Portfolio/Edited_Louis Moinet - Memoris 200th Anniversary.webm";
+/* import Video from "/Portfolio/";
+import Video from "/Portfolio/";
+import Video from "/Portfolio/";
+import Video from "/Portfolio/";
+import Video from "/Portfolio/";
+import Video from "/Portfolio/";
+import Video from "/Portfolio/"; */
 
 export const Carousel = () => {
   const itemsRef = useRef();
@@ -48,17 +62,83 @@ export const Carousel = () => {
       onMouseUp={handleOnMouseUp}
       onMouseMove={handleOnMouseMove}
     >
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
-      <div className={styles["img-container"]} draggable="false"></div>
+      <div className={styles["img-container"]} draggable="false">
+        <video
+          src={bojanVideo}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className={styles.video}
+        ></video>
+      </div>
+      <div className={styles["img-container"]} draggable="false">
+        <video
+          src={norqainVideo}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className={styles.video}
+        ></video>
+      </div>
+      <div className={styles["img-container"]} draggable="false">
+        <video
+          src={challengerVideo}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className={styles.video}
+        ></video>
+      </div>
+      <div className={styles["img-container"]} draggable="false">
+        <video
+          src={laMaisonVideo}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className={styles.video}
+        ></video>
+      </div>
+      <div className={styles["img-container"]} draggable="false">
+        <video
+          src={laPierretteVideo}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className={styles.video}
+        ></video>
+      </div>
+      <div className={styles["img-container"]} draggable="false">
+        <video
+          src={lacosteVideo}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className={styles.video}
+        ></video>
+      </div>
+      <div className={styles["img-container"]} draggable="false">
+        <video
+          src={louisMoinetVideo}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className={styles.video}
+        ></video>
+      </div>
     </div>
   );
 };

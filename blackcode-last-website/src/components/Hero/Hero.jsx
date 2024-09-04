@@ -65,7 +65,7 @@ export const Hero = () => {
             <FaLinkedin />
           </a>
           <a
-            /* href="https://twitter.com/your-profile" */
+            href="https://x.com/blackcode____"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -86,7 +86,7 @@ export const Hero = () => {
             <FaFacebook />
           </a>
           <a
-            /* href="https://wa.me/your-whatsapp-number" */
+            href="https://wa.link/v7ctrf"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -307,7 +307,7 @@ export const Hero = () => {
                 <FaLinkedin />
               </a>
               <a
-                /* href="https://twitter.com/your-profile" */
+                href="https://x.com/blackcode____"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -328,7 +328,7 @@ export const Hero = () => {
                 <FaFacebook />
               </a>
               <a
-                /* href="https://wa.me/your-whatsapp-number" */
+                href="https://wa.link/v7ctrf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
