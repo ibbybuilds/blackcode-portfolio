@@ -5,20 +5,18 @@ import {
   FaInstagram,
   FaFacebook,
   FaWhatsapp,
+  FaUnity,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
-import { FaReact } from "react-icons/fa";
-import {
-  SiThreedotjs,
-  SiUnrealengine,
-  SiTensorflow,
-  SiUnity,
-} from "react-icons/si";
+import { SiPlaycanvas } from "react-icons/si";
+import { SiThreedotjs, SiUnrealengine, SiTensorflow } from "react-icons/si";
 import blackcodeBgVideoWebm from "/Blackcode-W.webm";
 import blackcodeBgVideoMp4 from "/Blackcode-M.mp4";
 import agencyBgVideoMp4 from "/Agency-M.mp4"; /* For this we're just using mp4 format */
-import globalBgVideoWebm from "/Global-W.webm";
-import globalBgVideoMp4 from "/Global-M.mp4";
+import globalBgVideoWebm from "/Global-Bg-W.webm";
+import globalBgVideoMp4 from "/Global-Bg-M.mp4";
+import globalLettersBgVideoWebm from "/Global-W.webm";
+import globalLettersBgVideoMp4 from "/Global-M.mp4";
 import premiumBgVideoWebm from "/Premium-W.webm";
 import premiumBgVideoMp4 from "/Premium-M.mp4";
 import nextGenBgVideoWebm from "/NextGen-W.webm";
@@ -26,6 +24,8 @@ import nextGenBgVideoMp4 from "/NextGen-M.mp4";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import { useEffect, useState } from "react";
+import { motion } from "framer-motion";
+import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -58,7 +58,7 @@ export const Hero = () => {
         </div>
         <div className={styles.socialIcons}>
           <a
-            /* href="https://linkedin.com/your-profile" */
+            href="https://www.linkedin.com/company/b-ackcode-sa/mycompany/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -72,14 +72,14 @@ export const Hero = () => {
             <FaXTwitter />
           </a>
           <a
-            /* href="https://instagram.com/your-profile" */
+            href="https://instagram.com/blackcode.ch/"
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaInstagram />
           </a>
           <a
-            /* href="https://facebook.com/your-profile" */
+            href="https://www.facebook.com/profile.php?id=61564961172268"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -109,34 +109,33 @@ export const Hero = () => {
         </video>
         <div className={styles.contentWrapper}>
           <div className={styles.leftSection}>
-            {/* <video
-              src={swissVideo}
-              autoPlay
-              muted
-              loop
-              playsInline
-              className={styles.swissVideo}
-            ></video> */}
-            <h2 className={styles.title}>SWISS BOUTIQUE AGENCY</h2>
+            <AgencyAnimation />
           </div>
           <div className={styles.rightSection}>
-            <AnimatedDescription
-            /*  paragraphs={[
-                "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.",
-                "b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
-              ]} */
-            />
+            <AnimatedDescription />
           </div>
         </div>
       </div>
       <div className={`${styles.section} ${styles["global-presence-section"]}`}>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className={styles.globalPresenceBgVideo}
+        >
+          <source src={globalBgVideoWebm} type="video/webm"></source>
+          <source src={globalBgVideoMp4} type="video/mp4"></source>
+          Your browser does not support the video tag.
+        </video>
         <div className={styles.wrapperGlobal}>
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
           >
             <video autoPlay muted loop playsInline>
-              <source src={globalBgVideoWebm} type="video/webm"></source>
-              <source src={globalBgVideoMp4} type="video/mp4"></source>
+              <source src={globalLettersBgVideoWebm} type="video/webm"></source>
+              <source src={globalLettersBgVideoMp4} type="video/mp4"></source>
               Your browser does not support the video tag.
             </video>
           </div>
@@ -201,7 +200,6 @@ export const Hero = () => {
                 dominantBaseline="middle"
               >
                 PREMIUM
-                {/* <tspan x="50%" dy="14.375rem">CLIENTS</tspan> */}
               </text>
               <text
                 x="50%"
@@ -272,7 +270,7 @@ export const Hero = () => {
               activeIndex === 3 ? styles.active : ""
             }`}
           >
-            <FaReact className={styles.techIcon} />
+            <SiPlaycanvas className={styles.techIcon} />
             <span>PlayCanvas</span>
           </div>
           <div
@@ -280,14 +278,21 @@ export const Hero = () => {
               activeIndex === 4 ? styles.active : ""
             }`}
           >
-            <SiUnity className={styles.techIcon} />
+            <FaUnity className={styles.techIcon} />
             <span>Unity</span>
           </div>
         </div>
       </div>
       <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
         <div className={styles.btnContainer}>
-          <button className={styles.sayHiButton}>Say Hi</button>
+          <motion.button
+            className={styles["animated-button"]}
+            onClick={() =>
+              (window.location.href = "mailto:inquiries@blackcode.ch")
+            }
+          >
+            <span className={styles.buttonText}>Say Hi</span>
+          </motion.button>
         </div>
         <div className={styles.footer}>
           <p className={styles["footer-brand-name"]}>b/ackcode_</p>
@@ -295,7 +300,7 @@ export const Hero = () => {
             <div className={styles.socialIcons2}>
               <span className={styles.email}>inquiries@blackcode.ch</span>
               <a
-                /* href="https://linkedin.com/your-profile" */
+                href="https://www.linkedin.com/company/b-ackcode-sa/mycompany/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -309,14 +314,14 @@ export const Hero = () => {
                 <FaXTwitter />
               </a>
               <a
-                /* href="https://instagram.com/your-profile" */
+                href="https://instagram.com/blackcode.ch/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <FaInstagram />
               </a>
               <a
-                /* href="https://facebook.com/your-profile" */
+                href="https://www.facebook.com/profile.php?id=61564961172268"
                 target="_blank"
                 rel="noopener noreferrer"
               >

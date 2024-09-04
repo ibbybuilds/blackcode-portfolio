@@ -1,11 +1,11 @@
 .carousel {
-  border: 1px solid red;
+  /* border: 1px solid red; */
   width: 100%;
   height: 300px;
   display: flex;
-  overflow-x: auto;
+  overflow-x: scroll;
   align-items: center;
-  justify-content: space-around;
+  justify-content: flex-start;
   scrollbar-color: transparent transparent;
   user-select: none;
   scrollbar-width: 100px; /* For Firefox */
@@ -22,20 +22,24 @@
 
 .img-container {
   /* box-sizing: border-box; */
-  background-color: rgb(211, 211, 211);
+  border: 2px solid #fff;
   margin: 0 50px;
-  min-width: 200px;
-  /* width: 200px; */
+  /* min-width: 200px; */
+  width: 200px;
   height: 200px;
+  flex-shrink: 0; /* Prevent shrinking */
 }
 
 .img-container:nth-child(odd) {
-  background-color: #0a38ee;
+  border: 2px solid #0a38ee;
+  background-color: transparent;
 }
 
 .img-container:first-of-type {
-  background-color: rgb(248, 126, 5);
+  border: 2px solid rgb(248, 126, 5);
+  background-color: transparent;
 }
 .img-container:last-of-type {
-  background-color: rgb(47, 255, 0);
+  border: 2px solid rgb(47, 255, 0);
+  background-color: transparent;
 }

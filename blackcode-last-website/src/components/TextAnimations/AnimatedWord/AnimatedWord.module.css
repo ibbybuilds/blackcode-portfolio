@@ -8,6 +8,11 @@
   src: url("../../../assets/fonts/Poppins-Light.ttf");
 }
 
+@font-face {
+  font-family: "Poppins Thin";
+  src: url("../../../assets/fonts/Poppins-Thin.ttf");
+}
+
 .word {
   font-family: "Poppins", sans-serif;
   display: block;
@@ -17,7 +22,7 @@
 }
 
 .word :global(.typed-cursor) {
-  font-family: "Poppins Light";
+  font-family: "Poppins Thin";
   position: absolute;
 }
 

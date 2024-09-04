@@ -101,7 +101,7 @@ const AnimatedDescription = () => {
 };
 
 export default AnimatedDescription; */
-import { useEffect, useState, useRef } from "react";
+/* import { useEffect, useState, useRef } from "react";
 import { motion } from "framer-motion";
 import { ReactTyped } from "react-typed";
 import styles from "./AnimatedDescription.module.css";
@@ -143,6 +143,43 @@ const AnimatedDescription = () => {
       transition={{ duration: 0.5 }}
     >
       {isVisible && (
+        <p className={styles.description}>
+          <ReactTyped
+            strings={[
+              "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.<div style='margin-top: 10px;'><br><br></div>b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
+            ]}
+            typeSpeed={1}
+            backSpeed={1}
+            backDelay={2000}
+            loop
+            showCursor
+            cursorChar="|"
+          />
+        </p>
+      )}
+    </motion.div>
+  );
+};
+
+export default AnimatedDescription;
+ */
+import { motion, useInView } from "framer-motion";
+import { ReactTyped } from "react-typed";
+import styles from "./AnimatedDescription.module.css";
+import { useRef } from "react";
+
+const AnimatedDescription = () => {
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, amount: 1 });
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: isInView ? 1 : 0 }}
+      transition={{ duration: 0.5 }}
+    >
+      {isInView && (
         <p className={styles.description}>
           <ReactTyped
             strings={[
