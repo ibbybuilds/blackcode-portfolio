@@ -95,16 +95,6 @@
   margin: 0;
 }
 
-/* .socialIcons {
-  position: absolute;
-  bottom: 0;
-  z-index: 1;
-  display: flex;
-  justify-content: center;
-  gap: 2.75rem;
-  margin-bottom: 4.938rem;
-} */
-
 .socialIcons {
   position: absolute;
   bottom: 0;
@@ -119,12 +109,12 @@
 .socialIcons a {
   color: rgb(255, 255, 255);
   /* font-size: 1.5rem; */
-  transition: color 0.3s ease;
+  transition: color 0.2s ease;
   font-size: 2.063rem;
 }
 
 .socialIcons a:hover {
-  color: #ddd;
+  color: #494949;
   cursor: pointer;
 }
 
@@ -578,16 +568,17 @@
 
 .email {
   position: absolute;
-  top: -4.6614285714rem;
-  left: 0.2685714286rem;
-  font-size: 1.875rem;
+  top: -3.58rem;
+  left: 1.84rem;
+  font-size: 1.5rem;
   font-family: "Inter Medium", sans-serif;
   text-decoration: underline;
+  transition: color 0.2s ease;
 }
 
 .email:hover {
   cursor: pointer;
-  color: #d3d3d3;
+  color: #494949;
 }
 
 .socialIcons2 a {
@@ -595,9 +586,11 @@
   font-size: 2.063rem;
   display: flex;
   align-items: center;
+  transition: color 0.2s ease;
 }
 
 .socialIcons2 a:hover {
+  color: #494949;
   cursor: pointer;
 }
 
@@ -637,6 +630,7 @@
   }
 
   .presenceWord {
+    -webkit-transform: translateY(12.65rem);
     transform: translateY(12.65rem);
   }
 
@@ -661,6 +655,7 @@
   }
 
   .clientsWord {
+    -webkit-transform: translateY(12.65rem);
     transform: translateY(12.65rem);
   }
 
@@ -715,9 +710,9 @@
   }
 
   .email {
-    top: -4.1020571429rem;
-    left: 0.2363428571rem;
-    font-size: 1.65rem;
+    top: -3.15rem;
+    left: 1.62rem;
+    font-size: 1.32rem;
   }
 
   .socialIcons2 a {
@@ -760,6 +755,7 @@
   }
 
   .presenceWord {
+    -webkit-transform: translateY(10.0625rem);
     transform: translateY(10.0625rem);
   }
 
@@ -784,6 +780,7 @@
   }
 
   .clientsWord {
+    -webkit-transform: translateY(10.0625rem);
     transform: translateY(10.0625rem);
   }
 
@@ -840,9 +837,9 @@
   }
 
   .email {
-    top: -3.263rem;
-    left: 0.188rem;
-    font-size: 1.3125rem;
+    top: -2.5rem;
+    left: 1.29rem;
+    font-size: 1.05rem;
   }
 
   .socialIcons2 a {
@@ -885,6 +882,7 @@
   }
 
   .presenceWord {
+    -webkit-transform: translateY(9.4875rem);
     transform: translateY(9.4875rem);
   }
 
@@ -909,6 +907,7 @@
   }
 
   .clientsWord {
+    -webkit-transform: translateY(9.4875rem);
     transform: translateY(9.4875rem);
   }
 
@@ -963,9 +962,9 @@
   }
 
   .email {
-    top: -3.0765428571rem;
-    left: 0.1772571429rem;
-    font-size: 1.2375rem;
+    top: -2.36rem;
+    left: 1.21rem;
+    font-size: 0.99rem;
   }
 
   .socialIcons2 a {
@@ -1008,6 +1007,7 @@
   }
 
   .presenceWord {
+    -webkit-transform: translateY(8.625rem);
     transform: translateY(8.625rem);
   }
 
@@ -1032,6 +1032,7 @@
   }
 
   .clientsWord {
+    -webkit-transform: translateY(8.625rem);
     transform: translateY(8.625rem);
   }
 
@@ -1086,9 +1087,9 @@
   }
 
   .email {
-    top: -2.7968571429rem;
-    left: 0.1611428571rem;
-    font-size: 1.125rem;
+    top: -2.15rem;
+    left: 1.1rem;
+    font-size: 0.9rem;
   }
 
   .socialIcons2 a {

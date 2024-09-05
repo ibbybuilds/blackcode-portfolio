@@ -4,7 +4,7 @@
   margin: 0;
   max-width: 50rem;
   height: 37.036rem;
-  font-size: 2.14rem;
+  font-size: 1.79rem;
 }
 
 /* Styles for screens up to 1919px wide */ /* 88% of original size */
@@ -12,7 +12,7 @@
   .description {
     max-width: 44rem;
     height: 32.593rem;
-    font-size: 1.883rem;
+    font-size: 1.58rem;
   }
 }
 
@@ -21,7 +21,7 @@
   .description {
     max-width: 35rem;
     height: 25.925rem;
-    font-size: 1.498rem;
+    font-size: 1.25rem;
   }
 }
 
@@ -30,7 +30,7 @@
   .description {
     max-width: 33rem;
     height: 24.441rem;
-    font-size: 1.412rem;
+    font-size: 1.18rem;
   }
 }
 
@@ -39,6 +39,6 @@
   .description {
     max-width: 30rem;
     height: 22.222rem;
-    font-size: 1.284rem;
+    font-size: 1.07rem;
   }
 }

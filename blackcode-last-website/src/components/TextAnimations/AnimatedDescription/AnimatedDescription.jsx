@@ -183,11 +183,11 @@ const AnimatedDescription = () => {
         <p className={styles.description}>
           <ReactTyped
             strings={[
-              "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project. Our mission is to elevate businesses through innovative, high-quality software solutions that drive success and growth.<div style='margin-top: 10px;'><br><br></div>b/ackcode is dedicated to pushing the boundaries of technology. Our team of talented professionals delivers customized software solutions that not only meet but exceed the expectations of our high-end clients.",
+              "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project.<br><br>b/ackcode's mission is to elevate businesses through innovative, high-quality software solutions that not only meet but exceed the expectations of our high-end clients.",
             ]}
             typeSpeed={1}
             backSpeed={1}
-            backDelay={2000}
+            backDelay={30000}
             loop
             showCursor
             cursorChar="|"
