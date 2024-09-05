@@ -39,6 +39,10 @@
   object-fit: cover;
 }
 
+.spacer {
+  flex: 0 0 50%;
+}
+
 /* .img-container:nth-child(odd) {
   border: 2px solid #0a38ee;
   background-color: transparent;

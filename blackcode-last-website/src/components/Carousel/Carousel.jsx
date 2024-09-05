@@ -143,7 +143,7 @@ export const Carousel = () => {
   );
 }; */
 
-import { useRef, useState } from "react";
+/* import { useRef, useState } from "react";
 import styles from "./Carousel.module.css";
 
 export const Carousel = ({ videos }) => {
@@ -177,6 +177,111 @@ export const Carousel = ({ videos }) => {
   return (
     <div
       className={styles.carousel}
+      ref={itemsRef}
+      onMouseDown={handleOnMouseDown}
+      onMouseLeave={handleOnMouseLeave}
+      onMouseUp={handleOnMouseUp}
+      onMouseMove={handleOnMouseMove}
+    >
+      {videos.map((video, index) => (
+        <div key={index} className={styles["img-container"]} draggable="false">
+          <video
+            src={video}
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="auto"
+            className={styles.video}
+          ></video>
+        </div>
+      ))}
+    </div>
+  );
+}; */
+
+// Carousel.jsx
+
+import { useRef, useState, useEffect } from "react";
+import styles from "./Carousel.module.css";
+
+export const Carousel = ({
+  videos,
+  className,
+  startInMiddle = false,
+  startOffset = 0,
+}) => {
+  const itemsRef = useRef();
+  const [isMouseDown, setIsMouseDown] = useState(false);
+  const [startX, setStartX] = useState(0);
+  const [scrollLeft, setScrollLeft] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+
+  const scrollStep = 1; // Adjust this value to control scroll speed
+  const scrollInterval = 50; // Adjust this value to control scroll frequency
+
+  useEffect(() => {
+    if (startInMiddle && itemsRef.current) {
+      const scrollWidth = itemsRef.current.scrollWidth;
+      const clientWidth = itemsRef.current.clientWidth;
+      const middlePosition = (scrollWidth - clientWidth) / 2;
+      const initialScrollPosition = middlePosition - startOffset;
+      itemsRef.current.scrollLeft = initialScrollPosition;
+    }
+  }, [startInMiddle, startOffset]);
+
+  useEffect(() => {
+    const carousel = itemsRef.current;
+    let intervalId;
+
+    const scroll = () => {
+      if (carousel.scrollLeft >= carousel.scrollWidth - carousel.clientWidth) {
+        // If we've scrolled to the end, reset to the beginning
+        carousel.scrollLeft = 0;
+      } else {
+        carousel.scrollLeft += scrollStep;
+      }
+    };
+
+    if (!isPaused) {
+      intervalId = setInterval(scroll, scrollInterval);
+    }
+
+    return () => {
+      if (intervalId) {
+        clearInterval(intervalId);
+      }
+    };
+  }, [isPaused, scrollStep, scrollInterval]);
+
+  const handleOnMouseDown = (e) => {
+    setIsMouseDown(true);
+    setStartX(e.pageX - itemsRef.current.offsetLeft);
+    setScrollLeft(itemsRef.current.scrollLeft);
+    setIsPaused(true);
+  };
+
+  const handleOnMouseLeave = () => {
+    setIsMouseDown(false);
+    setIsPaused(false);
+  };
+
+  const handleOnMouseUp = () => {
+    setIsMouseDown(false);
+    setIsPaused(false);
+  };
+
+  const handleOnMouseMove = (e) => {
+    if (!isMouseDown) return;
+    e.preventDefault();
+    const x = e.pageX - itemsRef.current.offsetLeft;
+    const walk = (x - startX) * 2;
+    itemsRef.current.scrollLeft = scrollLeft - walk;
+  };
+
+  return (
+    <div
+      className={`${styles.carousel} ${className}`}
       ref={itemsRef}
       onMouseDown={handleOnMouseDown}
       onMouseLeave={handleOnMouseLeave}

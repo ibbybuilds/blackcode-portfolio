@@ -26,19 +26,19 @@ import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedD
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
-import bojanVideo from "/Portfolio/Edited_Bojan.webm";
-import norqainVideo from "/Portfolio/Edited_Norqain.webm";
-import challengerVideo from "/Portfolio/Edited_Engineer M Challenger_first chronometer ma.webm";
-import laMaisonVideo from "/Portfolio/Edited_Fête à la maison.webm";
-import laPierretteVideo from "/Portfolio/Edited_La Pierrette 2016.webm";
-import lacosteVideo from "/Portfolio/Edited_LACOSTE 12 12.webm";
-import louisMoinetVideo from "/Portfolio/Edited_Louis Moinet - Memoris 200th Anniversary.webm";
-import metatribesSamuraiVideo from "/Portfolio/Metatribes-Trailer-Samurai-v-1-3.webm";
-import metatribesTouaregVideo from "/Portfolio/Edited_Metatribes Trailer Touareg Final nocolo 2.webm";
-import swatchVideo from "/Portfolio/Edited_Swatch BBold.webm";
-import metatribesVikingVideo from "/Portfolio/Edited_Metatribes Trailer Viking Final Voiceover v 2.webm";
-import paulForrestVideo from "/Portfolio/Edited_Paul Forrest - Hearts Passion.webm";
-import montbrillantVideo from "/Portfolio/Edited_Montbrillant.webm";
+import unrealEngineVideo from "/Portfolio/UnrealEngine.mp4";
+import norqainVideo from "/Portfolio/Norqain.mp4";
+import challengerVideo from "/Portfolio/Challenger.mp4";
+import feteALaMaison from "/Portfolio/FeteALaMaison.mp4";
+import laPierretteVideo from "/Portfolio/LaPierrette.mp4";
+import lacosteVideo from "/Portfolio/Lacoste.mp4";
+import louisMoinetVideo from "/Portfolio/LouisMoinet.mp4";
+import metatribesSamuraiVideo from "/Portfolio/MetatribesSamurai.mp4";
+import metatribesTouaregVideo from "/Portfolio/MetatribesTouareg.mp4";
+import swatchVideo from "/Portfolio/Swatch.mp4";
+import metatribesVikingVideo from "/Portfolio/MetatribesViking.mp4";
+import paulForrestVideo from "/Portfolio/PaulForrest.mp4";
+import montbrillantVideo from "/Portfolio/Montbrillant.mp4";
 import { DateTime } from "luxon";
 
 export const Hero = () => {
@@ -75,10 +75,10 @@ export const Hero = () => {
   )}`;
 
   const firstCarouselVideos = [
-    bojanVideo,
+    unrealEngineVideo,
     norqainVideo,
     challengerVideo,
-    laMaisonVideo,
+    feteALaMaison,
     laPierretteVideo,
     lacosteVideo,
     louisMoinetVideo,
@@ -280,8 +280,16 @@ export const Hero = () => {
       <div
         className={`${styles.section} ${styles.sticky} ${styles["brands-carousel-section"]}`}
       >
-        <Carousel videos={firstCarouselVideos} />
-        <Carousel videos={secondCarouselVideos} />
+        <Carousel
+          videos={firstCarouselVideos}
+          className={styles.firstCarousel}
+        />
+        <Carousel
+          videos={secondCarouselVideos}
+          className={styles.secondCarousel}
+          startInMiddle={true}
+          startOffset={100}
+        />
       </div>
       <div
         className={`${styles.section} ${styles.sticky} ${styles.nextGenSection}`}

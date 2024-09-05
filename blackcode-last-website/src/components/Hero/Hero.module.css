@@ -362,6 +362,14 @@
   top: -200px;
 }
 
+.firstCarousel {
+  padding-left: 120px;
+}
+
+.secondCarousel {
+  padding-right: 100px;
+}
+
 /* NEXT GEN SECTION */
 
 .nextGenSection {
