@@ -26,9 +26,72 @@ import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedD
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
+import bojanVideo from "/Portfolio/Edited_Bojan.webm";
+import norqainVideo from "/Portfolio/Edited_Norqain.webm";
+import challengerVideo from "/Portfolio/Edited_Engineer M Challenger_first chronometer ma.webm";
+import laMaisonVideo from "/Portfolio/Edited_Fête à la maison.webm";
+import laPierretteVideo from "/Portfolio/Edited_La Pierrette 2016.webm";
+import lacosteVideo from "/Portfolio/Edited_LACOSTE 12 12.webm";
+import louisMoinetVideo from "/Portfolio/Edited_Louis Moinet - Memoris 200th Anniversary.webm";
+import metatribesSamuraiVideo from "/Portfolio/Metatribes-Trailer-Samurai-v-1-3.webm";
+import metatribesTouaregVideo from "/Portfolio/Edited_Metatribes Trailer Touareg Final nocolo 2.webm";
+import swatchVideo from "/Portfolio/Edited_Swatch BBold.webm";
+import metatribesVikingVideo from "/Portfolio/Edited_Metatribes Trailer Viking Final Voiceover v 2.webm";
+import paulForrestVideo from "/Portfolio/Edited_Paul Forrest - Hearts Passion.webm";
+import montbrillantVideo from "/Portfolio/Edited_Montbrillant.webm";
+import { DateTime } from "luxon";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
+
+  const padTime = (num) => {
+    return num.toString().padStart(2, "0");
+  };
+
+  const nowSwitzerland = DateTime.now().setZone("Europe/Zurich");
+  const {
+    hour: hourSwitzerland,
+    minute: minuteSwitzerland,
+    second: secondSwitzerland,
+  } = nowSwitzerland.reconfigure({
+    numberingSystem: "beng",
+  });
+
+  const nowSerbia = DateTime.now().setZone("Europe/Belgrade");
+  const {
+    hour: hourSerbia,
+    minute: minuteSerbia,
+    second: secondSerbia,
+  } = nowSerbia.reconfigure({
+    numberingSystem: "beng",
+  });
+
+  // Format time strings with padding
+  const switzerlandTime = `${padTime(hourSwitzerland)}:${padTime(
+    minuteSwitzerland
+  )}:${padTime(secondSwitzerland)}`;
+  const serbiaTime = `${padTime(hourSerbia)}:${padTime(minuteSerbia)}:${padTime(
+    secondSerbia
+  )}`;
+
+  const firstCarouselVideos = [
+    bojanVideo,
+    norqainVideo,
+    challengerVideo,
+    laMaisonVideo,
+    laPierretteVideo,
+    lacosteVideo,
+    louisMoinetVideo,
+  ];
+
+  const secondCarouselVideos = [
+    metatribesSamuraiVideo,
+    metatribesTouaregVideo,
+    swatchVideo,
+    metatribesVikingVideo,
+    paulForrestVideo,
+    montbrillantVideo,
+  ];
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -65,7 +128,7 @@ export const Hero = () => {
             <FaLinkedin />
           </a>
           <a
-            /* href="https://twitter.com/your-profile" */
+            href="https://x.com/blackcode____"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -86,7 +149,7 @@ export const Hero = () => {
             <FaFacebook />
           </a>
           <a
-            /* href="https://wa.me/your-whatsapp-number" */
+            href="https://wa.link/v7ctrf"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -143,7 +206,7 @@ export const Hero = () => {
             <clipPath id="text-overlay-global" className={styles.clipGlobal}>
               <text
                 x="50%"
-                y="40%"
+                y="30%"
                 textAnchor="middle"
                 dominantBaseline="middle"
               >
@@ -152,7 +215,7 @@ export const Hero = () => {
               </text>
               <text
                 x="50%"
-                y="40%"
+                y="30%"
                 textAnchor="middle"
                 dominantBaseline="middle"
                 className={styles.presenceWord}
@@ -166,17 +229,17 @@ export const Hero = () => {
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
             <p className={styles.countryName}>Switzerland</p>
-            <span className={styles.timeDisplay}>14:40:12</span>
+            <span className={styles.timeDisplay}>{switzerlandTime}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Novi Sad</p>
             <p className={styles.countryName}>Serbia</p>
-            <span className={styles.timeDisplay}>19:40:12</span>
+            <span className={styles.timeDisplay}>{serbiaTime}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Neuchatel</p>
             <p className={styles.countryName}>Switzerland</p>
-            <span className={styles.timeDisplay}>22:40:12</span>
+            <span className={styles.timeDisplay}>{switzerlandTime}</span>
           </div>
         </div>
       </div>
@@ -217,8 +280,8 @@ export const Hero = () => {
       <div
         className={`${styles.section} ${styles.sticky} ${styles["brands-carousel-section"]}`}
       >
-        <Carousel />
-        <Carousel />
+        <Carousel videos={firstCarouselVideos} />
+        <Carousel videos={secondCarouselVideos} />
       </div>
       <div
         className={`${styles.section} ${styles.sticky} ${styles.nextGenSection}`}
@@ -307,7 +370,7 @@ export const Hero = () => {
                 <FaLinkedin />
               </a>
               <a
-                /* href="https://twitter.com/your-profile" */
+                href="https://x.com/blackcode____"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -328,7 +391,7 @@ export const Hero = () => {
                 <FaFacebook />
               </a>
               <a
-                /* href="https://wa.me/your-whatsapp-number" */
+                href="https://wa.link/v7ctrf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
