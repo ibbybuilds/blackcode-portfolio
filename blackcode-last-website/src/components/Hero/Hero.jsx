@@ -206,7 +206,7 @@ export const Hero = () => {
             <clipPath id="text-overlay-global" className={styles.clipGlobal}>
               <text
                 x="50%"
-                y="40%"
+                y="30%"
                 textAnchor="middle"
                 dominantBaseline="middle"
               >
@@ -215,7 +215,7 @@ export const Hero = () => {
               </text>
               <text
                 x="50%"
-                y="40%"
+                y="30%"
                 textAnchor="middle"
                 dominantBaseline="middle"
                 className={styles.presenceWord}

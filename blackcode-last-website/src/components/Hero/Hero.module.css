@@ -171,6 +171,7 @@
 /* GLOBAL PRESENCE SECTION */
 
 .global-presence-section {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -194,7 +195,7 @@
 .wrapperGlobal {
   position: relative;
   width: 100%;
-  height: 70%;
+  height: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -236,6 +237,10 @@
 }
 
 .gridContainer {
+  position: absolute;
+  top: 94%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   font-family: "Inter Medium", sans-serif;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
