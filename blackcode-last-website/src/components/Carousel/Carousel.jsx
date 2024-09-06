@@ -211,6 +211,7 @@ export const Carousel = ({
   startInMiddle = false,
   startOffset = 0,
   direction = "right", // New prop with default value "right"
+  carouselIsInView = false, // New prop
 }) => {
   const itemsRef = useRef();
   const [isMouseDown, setIsMouseDown] = useState(false);
@@ -244,7 +245,8 @@ export const Carousel = ({
       }
     };
 
-    if (!isPaused) {
+    if (!isPaused && carouselIsInView) {
+      // Only start scrolling if isInView is true
       intervalId = setInterval(scroll, scrollInterval);
     }
 
@@ -253,7 +255,7 @@ export const Carousel = ({
         clearInterval(intervalId);
       }
     };
-  }, [isPaused, scrollStep, scrollInterval]);
+  }, [isPaused, scrollStep, scrollInterval, carouselIsInView]);
 
   const handleOnMouseDown = (e) => {
     setIsMouseDown(true);

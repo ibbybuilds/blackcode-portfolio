@@ -54,6 +54,11 @@ export const Hero = () => {
   const isBrandInView = useInView(brandRef, { once: true, amount: 0.7 });
   const nextGenRef = useRef(null);
   const isNextGenInView = useInView(nextGenRef, { once: true, amount: 0.8 });
+  const carouselSectionRef = useRef(null);
+  const carouselIsInView = useInView(carouselSectionRef, {
+    once: false,
+    amount: 0.1, // Trigger when 10% of the element is visible
+  });
 
   const fadeInUpVariants2 = {
     hidden: { y: 20 },
@@ -395,11 +400,13 @@ export const Hero = () => {
         </motion.div>
       </div>
       <div
+        ref={carouselSectionRef}
         className={`${styles.section} ${styles.sticky} ${styles["brands-carousel-section"]}`}
       >
         <Carousel
           videos={firstCarouselVideos}
           className={styles.firstCarousel}
+          carouselIsInView={carouselIsInView}
         />
         <Carousel
           videos={secondCarouselVideos}
@@ -407,6 +414,7 @@ export const Hero = () => {
           startInMiddle={true}
           startOffset={100}
           direction="left" // Add this line to make it move left to right
+          carouselIsInView={carouselIsInView}
         />
       </div>
       <div
