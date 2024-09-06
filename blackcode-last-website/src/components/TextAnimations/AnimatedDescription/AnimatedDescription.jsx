@@ -163,38 +163,30 @@ const AnimatedDescription = () => {
 
 export default AnimatedDescription;
  */
-import { motion, useInView } from "framer-motion";
-import { ReactTyped } from "react-typed";
 import styles from "./AnimatedDescription.module.css";
-import { useRef } from "react";
 
 const AnimatedDescription = () => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, amount: 1 });
-
   return (
-    <motion.div
-      ref={ref}
-      initial={{ opacity: 0 }}
-      animate={{ opacity: isInView ? 1 : 0 }}
-      transition={{ duration: 0.5 }}
-    >
-      {isInView && (
-        <p className={styles.description}>
-          <ReactTyped
-            strings={[
-              "We specialize in creating bespoke software solutions tailored to meet the unique needs of luxury brands and enterprises. Our team of expert developers and designers is dedicated to delivering excellence in every project.<br><br>b/ackcode's mission is to elevate businesses through innovative, high-quality software solutions that not only meet but exceed the expectations of our high-end clients.",
-            ]}
-            typeSpeed={1}
-            backSpeed={1}
-            backDelay={30000}
-            loop
-            showCursor
-            cursorChar="|"
-          />
-        </p>
-      )}
-    </motion.div>
+    <div className={styles.description}>
+      <p>
+        We specialize in creating bespoke software solutions tailored to meet
+        the unique needs of luxury brands and enterprises. Our team of expert
+        developers and designers is dedicated to delivering excellence in every
+        project.
+      </p>
+      <p>
+        At b/ackcode, our mission is to elevate businesses through innovative,
+        high-quality software solutions that not only meet but exceed the
+        expectations of our high-end clients, blending Swiss precision with
+        global vision.
+      </p>
+      <p>
+        As a boutique agency with an international outlook, we infuse each
+        project with a unique blend of mastery and forward-thinking. Merging
+        cutting-edge solutions with careful execution, we elevate luxury brands
+        in the digital realm.
+      </p>
+    </div>
   );
 };
 
