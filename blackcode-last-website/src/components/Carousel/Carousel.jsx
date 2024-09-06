@@ -210,6 +210,7 @@ export const Carousel = ({
   className,
   startInMiddle = false,
   startOffset = 0,
+  direction = "right", // New prop with default value "right"
 }) => {
   const itemsRef = useRef();
   const [isMouseDown, setIsMouseDown] = useState(false);
@@ -217,7 +218,7 @@ export const Carousel = ({
   const [scrollLeft, setScrollLeft] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
-  const scrollStep = 1; // Adjust this value to control scroll speed
+  const scrollStep = direction === "right" ? 1 : -1; // Adjust scroll direction
   const scrollInterval = 50; // Adjust this value to control scroll frequency
 
   useEffect(() => {

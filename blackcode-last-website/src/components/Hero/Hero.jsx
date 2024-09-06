@@ -406,6 +406,7 @@ export const Hero = () => {
           className={styles.secondCarousel}
           startInMiddle={true}
           startOffset={100}
+          direction="left" // Add this line to make it move left to right
         />
       </div>
       <div

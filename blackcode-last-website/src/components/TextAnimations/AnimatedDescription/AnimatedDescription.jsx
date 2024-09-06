@@ -168,7 +168,7 @@ import styles from "./AnimatedDescription.module.css";
 const AnimatedDescription = () => {
   return (
     <div className={styles.description}>
-      <p>
+      {/* <p>
         We specialize in creating bespoke software solutions tailored to meet
         the unique needs of luxury brands and enterprises. Our team of expert
         developers and designers is dedicated to delivering excellence in every
@@ -185,6 +185,18 @@ const AnimatedDescription = () => {
         project with a unique blend of mastery and forward-thinking. Merging
         cutting-edge solutions with careful execution, we elevate luxury brands
         in the digital realm.
+      </p> */}
+      <p>
+        We specialize in creating bespoke software solutions tailored to meet
+        the unique needs of luxury brands and enterprises. Our team of expert
+        developers and designers is dedicated to delivering excellence in every
+        project. Our mission is to elevate businesses through innovative,
+        high-quality software solutions that drive success and growth.
+      </p>
+      <p>
+        b/ackcode is dedicated to pushing the boundaries of technology. Our team
+        of talented professionals delivers customized software solutions that
+        not only meet but exceed the expectations of our high-end clients.
       </p>
     </div>
   );
