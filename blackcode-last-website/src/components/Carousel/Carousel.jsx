@@ -225,25 +225,30 @@ export const Carousel = ({
   const slowScrollInterval = 150; // Slower scroll speed when hovered
 
   useEffect(() => {
-    if (startInMiddle && itemsRef.current) {
-      const scrollWidth = itemsRef.current.scrollWidth;
-      const clientWidth = itemsRef.current.clientWidth;
-      const middlePosition = (scrollWidth - clientWidth) / 2;
-      const initialScrollPosition = middlePosition - startOffset;
-      itemsRef.current.scrollLeft = initialScrollPosition;
-    }
-  }, [startInMiddle, startOffset]);
-
-  useEffect(() => {
     const carousel = itemsRef.current;
     let intervalId;
 
     const scroll = () => {
-      if (carousel.scrollLeft >= carousel.scrollWidth - carousel.clientWidth) {
-        // If we've scrolled to the end, reset to the beginning
-        carousel.scrollLeft = 0;
+      // Modified: Added a check to ensure the carousel element exists
+      if (!carousel) return;
+
+      // Modified: Split the scrolling logic for right and left directions
+      if (direction === "right") {
+        if (
+          carousel.scrollLeft >=
+          carousel.scrollWidth - carousel.clientWidth
+        ) {
+          carousel.scrollLeft = 0;
+        } else {
+          carousel.scrollLeft += scrollStep;
+        }
       } else {
-        carousel.scrollLeft += scrollStep;
+        // New: Added logic for left direction
+        if (carousel.scrollLeft <= 0) {
+          carousel.scrollLeft = carousel.scrollWidth - carousel.clientWidth;
+        } else {
+          carousel.scrollLeft += scrollStep;
+        }
       }
     };
 
@@ -259,7 +264,14 @@ export const Carousel = ({
         clearInterval(intervalId);
       }
     };
-  }, [isPaused, scrollStep, normalScrollInterval, carouselIsInView, isHovered]);
+  }, [
+    isPaused,
+    scrollStep,
+    normalScrollInterval,
+    carouselIsInView,
+    isHovered,
+    direction,
+  ]);
 
   const handleOnMouseDown = (e) => {
     setIsMouseDown(true);
