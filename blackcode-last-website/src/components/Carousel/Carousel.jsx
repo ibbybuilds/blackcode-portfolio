@@ -218,9 +218,11 @@ export const Carousel = ({
   const [startX, setStartX] = useState(0);
   const [scrollLeft, setScrollLeft] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const [isHovered, setIsHovered] = useState(false); // New state for hover
 
   const scrollStep = direction === "right" ? 1 : -1; // Adjust scroll direction
-  const scrollInterval = 50; // Adjust this value to control scroll frequency
+  const normalScrollInterval = 50;
+  const slowScrollInterval = 150; // Slower scroll speed when hovered
 
   useEffect(() => {
     if (startInMiddle && itemsRef.current) {
@@ -245,9 +247,11 @@ export const Carousel = ({
       }
     };
 
-    if (!isPaused && carouselIsInView) {
-      // Only start scrolling if isInView is true
-      intervalId = setInterval(scroll, scrollInterval);
+    if (carouselIsInView && !isPaused) {
+      intervalId = setInterval(
+        scroll,
+        isHovered ? slowScrollInterval : normalScrollInterval
+      );
     }
 
     return () => {
@@ -255,7 +259,7 @@ export const Carousel = ({
         clearInterval(intervalId);
       }
     };
-  }, [isPaused, scrollStep, scrollInterval, carouselIsInView]);
+  }, [isPaused, scrollStep, normalScrollInterval, carouselIsInView, isHovered]);
 
   const handleOnMouseDown = (e) => {
     setIsMouseDown(true);
@@ -267,6 +271,7 @@ export const Carousel = ({
   const handleOnMouseLeave = () => {
     setIsMouseDown(false);
     setIsPaused(false);
+    setIsHovered(false); // Reset hover state
   };
 
   const handleOnMouseUp = () => {
@@ -282,6 +287,10 @@ export const Carousel = ({
     itemsRef.current.scrollLeft = scrollLeft - walk;
   };
 
+  const handleOnMouseEnter = () => {
+    setIsHovered(true); // Set hover state
+  };
+
   return (
     <div
       className={`${styles.carousel} ${className}`}
@@ -290,6 +299,7 @@ export const Carousel = ({
       onMouseLeave={handleOnMouseLeave}
       onMouseUp={handleOnMouseUp}
       onMouseMove={handleOnMouseMove}
+      onMouseEnter={handleOnMouseEnter} // New handler
     >
       {videos.map((video, index) => (
         <div key={index} className={styles["img-container"]} draggable="false">

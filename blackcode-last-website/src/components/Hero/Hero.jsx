@@ -46,10 +46,10 @@ export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.7 });
-  const globalRef = useRef(null);
+  /*   const globalRef = useRef(null);
   const isGlobalInView = useInView(globalRef, { once: true, amount: 0.5 });
   const premiumRef = useRef(null);
-  const isPremiumInView = useInView(premiumRef, { once: true, amount: 0.6 });
+  const isPremiumInView = useInView(premiumRef, { once: true, amount: 0.6 }); */
   const brandRef = useRef(null);
   const isBrandInView = useInView(brandRef, { once: true, amount: 0.7 });
   const nextGenRef = useRef(null);
@@ -83,7 +83,7 @@ export const Hero = () => {
     },
   };
 
-  const premiumContainerVariants = {
+  /* const premiumContainerVariants = {
     hidden: { opacity: 0, y: 20 },
     visible: {
       opacity: 1,
@@ -105,7 +105,7 @@ export const Hero = () => {
         ease: "easeOut",
       },
     },
-  };
+  }; */
 
   const containerVariants = {
     hidden: { opacity: 0, y: 20 },
@@ -295,48 +295,45 @@ export const Hero = () => {
           <source src={globalBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
-        <motion.div
+        {/* <motion.div
           ref={globalRef}
           variants={globalContainerVariants}
           initial="hidden"
           animate={isGlobalInView ? "visible" : "hidden"}
-        >
-          <div className={styles.wrapperGlobal}>
-            <div
-              className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
-            >
-              <video autoPlay muted loop playsInline>
-                <source
-                  src={globalLettersBgVideoWebm}
-                  type="video/webm"
-                ></source>
-                <source src={globalLettersBgVideoMp4} type="video/mp4"></source>
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <svg className={styles.svgGlobal}>
-              <clipPath id="text-overlay-global" className={styles.clipGlobal}>
-                <text
-                  x="50%"
-                  y="30%"
-                  textAnchor="middle"
-                  dominantBaseline="middle"
-                >
-                  GLOBAL
-                </text>
-                <text
-                  x="50%"
-                  y="30%"
-                  textAnchor="middle"
-                  dominantBaseline="middle"
-                  className={styles.presenceWord}
-                >
-                  PRESENCE
-                </text>
-              </clipPath>
-            </svg>
+        > */}
+        <div className={styles.wrapperGlobal}>
+          <div
+            className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
+          >
+            <video autoPlay muted loop playsInline>
+              <source src={globalLettersBgVideoWebm} type="video/webm"></source>
+              <source src={globalLettersBgVideoMp4} type="video/mp4"></source>
+              Your browser does not support the video tag.
+            </video>
           </div>
-        </motion.div>
+          <svg className={styles.svgGlobal}>
+            <clipPath id="text-overlay-global" className={styles.clipGlobal}>
+              <text
+                x="50%"
+                y="30%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+              >
+                GLOBAL
+              </text>
+              <text
+                x="50%"
+                y="30%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+                className={styles.presenceWord}
+              >
+                PRESENCE
+              </text>
+            </clipPath>
+          </svg>
+        </div>
+        {/* </motion.div> */}
         <div className={styles.gridContainer}>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
@@ -356,48 +353,45 @@ export const Hero = () => {
         </div>
       </div>
       <div className={styles.section}>
-        <motion.div
+        {/* <motion.div
           ref={premiumRef}
           variants={premiumContainerVariants}
           initial="hidden"
           animate={isPremiumInView ? "visible" : "hidden"}
-        >
-          <div className={styles.wrapperPremium}>
-            <div
-              className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
-            >
-              <video autoPlay muted loop playsInline>
-                <source src={premiumBgVideoWebm} type="video/webm"></source>
-                <source src={premiumBgVideoMp4} type="video/mp4"></source>
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <svg className={styles.svgPremium}>
-              <clipPath
-                id="text-overlay-premium"
-                className={styles.clipPremium}
-              >
-                <text
-                  x="50%"
-                  y="40%"
-                  textAnchor="middle"
-                  dominantBaseline="middle"
-                >
-                  PREMIUM
-                </text>
-                <text
-                  x="50%"
-                  y="40%"
-                  textAnchor="middle"
-                  dominantBaseline="middle"
-                  className={styles.clientsWord}
-                >
-                  CLIENTS
-                </text>
-              </clipPath>
-            </svg>
+        > */}
+        <div className={styles.wrapperPremium}>
+          <div
+            className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
+          >
+            <video autoPlay muted loop playsInline>
+              <source src={premiumBgVideoWebm} type="video/webm"></source>
+              <source src={premiumBgVideoMp4} type="video/mp4"></source>
+              Your browser does not support the video tag.
+            </video>
           </div>
-        </motion.div>
+          <svg className={styles.svgPremium}>
+            <clipPath id="text-overlay-premium" className={styles.clipPremium}>
+              <text
+                x="50%"
+                y="40%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+              >
+                PREMIUM
+              </text>
+              <text
+                x="50%"
+                y="40%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+                className={styles.clientsWord}
+              >
+                CLIENTS
+              </text>
+            </clipPath>
+          </svg>
+        </div>
+        {/* </motion.div> */}
       </div>
       <div
         ref={carouselSectionRef}

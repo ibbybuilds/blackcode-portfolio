@@ -149,6 +149,12 @@
   align-items: center;
 }
 
+/* .title {
+  margin-left: 5.36rem;
+  max-width: 600px;
+  font-size: 8.66rem;
+} */
+
 .rightSection {
   width: 50%;
 }
@@ -168,10 +174,18 @@
   align-items: center;
 }
 
-.section:nth-child(3) {
-  /* overflow: hidden; */
+/* .section:nth-child(3) {
+  overflow: hidden;
   background-color: #000;
-}
+} */
+
+/* .section:nth-child(3) {
+  overflow: hidden;
+  background-image: url("../../assets/2nd_Section_Background.png");
+  background-size: cover;
+  background-position: bottom center;
+  background-repeat: no-repeat;
+} */
 
 .globalPresenceBgVideo {
   position: absolute;
@@ -594,6 +608,24 @@
   cursor: pointer;
 }
 
+@media only screen and (min-width: 3840px) {
+  .contentWrapper {
+    padding: 0 54.313rem;
+  }
+}
+
+@media only screen and (min-width: 2560px) and (max-width: 3839px) {
+  .contentWrapper {
+    padding: 0 23.013rem;
+  }
+}
+
+@media only screen and (min-width: 2048px) and (max-width: 2559px) {
+  .contentWrapper {
+    padding: 0 8.213rem;
+  }
+}
+
 /* Styles for screens up to 1919px wide */ /* 88% of original size */
 @media only screen and (min-width: 1536px) and (max-width: 1919px) {
   /* HERO SECTION */
@@ -845,6 +877,18 @@
   }
 }
 
+@media only screen and (min-width: 1439px) and (max-width: 1599px) {
+  .contentWrapper {
+    padding: 0 6.313rem;
+  }
+}
+
+@media only screen and (min-width: 1600px) and (max-width: 1679px) {
+  .contentWrapper {
+    padding: 0 1.313rem;
+  }
+}
+
 /* Styles for screens up to 1365px wide */ /* 66% of original size */
 @media only screen and (min-width: 896px) and (max-width: 1365px) {
   /* HERO SECTION */
@@ -966,6 +1010,12 @@
 
   .socialIcons2 a {
     font-size: 1.36158rem;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1079px) {
+  .contentWrapper {
+    padding: 0 6rem;
   }
 }
 
