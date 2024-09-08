@@ -21,6 +21,10 @@
   height: 0;
 }
 
+video {
+  pointer-events: none;
+}
+
 .img-container {
   /* box-sizing: border-box; */
   /* border: 2px solid #fff; */
