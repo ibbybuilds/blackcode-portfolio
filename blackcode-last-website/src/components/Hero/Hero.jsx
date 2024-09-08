@@ -11,35 +11,30 @@ import { FaXTwitter } from "react-icons/fa6";
 import { SiPlaycanvas } from "react-icons/si";
 import { SiThreedotjs, SiUnrealengine, SiTensorflow } from "react-icons/si";
 import blackcodeBgImg from "../../assets/1st_Section_Background.jpg";
-import blackcodeBgVideoWebm from "/Blackcode-W.webm";
-import blackcodeBgVideoMp4 from "/Blackcode-M.mp4";
-import agencyBgVideoMp4 from "/Agency-M.mp4"; /* For this we're just using mp4 format */
-import globalBgVideoWebm from "/Global-Bg-W.webm";
-import globalBgVideoMp4 from "/Global-Bg-M.mp4";
-import globalLettersBgVideoWebm from "/Global-W.webm";
-import globalLettersBgVideoMp4 from "/Global-M.mp4";
-import premiumBgVideoWebm from "/Premium-W.webm";
-import premiumBgVideoMp4 from "/Premium-M.mp4";
-import nextGenBgVideoWebm from "/NextGen-W.webm";
-import nextGenBgVideoMp4 from "/NextGen-M.mp4";
+import blackcodeBgVideoMp4 from "/Background/Blackcode.mp4";
+import agencyBgVideoMp4 from "/Background/Agency.mp4";
+import globalBgVideoMp4 from "/Background/Global.mp4";
+import globalLettersBgVideoMp4 from "/Background/GlobalLetters.mp4";
+import premiumBgVideoMp4 from "/Background/PremiumLetters.mp4";
+import nextGenBgVideoMp4 from "/Background/NextGen.mp4";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
-import unrealEngineVideo from "/Portfolio/UnrealEngine.mp4";
-import norqainVideo from "/Portfolio/Norqain.mp4";
-import challengerVideo from "/Portfolio/Challenger.mp4";
-import feteALaMaison from "/Portfolio/FeteALaMaison.mp4";
-import laPierretteVideo from "/Portfolio/LaPierrette.mp4";
-import lacosteVideo from "/Portfolio/Lacoste.mp4";
-import louisMoinetVideo from "/Portfolio/LouisMoinet.mp4";
-import metatribesSamuraiVideo from "/Portfolio/MetatribesSamurai.mp4";
-import metatribesTouaregVideo from "/Portfolio/MetatribesTouareg.mp4";
-import swatchVideo from "/Portfolio/Swatch.mp4";
-import metatribesVikingVideo from "/Portfolio/MetatribesViking.mp4";
-import paulForrestVideo from "/Portfolio/PaulForrest.mp4";
-import montbrillantVideo from "/Portfolio/Montbrillant.mp4";
+import unrealEngineVideo from "/Portfolio/Clipchamp/UnrealEngine.mp4";
+import norqainVideo from "/Portfolio/Clipchamp/Norqain.mp4";
+import challengerVideo from "/Portfolio/Clipchamp/Challenger.mp4";
+import feteALaMaison from "/Portfolio/Clipchamp/FeteALaMaison.mp4";
+import laPierretteVideo from "/Portfolio/Clipchamp/LaPierrette.mp4";
+import lacosteVideo from "/Portfolio/Clipchamp/Lacoste.mp4";
+import louisMoinetVideo from "/Portfolio/Clipchamp/LouisMoinet.mp4";
+import metatribesSamuraiVideo from "/Portfolio/Clipchamp/MetatribesSamurai.mp4";
+import metatribesTouaregVideo from "/Portfolio/Clipchamp/MetatribesTouareg.mp4";
+import swatchVideo from "/Portfolio/Clipchamp/Swatch.mp4";
+import metatribesVikingVideo from "/Portfolio/Clipchamp/Metatribesviking.mp4";
+import paulForrestVideo from "/Portfolio/Clipchamp/PaulForrest.mp4";
+import montbrillantVideo from "/Portfolio/Clipchamp/Montbrillant.mp4";
 import { DateTime } from "luxon";
 
 export const Hero = () => {
@@ -201,7 +196,6 @@ export const Hero = () => {
           className={styles.backgroundVideo}
           poster={blackcodeBgImg}
         >
-          <source src={blackcodeBgVideoWebm} type="video/webm"></source>
           <source src={blackcodeBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
@@ -213,6 +207,7 @@ export const Hero = () => {
         >
           <div className={styles.content}>
             <h1 className={styles.brandName}>b/ackcode_</h1>
+            <p className={styles.comingSoon}>COMING SOON</p>
           </div>
         </motion.div>
         <div className={styles.socialIcons}>
@@ -291,7 +286,7 @@ export const Hero = () => {
           preload="auto"
           className={styles.globalPresenceBgVideo}
         >
-          <source src={globalBgVideoWebm} type="video/webm"></source>
+          {/* <source src={globalBgVideoWebm} type="video/webm"></source> */}
           <source src={globalBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
@@ -306,7 +301,7 @@ export const Hero = () => {
             className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
           >
             <video autoPlay muted loop playsInline>
-              <source src={globalLettersBgVideoWebm} type="video/webm"></source>
+              {/* <source src={globalLettersBgVideoWebm} type="video/webm"></source> */}
               <source src={globalLettersBgVideoMp4} type="video/mp4"></source>
               Your browser does not support the video tag.
             </video>
@@ -364,7 +359,7 @@ export const Hero = () => {
             className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
           >
             <video autoPlay muted loop playsInline>
-              <source src={premiumBgVideoWebm} type="video/webm"></source>
+              {/* <source src={premiumBgVideoWebm} type="video/webm"></source> */}
               <source src={premiumBgVideoMp4} type="video/mp4"></source>
               Your browser does not support the video tag.
             </video>
@@ -421,7 +416,7 @@ export const Hero = () => {
           playsInline
           className={styles.backgroundVideo}
         >
-          <source src={nextGenBgVideoWebm} type="video/webm"></source>
+          {/* <source src={nextGenBgVideoWebm} type="video/webm"></source> */}
           <source src={nextGenBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
