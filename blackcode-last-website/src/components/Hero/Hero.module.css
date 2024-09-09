@@ -28,6 +28,10 @@
   z-index: -1;
 }
 
+video {
+  pointer-events: none;
+}
+
 @font-face {
   font-family: "Poppins";
   src: url("../../assets/fonts/Poppins-Bold.ttf");
@@ -76,6 +80,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  pointer-events: none;
 }
 
 .content {
@@ -93,6 +98,10 @@
   font-size: 7.188rem;
   color: #fff;
   margin: 0;
+}
+
+.comingSoon {
+  display: none;
 }
 
 .socialIcons {
@@ -116,6 +125,11 @@
 .socialIcons a:hover {
   color: #494949;
   cursor: pointer;
+}
+
+.socialIcons a:active,
+.socialIcons a:focus {
+  color: rgb(255, 255, 255);
 }
 
 /* SWISS BOUTIQUE AGENCY SECTION */
@@ -149,6 +163,12 @@
   align-items: center;
 }
 
+/* .title {
+  margin-left: 5.36rem;
+  max-width: 600px;
+  font-size: 8.66rem;
+} */
+
 .rightSection {
   width: 50%;
 }
@@ -168,10 +188,18 @@
   align-items: center;
 }
 
-.section:nth-child(3) {
-  /* overflow: hidden; */
+/* .section:nth-child(3) {
+  overflow: hidden;
   background-color: #000;
-}
+} */
+
+/* .section:nth-child(3) {
+  overflow: hidden;
+  background-image: url("../../assets/2nd_Section_Background.png");
+  background-size: cover;
+  background-position: bottom center;
+  background-repeat: no-repeat;
+} */
 
 .globalPresenceBgVideo {
   position: absolute;
@@ -180,6 +208,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  pointer-events: none;
 }
 
 .wrapperGlobal {
@@ -594,6 +623,24 @@
   cursor: pointer;
 }
 
+@media only screen and (min-width: 3840px) {
+  .contentWrapper {
+    padding: 0 54.313rem;
+  }
+}
+
+@media only screen and (min-width: 2560px) and (max-width: 3839px) {
+  .contentWrapper {
+    padding: 0 23.013rem;
+  }
+}
+
+@media only screen and (min-width: 2048px) and (max-width: 2559px) {
+  .contentWrapper {
+    padding: 0 8.213rem;
+  }
+}
+
 /* Styles for screens up to 1919px wide */ /* 88% of original size */
 @media only screen and (min-width: 1536px) and (max-width: 1919px) {
   /* HERO SECTION */
@@ -845,6 +892,18 @@
   }
 }
 
+@media only screen and (min-width: 1439px) and (max-width: 1599px) {
+  .contentWrapper {
+    padding: 0 6.313rem;
+  }
+}
+
+@media only screen and (min-width: 1600px) and (max-width: 1679px) {
+  .contentWrapper {
+    padding: 0 1.313rem;
+  }
+}
+
 /* Styles for screens up to 1365px wide */ /* 66% of original size */
 @media only screen and (min-width: 896px) and (max-width: 1365px) {
   /* HERO SECTION */
@@ -966,6 +1025,12 @@
 
   .socialIcons2 a {
     font-size: 1.36158rem;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1079px) {
+  .contentWrapper {
+    padding: 0 6rem;
   }
 }
 
@@ -1095,9 +1160,9 @@
 
 /* Styles for screens up to 666px wide */
 @media only screen and (max-width: 666px) {
-  .brandName {
+  /* .brandName {
     color: rgb(0, 255, 8);
-  }
+  } */
   /* HERO SECTION */
 
   /* SWISS BOUTIQUE AGENCY SECTION */
@@ -1115,9 +1180,9 @@
 
 /* Styles for screens up to 639px wide */
 @media only screen and (max-width: 639px) {
-  .brandName {
+  /* .brandName {
     color: rgb(255, 255, 0);
-  }
+  } */
   /* HERO SECTION */
 
   /* SWISS BOUTIQUE AGENCY SECTION */
@@ -1144,19 +1209,58 @@
     display: none;
   } */
 
+  .content {
+    display: flex;
+    flex-direction: column;
+  }
+
   .brandName {
     font-size: 3rem;
+  }
+
+  .comingSoon {
+    font-family: "Poppins", sans-serif;
+    display: inline-block;
+    color: rgb(255, 255, 255);
+    background: linear-gradient(45deg, #2c3e50, #bdc3c7, #ecf0f1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    letter-spacing: 0.1em;
+    animation: gradientMove 5s ease infinite;
+  }
+
+  @keyframes gradientMove {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
   }
 
   /* .socialIcons {
     display: none;
   } */
 
+  .socialIcons {
+    gap: 2.25rem;
+    margin-bottom: 120px;
+  }
+
+  .socialIcons a {
+    font-size: 1.6rem;
+  }
+
   /* .contentWrapper {
     display: none;
   } */
 
-  .contentWrapper {
+  /* .contentWrapper {
     flex-direction: column;
   }
 
@@ -1166,9 +1270,9 @@
 
   .socialIcons {
     margin-bottom: 5rem;
-  }
+  } */
 
-  .leftSection {
+  /* .leftSection {
     width: 100%;
   }
 
@@ -1179,7 +1283,7 @@
   .rightSection p {
     font-size: 16px;
     width: 300px;
-  }
+  } */
 
   /* .wrapper {
     display: none;
@@ -1189,42 +1293,42 @@
     display: none;
   } */
 
-  .gridContainer {
+  /* .gridContainer {
     grid-template-columns: 1fr;
     grid-template-rows: repeat(3, 1fr);
     gap: 2rem;
     max-width: 80%;
     width: 50%;
-  }
+  } */
 
   /* .nextGen-title {
     display: none;
   } */
 
-  .nextGen-title {
+  /*  .nextGen-title {
     font-size: 30px;
     font-weight: 900;
-  }
+  } */
 
   /* .technology-title {
     display: none;
   } */
 
-  .technology-title {
+  /* .technology-title {
     font-size: 40px;
-  }
+  } */
 
   /* .technologiesContainer {
     display: none;
   } */
 
-  .technologiesContainer {
+  /* .technologiesContainer {
     margin-top: 60px;
     flex-wrap: wrap;
     gap: 10px;
-  }
+  } */
 
-  .technology {
+  /* .technology {
     margin: 0 10px 0 10px;
     font-size: 10px;
   }
@@ -1232,22 +1336,22 @@
   .techIcon {
     font-size: 1rem;
     margin-right: 0.5rem;
-  }
+  } */
 
   /* .btnContainer {
     display: none;
   } */
 
-  .sayHiButton {
+  /* .sayHiButton {
     font-size: 1rem;
     padding: 2rem 6rem;
-  }
+  } */
 
   /* .footer {
     display: none;
   } */
 
-  .email {
+  /* .email {
     font-size: 12px;
   }
 
@@ -1257,24 +1361,28 @@
 
   .socialIcons2 a {
     font-size: 1.4rem;
+  } */
+
+  .section:nth-child(2) {
+    display: none;
   }
 
-  /* .section:nth-child(3) {
-    background-image: none;
+  .section:nth-child(3) {
+    display: none;
   }
   .section:nth-child(4) {
-    background-image: none;
+    display: none;
   }
   .section:nth-child(5) {
-    background-image: none;
+    display: none;
   }
   .section:nth-child(6) {
-    background-image: none;
+    display: none;
   }
   .section:nth-child(7) {
-    background-image: none;
+    display: none;
   }
   .section:nth-child(8) {
-    background-image: none;
-  } */
+    display: none;
+  }
 }

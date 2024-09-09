@@ -142,6 +142,12 @@
   }
 } */
 
+@media only screen and (min-width: 3840px) {
+  .agency {
+    padding-left: 10.52rem;
+  }
+}
+
 /* Styles for screens up to 1919px wide */ /* 88% of original size */
 @media only screen and (min-width: 1536px) and (max-width: 1919px) {
   .agency {
@@ -163,6 +169,13 @@
   .agency {
     font-size: 5.72rem;
     padding-left: 2.64rem;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1079px) {
+  .agency {
+    font-size: 4.4rem;
+    padding-left: 0;
   }
 }
 

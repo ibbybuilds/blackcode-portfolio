@@ -11,17 +11,12 @@ import { FaXTwitter } from "react-icons/fa6";
 import { SiPlaycanvas } from "react-icons/si";
 import { SiThreedotjs, SiUnrealengine, SiTensorflow } from "react-icons/si";
 import blackcodeBgImg from "../../assets/1st_Section_Background.jpg";
-import blackcodeBgVideoWebm from "/Blackcode-W.webm";
-import blackcodeBgVideoMp4 from "/Blackcode-M.mp4";
-import agencyBgVideoMp4 from "/Agency-M.mp4"; /* For this we're just using mp4 format */
-import globalBgVideoWebm from "/Global-Bg-W.webm";
-import globalBgVideoMp4 from "/Global-Bg-M.mp4";
-import globalLettersBgVideoWebm from "/Global-W.webm";
-import globalLettersBgVideoMp4 from "/Global-M.mp4";
-import premiumBgVideoWebm from "/Premium-W.webm";
-import premiumBgVideoMp4 from "/Premium-M.mp4";
-import nextGenBgVideoWebm from "/NextGen-W.webm";
-import nextGenBgVideoMp4 from "/NextGen-M.mp4";
+import blackcodeBgVideoMp4 from "/Background/Blackcode.mp4";
+import agencyBgVideoMp4 from "/Background/Agency.mp4";
+import globalBgVideoMp4 from "/Background/Global.mp4";
+import globalLettersBgVideoMp4 from "/Background/GlobalLetters.mp4";
+import premiumBgVideoMp4 from "/Background/PremiumLetters.mp4";
+import nextGenBgVideoMp4 from "/Background/NextGen.mp4";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import { useEffect, useRef, useState } from "react";
@@ -34,10 +29,10 @@ import feteALaMaison from "/Portfolio/FeteALaMaison.mp4";
 import laPierretteVideo from "/Portfolio/LaPierrette.mp4";
 import lacosteVideo from "/Portfolio/Lacoste.mp4";
 import louisMoinetVideo from "/Portfolio/LouisMoinet.mp4";
-import metatribesSamuraiVideo from "/Portfolio/MetatribesSamurai.mp4";
-import metatribesTouaregVideo from "/Portfolio/MetatribesTouareg.mp4";
+import metatribesSamuraiVideo from "/Portfolio/Metatribes-Samurai.mp4";
+import metatribesTouaregVideo from "/Portfolio/Metatribes-Touareg.mp4";
 import swatchVideo from "/Portfolio/Swatch.mp4";
-import metatribesVikingVideo from "/Portfolio/MetatribesViking.mp4";
+import metatribesVikingVideo from "/Portfolio/Metatribes-Viking.mp4";
 import paulForrestVideo from "/Portfolio/PaulForrest.mp4";
 import montbrillantVideo from "/Portfolio/Montbrillant.mp4";
 import { DateTime } from "luxon";
@@ -46,14 +41,19 @@ export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.7 });
-  const globalRef = useRef(null);
+  /*   const globalRef = useRef(null);
   const isGlobalInView = useInView(globalRef, { once: true, amount: 0.5 });
   const premiumRef = useRef(null);
-  const isPremiumInView = useInView(premiumRef, { once: true, amount: 0.6 });
+  const isPremiumInView = useInView(premiumRef, { once: true, amount: 0.6 }); */
   const brandRef = useRef(null);
   const isBrandInView = useInView(brandRef, { once: true, amount: 0.7 });
   const nextGenRef = useRef(null);
   const isNextGenInView = useInView(nextGenRef, { once: true, amount: 0.8 });
+  const carouselSectionRef = useRef(null);
+  const carouselIsInView = useInView(carouselSectionRef, {
+    once: false,
+    amount: 0.1, // Trigger when 10% of the element is visible
+  });
 
   const fadeInUpVariants2 = {
     hidden: { y: 20 },
@@ -78,7 +78,7 @@ export const Hero = () => {
     },
   };
 
-  const premiumContainerVariants = {
+  /* const premiumContainerVariants = {
     hidden: { opacity: 0, y: 20 },
     visible: {
       opacity: 1,
@@ -100,7 +100,7 @@ export const Hero = () => {
         ease: "easeOut",
       },
     },
-  };
+  }; */
 
   const containerVariants = {
     hidden: { opacity: 0, y: 20 },
@@ -196,7 +196,6 @@ export const Hero = () => {
           className={styles.backgroundVideo}
           poster={blackcodeBgImg}
         >
-          <source src={blackcodeBgVideoWebm} type="video/webm"></source>
           <source src={blackcodeBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
@@ -208,6 +207,7 @@ export const Hero = () => {
         >
           <div className={styles.content}>
             <h1 className={styles.brandName}>b/ackcode_</h1>
+            <p className={styles.comingSoon}>COMING SOON</p>
           </div>
         </motion.div>
         <div className={styles.socialIcons}>
@@ -286,52 +286,49 @@ export const Hero = () => {
           preload="auto"
           className={styles.globalPresenceBgVideo}
         >
-          <source src={globalBgVideoWebm} type="video/webm"></source>
+          {/* <source src={globalBgVideoWebm} type="video/webm"></source> */}
           <source src={globalBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
-        <motion.div
+        {/* <motion.div
           ref={globalRef}
           variants={globalContainerVariants}
           initial="hidden"
           animate={isGlobalInView ? "visible" : "hidden"}
-        >
-          <div className={styles.wrapperGlobal}>
-            <div
-              className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
-            >
-              <video autoPlay muted loop playsInline>
-                <source
-                  src={globalLettersBgVideoWebm}
-                  type="video/webm"
-                ></source>
-                <source src={globalLettersBgVideoMp4} type="video/mp4"></source>
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <svg className={styles.svgGlobal}>
-              <clipPath id="text-overlay-global" className={styles.clipGlobal}>
-                <text
-                  x="50%"
-                  y="30%"
-                  textAnchor="middle"
-                  dominantBaseline="middle"
-                >
-                  GLOBAL
-                </text>
-                <text
-                  x="50%"
-                  y="30%"
-                  textAnchor="middle"
-                  dominantBaseline="middle"
-                  className={styles.presenceWord}
-                >
-                  PRESENCE
-                </text>
-              </clipPath>
-            </svg>
+        > */}
+        <div className={styles.wrapperGlobal}>
+          <div
+            className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
+          >
+            <video autoPlay muted loop playsInline>
+              {/* <source src={globalLettersBgVideoWebm} type="video/webm"></source> */}
+              <source src={globalLettersBgVideoMp4} type="video/mp4"></source>
+              Your browser does not support the video tag.
+            </video>
           </div>
-        </motion.div>
+          <svg className={styles.svgGlobal}>
+            <clipPath id="text-overlay-global" className={styles.clipGlobal}>
+              <text
+                x="50%"
+                y="30%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+              >
+                GLOBAL
+              </text>
+              <text
+                x="50%"
+                y="30%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+                className={styles.presenceWord}
+              >
+                PRESENCE
+              </text>
+            </clipPath>
+          </svg>
+        </div>
+        {/* </motion.div> */}
         <div className={styles.gridContainer}>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
@@ -351,55 +348,54 @@ export const Hero = () => {
         </div>
       </div>
       <div className={styles.section}>
-        <motion.div
+        {/* <motion.div
           ref={premiumRef}
           variants={premiumContainerVariants}
           initial="hidden"
           animate={isPremiumInView ? "visible" : "hidden"}
-        >
-          <div className={styles.wrapperPremium}>
-            <div
-              className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
-            >
-              <video autoPlay muted loop playsInline>
-                <source src={premiumBgVideoWebm} type="video/webm"></source>
-                <source src={premiumBgVideoMp4} type="video/mp4"></source>
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <svg className={styles.svgPremium}>
-              <clipPath
-                id="text-overlay-premium"
-                className={styles.clipPremium}
-              >
-                <text
-                  x="50%"
-                  y="40%"
-                  textAnchor="middle"
-                  dominantBaseline="middle"
-                >
-                  PREMIUM
-                </text>
-                <text
-                  x="50%"
-                  y="40%"
-                  textAnchor="middle"
-                  dominantBaseline="middle"
-                  className={styles.clientsWord}
-                >
-                  CLIENTS
-                </text>
-              </clipPath>
-            </svg>
+        > */}
+        <div className={styles.wrapperPremium}>
+          <div
+            className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
+          >
+            <video autoPlay muted loop playsInline>
+              {/* <source src={premiumBgVideoWebm} type="video/webm"></source> */}
+              <source src={premiumBgVideoMp4} type="video/mp4"></source>
+              Your browser does not support the video tag.
+            </video>
           </div>
-        </motion.div>
+          <svg className={styles.svgPremium}>
+            <clipPath id="text-overlay-premium" className={styles.clipPremium}>
+              <text
+                x="50%"
+                y="40%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+              >
+                PREMIUM
+              </text>
+              <text
+                x="50%"
+                y="40%"
+                textAnchor="middle"
+                dominantBaseline="middle"
+                className={styles.clientsWord}
+              >
+                CLIENTS
+              </text>
+            </clipPath>
+          </svg>
+        </div>
+        {/* </motion.div> */}
       </div>
       <div
+        ref={carouselSectionRef}
         className={`${styles.section} ${styles.sticky} ${styles["brands-carousel-section"]}`}
       >
         <Carousel
           videos={firstCarouselVideos}
           className={styles.firstCarousel}
+          carouselIsInView={carouselIsInView}
         />
         <Carousel
           videos={secondCarouselVideos}
@@ -407,6 +403,7 @@ export const Hero = () => {
           startInMiddle={true}
           startOffset={100}
           direction="left" // Add this line to make it move left to right
+          carouselIsInView={carouselIsInView}
         />
       </div>
       <div
@@ -419,7 +416,7 @@ export const Hero = () => {
           playsInline
           className={styles.backgroundVideo}
         >
-          <source src={nextGenBgVideoWebm} type="video/webm"></source>
+          {/* <source src={nextGenBgVideoWebm} type="video/webm"></source> */}
           <source src={nextGenBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
@@ -497,7 +494,14 @@ export const Hero = () => {
           <p className={styles["footer-brand-name"]}>b/ackcode_</p>
           <div className={styles.contactSection}>
             <div className={styles.socialIcons2}>
-              <span className={styles.email}>inquiries@blackcode.ch</span>
+              <span
+                className={styles.email}
+                onClick={() =>
+                  (window.location.href = "mailto:inquiries@blackcode.ch")
+                }
+              >
+                inquiries@blackcode.ch
+              </span>
               <a
                 href="https://www.linkedin.com/company/b-ackcode-sa/mycompany/"
                 target="_blank"

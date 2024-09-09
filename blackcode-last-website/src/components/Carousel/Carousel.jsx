@@ -211,41 +211,52 @@ export const Carousel = ({
   startInMiddle = false,
   startOffset = 0,
   direction = "right", // New prop with default value "right"
+  carouselIsInView = false, // New prop
 }) => {
   const itemsRef = useRef();
   const [isMouseDown, setIsMouseDown] = useState(false);
   const [startX, setStartX] = useState(0);
   const [scrollLeft, setScrollLeft] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const [isHovered, setIsHovered] = useState(false); // New state for hover
 
   const scrollStep = direction === "right" ? 1 : -1; // Adjust scroll direction
-  const scrollInterval = 50; // Adjust this value to control scroll frequency
-
-  useEffect(() => {
-    if (startInMiddle && itemsRef.current) {
-      const scrollWidth = itemsRef.current.scrollWidth;
-      const clientWidth = itemsRef.current.clientWidth;
-      const middlePosition = (scrollWidth - clientWidth) / 2;
-      const initialScrollPosition = middlePosition - startOffset;
-      itemsRef.current.scrollLeft = initialScrollPosition;
-    }
-  }, [startInMiddle, startOffset]);
+  const normalScrollInterval = 50;
+  const slowScrollInterval = 150; // Slower scroll speed when hovered
 
   useEffect(() => {
     const carousel = itemsRef.current;
     let intervalId;
 
     const scroll = () => {
-      if (carousel.scrollLeft >= carousel.scrollWidth - carousel.clientWidth) {
-        // If we've scrolled to the end, reset to the beginning
-        carousel.scrollLeft = 0;
+      // Modified: Added a check to ensure the carousel element exists
+      if (!carousel) return;
+
+      // Modified: Split the scrolling logic for right and left directions
+      if (direction === "right") {
+        if (
+          carousel.scrollLeft >=
+          carousel.scrollWidth - carousel.clientWidth
+        ) {
+          carousel.scrollLeft = 0;
+        } else {
+          carousel.scrollLeft += scrollStep;
+        }
       } else {
-        carousel.scrollLeft += scrollStep;
+        // New: Added logic for left direction
+        if (carousel.scrollLeft <= 0) {
+          carousel.scrollLeft = carousel.scrollWidth - carousel.clientWidth;
+        } else {
+          carousel.scrollLeft += scrollStep;
+        }
       }
     };
 
-    if (!isPaused) {
-      intervalId = setInterval(scroll, scrollInterval);
+    if (carouselIsInView && !isPaused) {
+      intervalId = setInterval(
+        scroll,
+        isHovered ? slowScrollInterval : normalScrollInterval
+      );
     }
 
     return () => {
@@ -253,7 +264,14 @@ export const Carousel = ({
         clearInterval(intervalId);
       }
     };
-  }, [isPaused, scrollStep, scrollInterval]);
+  }, [
+    isPaused,
+    scrollStep,
+    normalScrollInterval,
+    carouselIsInView,
+    isHovered,
+    direction,
+  ]);
 
   const handleOnMouseDown = (e) => {
     setIsMouseDown(true);
@@ -265,6 +283,7 @@ export const Carousel = ({
   const handleOnMouseLeave = () => {
     setIsMouseDown(false);
     setIsPaused(false);
+    setIsHovered(false); // Reset hover state
   };
 
   const handleOnMouseUp = () => {
@@ -280,6 +299,10 @@ export const Carousel = ({
     itemsRef.current.scrollLeft = scrollLeft - walk;
   };
 
+  const handleOnMouseEnter = () => {
+    setIsHovered(true); // Set hover state
+  };
+
   return (
     <div
       className={`${styles.carousel} ${className}`}
@@ -288,6 +311,7 @@ export const Carousel = ({
       onMouseLeave={handleOnMouseLeave}
       onMouseUp={handleOnMouseUp}
       onMouseMove={handleOnMouseMove}
+      onMouseEnter={handleOnMouseEnter} // New handler
     >
       {videos.map((video, index) => (
         <div key={index} className={styles["img-container"]} draggable="false">

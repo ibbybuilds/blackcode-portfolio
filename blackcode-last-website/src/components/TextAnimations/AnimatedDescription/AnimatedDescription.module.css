@@ -3,7 +3,7 @@
   line-height: 1.5;
   margin: 0;
   max-width: 50rem;
-  height: 30.75rem;
+  height: 32.1786rem;
   font-size: 1.79rem;
 }
 
@@ -15,7 +15,7 @@
 @media only screen and (min-width: 1536px) and (max-width: 1919px) {
   .description {
     max-width: 44rem;
-    height: 27.06rem;
+    height: 28.3172rem;
     font-size: 1.58rem;
   }
 }
@@ -33,8 +33,15 @@
 @media only screen and (min-width: 896px) and (max-width: 1365px) {
   .description {
     max-width: 33rem;
-    height: 20.295rem;
+    height: 21.2379rem;
     font-size: 1.18rem;
+  }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1079px) {
+  .description {
+    height: 19.2379rem;
+    font-size: 1rem;
   }
 }
 
@@ -42,7 +49,7 @@
 @media only screen and (min-width: 667px) and (max-width: 895px) {
   .description {
     max-width: 30rem;
-    height: 18.45rem;
+    height: 19.3072rem;
     font-size: 1.07rem;
   }
 }
