@@ -22,19 +22,19 @@ import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedD
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
-import unrealEngineVideo from "/Portfolio/Clipchamp/UnrealEngine.mp4";
-import norqainVideo from "/Portfolio/Clipchamp/Norqain.mp4";
-import challengerVideo from "/Portfolio/Clipchamp/Challenger.mp4";
-import feteALaMaison from "/Portfolio/Clipchamp/FeteALaMaison.mp4";
-import laPierretteVideo from "/Portfolio/Clipchamp/LaPierrette.mp4";
-import lacosteVideo from "/Portfolio/Clipchamp/Lacoste.mp4";
-import louisMoinetVideo from "/Portfolio/Clipchamp/LouisMoinet.mp4";
-import metatribesSamuraiVideo from "/Portfolio/Clipchamp/MetatribesSamurai.mp4";
-import metatribesTouaregVideo from "/Portfolio/Clipchamp/MetatribesTouareg.mp4";
-import swatchVideo from "/Portfolio/Clipchamp/Swatch.mp4";
-import metatribesVikingVideo from "/Portfolio/Clipchamp/Metatribesviking.mp4";
-import paulForrestVideo from "/Portfolio/Clipchamp/PaulForrest.mp4";
-import montbrillantVideo from "/Portfolio/Clipchamp/Montbrillant.mp4";
+import unrealEngineVideo from "/Portfolio/UnrealEngine.mp4";
+import norqainVideo from "/Portfolio/Norqain.mp4";
+import challengerVideo from "/Portfolio/Challenger.mp4";
+import feteALaMaison from "/Portfolio/FeteALaMaison.mp4";
+import laPierretteVideo from "/Portfolio/LaPierrette.mp4";
+import lacosteVideo from "/Portfolio/Lacoste.mp4";
+import louisMoinetVideo from "/Portfolio/LouisMoinet.mp4";
+import metatribesSamuraiVideo from "/Portfolio/Metatribes-Samurai.mp4";
+import metatribesTouaregVideo from "/Portfolio/Metatribes-Touareg.mp4";
+import swatchVideo from "/Portfolio/Swatch.mp4";
+import metatribesVikingVideo from "/Portfolio/Metatribes-Viking.mp4";
+import paulForrestVideo from "/Portfolio/PaulForrest.mp4";
+import montbrillantVideo from "/Portfolio/Montbrillant.mp4";
 import { DateTime } from "luxon";
 
 export const Hero = () => {
@@ -494,7 +494,14 @@ export const Hero = () => {
           <p className={styles["footer-brand-name"]}>b/ackcode_</p>
           <div className={styles.contactSection}>
             <div className={styles.socialIcons2}>
-              <span className={styles.email}>inquiries@blackcode.ch</span>
+              <span
+                className={styles.email}
+                onClick={() =>
+                  (window.location.href = "mailto:inquiries@blackcode.ch")
+                }
+              >
+                inquiries@blackcode.ch
+              </span>
               <a
                 href="https://www.linkedin.com/company/b-ackcode-sa/mycompany/"
                 target="_blank"
