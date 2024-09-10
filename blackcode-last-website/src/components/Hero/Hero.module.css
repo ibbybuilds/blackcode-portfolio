@@ -33,38 +33,23 @@ video {
 }
 
 @font-face {
-  font-family: "Poppins";
-  src: url("../../assets/fonts/Poppins-Bold.ttf");
-}
-
-@font-face {
-  font-family: "Overpass Mono Bold";
-  src: url("../../assets/fonts/OverpassMono-Bold.ttf");
-}
-
-@font-face {
-  font-family: "Overpass Mono Medium";
-  src: url("../../assets/fonts/OverpassMono-Medium.ttf");
+  font-family: "Poppins Bold";
+  src: url("../../assets/fonts/Poppins-Bold.woff2");
 }
 
 @font-face {
   font-family: "Montserrat Bold";
-  src: url("../../assets/fonts/Montserrat-Bold.ttf");
+  src: url("../../assets/fonts/Subset-Montserrat-Bold.woff2");
 }
 
 @font-face {
   font-family: "Inter Medium";
-  src: url("../../assets/fonts/Inter_24pt-Medium.ttf");
-}
-
-@font-face {
-  font-family: "Inter Regular";
-  src: url("../../assets/fonts/Inter_24pt-Regular.ttf");
+  src: url("../../assets/fonts/Inter24pt-Medium.woff2");
 }
 
 @font-face {
   font-family: "Inter Light";
-  src: url("../../assets/fonts/Inter_24pt-Light.ttf");
+  src: url("../../assets/fonts/Inter24pt-Light.woff2");
 }
 
 /* HERO SECTION */
@@ -142,6 +127,7 @@ video {
   height: 100%;
   object-fit: cover;
   opacity: 0.25;
+  opacity: 0.165;
 }
 
 .contentWrapper {
@@ -243,7 +229,7 @@ video {
 }
 
 .clipGlobal text {
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins Bold", sans-serif;
 }
 
 .svgGlobal text {
@@ -298,7 +284,7 @@ video {
 
 .section:nth-child(4) {
   overflow: hidden;
-  background-image: url("../../assets/4th_Section_Background.png");
+  background-image: url("../../assets/4th_Section_Background.jpg");
   background-size: cover;
   background-position: bottom center;
   background-repeat: no-repeat;
@@ -351,7 +337,7 @@ video {
 }
 
 .clipPremium text {
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins Bold", sans-serif;
 }
 
 .svgPremium text {
@@ -369,7 +355,7 @@ video {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  background-image: url("../../assets/5th_Section_Background.png");
+  background-image: url("../../assets/5th_Section_Background.jpg");
   background-size: cover;
   background-position: top center;
   background-repeat: no-repeat;
@@ -410,7 +396,7 @@ video {
 }
 
 .nextGen-title {
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins Bold", sans-serif;
   display: block;
   font-size: 10rem;
 }
@@ -488,7 +474,7 @@ video {
 }
 
 .animated-button {
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins Bold", sans-serif;
   font-size: 6.25rem;
   width: 49.375rem;
   height: 16.25rem;
@@ -1219,7 +1205,7 @@ video {
   }
 
   .comingSoon {
-    font-family: "Poppins", sans-serif;
+    font-family: "Poppins Bold", sans-serif;
     display: inline-block;
     color: rgb(255, 255, 255);
     background: linear-gradient(45deg, #2c3e50, #bdc3c7, #ecf0f1);

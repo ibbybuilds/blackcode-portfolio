@@ -210,29 +210,27 @@ export const Carousel = ({
   className,
   startInMiddle = false,
   startOffset = 0,
-  direction = "right", // New prop with default value "right"
-  carouselIsInView = false, // New prop
+  direction = "right",
+  carouselIsInView = false,
 }) => {
   const itemsRef = useRef();
   const [isMouseDown, setIsMouseDown] = useState(false);
   const [startX, setStartX] = useState(0);
   const [scrollLeft, setScrollLeft] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
-  const [isHovered, setIsHovered] = useState(false); // New state for hover
+  const [isHovered, setIsHovered] = useState(false);
 
-  const scrollStep = direction === "right" ? 1 : -1; // Adjust scroll direction
+  const scrollStep = direction === "right" ? 1 : -1;
   const normalScrollInterval = 50;
-  const slowScrollInterval = 150; // Slower scroll speed when hovered
+  const slowScrollInterval = 150;
 
   useEffect(() => {
     const carousel = itemsRef.current;
     let intervalId;
 
     const scroll = () => {
-      // Modified: Added a check to ensure the carousel element exists
       if (!carousel) return;
 
-      // Modified: Split the scrolling logic for right and left directions
       if (direction === "right") {
         if (
           carousel.scrollLeft >=
@@ -243,7 +241,6 @@ export const Carousel = ({
           carousel.scrollLeft += scrollStep;
         }
       } else {
-        // New: Added logic for left direction
         if (carousel.scrollLeft <= 0) {
           carousel.scrollLeft = carousel.scrollWidth - carousel.clientWidth;
         } else {
@@ -283,7 +280,7 @@ export const Carousel = ({
   const handleOnMouseLeave = () => {
     setIsMouseDown(false);
     setIsPaused(false);
-    setIsHovered(false); // Reset hover state
+    setIsHovered(false);
   };
 
   const handleOnMouseUp = () => {
@@ -300,7 +297,7 @@ export const Carousel = ({
   };
 
   const handleOnMouseEnter = () => {
-    setIsHovered(true); // Set hover state
+    setIsHovered(true);
   };
 
   return (
@@ -311,7 +308,7 @@ export const Carousel = ({
       onMouseLeave={handleOnMouseLeave}
       onMouseUp={handleOnMouseUp}
       onMouseMove={handleOnMouseMove}
-      onMouseEnter={handleOnMouseEnter} // New handler
+      onMouseEnter={handleOnMouseEnter}
     >
       {videos.map((video, index) => (
         <div key={index} className={styles["img-container"]} draggable="false">

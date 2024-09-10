@@ -1,20 +1,10 @@
 @font-face {
-  font-family: "Poppins Medium";
-  src: url("../../../assets/fonts/Poppins-Medium.ttf");
-}
-
-@font-face {
-  font-family: "Poppins Light";
-  src: url("../../../assets/fonts/Poppins-Light.ttf");
-}
-
-@font-face {
   font-family: "Poppins Thin";
-  src: url("../../../assets/fonts/Poppins-Thin.ttf");
+  src: url("../../../assets/fonts/Subset-Poppins-Thin.woff2");
 }
 
 .word {
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins Bold", sans-serif;
   display: block;
   font-size: 13.036rem;
   margin: 0;

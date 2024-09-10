@@ -22,18 +22,18 @@ import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedD
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
-import unrealEngineVideo from "/Portfolio/UnrealEngine.mp4";
+import unrealEngineVideo from "/Portfolio/Unreal-Engine.mp4";
 import norqainVideo from "/Portfolio/Norqain.mp4";
 import challengerVideo from "/Portfolio/Challenger.mp4";
-import feteALaMaison from "/Portfolio/FeteALaMaison.mp4";
-import laPierretteVideo from "/Portfolio/LaPierrette.mp4";
+import feteALaMaison from "/Portfolio/Fete-A-La-Maison.mp4";
+import laPierretteVideo from "/Portfolio/La-Pierrette.mp4";
 import lacosteVideo from "/Portfolio/Lacoste.mp4";
-import louisMoinetVideo from "/Portfolio/LouisMoinet.mp4";
+import louisMoinetVideo from "/Portfolio/Louis-Moinet.mp4";
 import metatribesSamuraiVideo from "/Portfolio/Metatribes-Samurai.mp4";
 import metatribesTouaregVideo from "/Portfolio/Metatribes-Touareg.mp4";
 import swatchVideo from "/Portfolio/Swatch.mp4";
 import metatribesVikingVideo from "/Portfolio/Metatribes-Viking.mp4";
-import paulForrestVideo from "/Portfolio/PaulForrest.mp4";
+import paulForrestVideo from "/Portfolio/Paul-Forrest.mp4";
 import montbrillantVideo from "/Portfolio/Montbrillant.mp4";
 import { DateTime } from "luxon";
 
@@ -168,10 +168,10 @@ export const Hero = () => {
   ];
 
   const secondCarouselVideos = [
-    metatribesSamuraiVideo,
+    metatribesVikingVideo,
     metatribesTouaregVideo,
     swatchVideo,
-    metatribesVikingVideo,
+    metatribesSamuraiVideo,
     paulForrestVideo,
     montbrillantVideo,
   ];
