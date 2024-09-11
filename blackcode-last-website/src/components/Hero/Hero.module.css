@@ -242,13 +242,14 @@ video {
 }
 
 .gridContainer {
+  /* border: 1px solid red; */
   position: absolute;
   top: 94%;
   left: 50%;
   transform: translate(-50%, -50%);
   font-family: "Inter Medium", sans-serif;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   grid-template-rows: repeat(1, 1fr);
   gap: 9.375rem;
   height: 50%;
@@ -264,6 +265,11 @@ video {
   text-align: center;
   border-radius: 10px;
   transition: background-color 0.3s ease;
+}
+
+.gridCell p {
+  /* border: 1px solid red; */
+  min-width: 100px;
 }
 
 .cityName,
@@ -435,6 +441,7 @@ video {
   align-items: center;
   font-size: 1.5rem;
   color: #888;
+  transition: all 0.2s ease;
 }
 
 /* .technology:hover {
