@@ -214,15 +214,53 @@ export const Carousel = ({
   carouselIsInView = false,
 }) => {
   const itemsRef = useRef();
+  const videoRefs = useRef({});
   const [isMouseDown, setIsMouseDown] = useState(false);
   const [startX, setStartX] = useState(0);
   const [scrollLeft, setScrollLeft] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
+  const [loadedVideos, setLoadedVideos] = useState([]);
 
   const scrollStep = direction === "right" ? 1 : -1;
   const normalScrollInterval = 50;
   const slowScrollInterval = 150;
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const video = entry.target;
+            const src = video.getAttribute("data-src");
+            if (src) {
+              video.src = src;
+              video.removeAttribute("data-src");
+              setLoadedVideos((prev) => [...prev, video.id]);
+            }
+            observer.unobserve(video);
+          }
+        });
+      },
+      { rootMargin: "100px" }
+    );
+
+    videos.forEach((_, index) => {
+      const video = videoRefs.current[index];
+      if (video) {
+        observer.observe(video);
+      }
+    });
+
+    return () => {
+      videos.forEach((_, index) => {
+        const video = videoRefs.current[index];
+        if (video) {
+          observer.unobserve(video);
+        }
+      });
+    };
+  }, [videos]);
 
   useEffect(() => {
     const carousel = itemsRef.current;
@@ -313,14 +351,20 @@ export const Carousel = ({
       {videos.map((video, index) => (
         <div key={index} className={styles["img-container"]} draggable="false">
           <video
-            src={video}
+            id={`video-${index}`}
+            ref={(el) => (videoRefs.current[index] = el)}
+            data-src={video}
             autoPlay
             loop
             muted
             playsInline
             preload="auto"
             className={styles.video}
-          ></video>
+          >
+            {!loadedVideos.includes(`video-${index}`) && (
+              <div className={styles.videoPlaceholder}>Loading...</div>
+            )}
+          </video>
         </div>
       ))}
     </div>
