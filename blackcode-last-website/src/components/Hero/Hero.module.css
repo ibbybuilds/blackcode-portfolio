@@ -251,7 +251,7 @@ video {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   grid-template-rows: repeat(1, 1fr);
-  gap: 9.375rem;
+  gap: 8.375rem;
   height: 50%;
   margin-top: 0.625rem;
   /* max-width: 80%;
@@ -265,11 +265,7 @@ video {
   text-align: center;
   border-radius: 10px;
   transition: background-color 0.3s ease;
-}
-
-.gridCell p {
-  /* border: 1px solid red; */
-  min-width: 100px;
+  text-wrap: nowrap;
 }
 
 .cityName,
@@ -675,7 +671,7 @@ video {
   }
 
   .gridContainer {
-    gap: 8.25rem;
+    gap: 7.37rem;
   }
 
   .cityName,
@@ -799,7 +795,7 @@ video {
   }
 
   .gridContainer {
-    gap: 6.5625rem;
+    gap: 5.8625rem;
   }
 
   .cityName,
@@ -937,7 +933,7 @@ video {
   }
 
   .gridContainer {
-    gap: 6.1875rem;
+    gap: 5.5275rem;
   }
 
   .cityName,
@@ -1067,7 +1063,7 @@ video {
   }
 
   .gridContainer {
-    gap: 5.625rem;
+    gap: 5.025rem;
   }
 
   .cityName,
