@@ -57,12 +57,11 @@ export const Hero = () => {
 
   const handleSayHi = () => {
     const to = "inquiries@blackcode.ch";
-    const subject = "Hello from your website!";
-    const body = "Hi there,\n\nI just wanted to say hello!";
+    const subject = "Interested in your software solutions";
 
     const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=${encodeURIComponent(
       to
-    )}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    )}&su=${encodeURIComponent(subject)}`;
 
     window.open(gmailUrl, "_blank", "noopener,noreferrer");
   };
