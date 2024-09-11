@@ -264,6 +264,13 @@ export const Carousel = ({
 
   useEffect(() => {
     const carousel = itemsRef.current;
+    if (direction === "left" && carousel) {
+      carousel.scrollLeft = carousel.scrollWidth - carousel.clientWidth;
+    }
+  }, [direction]);
+
+  useEffect(() => {
+    const carousel = itemsRef.current;
     let intervalId;
 
     const scroll = () => {
