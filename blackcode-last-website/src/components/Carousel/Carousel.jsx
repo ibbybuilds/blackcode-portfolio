@@ -270,18 +270,11 @@ export const Carousel = ({
       if (!carousel) return;
 
       if (direction === "right") {
-        if (
-          carousel.scrollLeft >=
-          carousel.scrollWidth - carousel.clientWidth
-        ) {
-          carousel.scrollLeft = 0;
-        } else {
+        if (carousel.scrollLeft < carousel.scrollWidth - carousel.clientWidth) {
           carousel.scrollLeft += scrollStep;
         }
       } else {
-        if (carousel.scrollLeft <= 0) {
-          carousel.scrollLeft = carousel.scrollWidth - carousel.clientWidth;
-        } else {
+        if (carousel.scrollLeft > 0) {
           carousel.scrollLeft += scrollStep;
         }
       }
