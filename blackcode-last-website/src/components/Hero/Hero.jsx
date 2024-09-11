@@ -22,18 +22,18 @@ import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedD
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
-import unrealEngineVideo from "/Portfolio/UnrealEngine.mp4";
+import unrealEngineVideo from "/Portfolio/Unreal-Engine.mp4";
 import norqainVideo from "/Portfolio/Norqain.mp4";
 import challengerVideo from "/Portfolio/Challenger.mp4";
-import feteALaMaison from "/Portfolio/FeteALaMaison.mp4";
-import laPierretteVideo from "/Portfolio/LaPierrette.mp4";
+import feteALaMaison from "/Portfolio/Fete-A-La-Maison.mp4";
+import laPierretteVideo from "/Portfolio/La-Pierrette.mp4";
 import lacosteVideo from "/Portfolio/Lacoste.mp4";
-import louisMoinetVideo from "/Portfolio/LouisMoinet.mp4";
+import louisMoinetVideo from "/Portfolio/Louis-Moinet.mp4";
 import metatribesSamuraiVideo from "/Portfolio/Metatribes-Samurai.mp4";
 import metatribesTouaregVideo from "/Portfolio/Metatribes-Touareg.mp4";
 import swatchVideo from "/Portfolio/Swatch.mp4";
 import metatribesVikingVideo from "/Portfolio/Metatribes-Viking.mp4";
-import paulForrestVideo from "/Portfolio/PaulForrest.mp4";
+import paulForrestVideo from "/Portfolio/Paul-Forrest.mp4";
 import montbrillantVideo from "/Portfolio/Montbrillant.mp4";
 import { DateTime } from "luxon";
 
@@ -54,6 +54,18 @@ export const Hero = () => {
     once: false,
     amount: 0.1, // Trigger when 10% of the element is visible
   });
+
+  const handleSayHi = () => {
+    const to = "inquiries@blackcode.ch";
+    const subject = "Hello from your website!";
+    const body = "Hi there,\n\nI just wanted to say hello!";
+
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=${encodeURIComponent(
+      to
+    )}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    window.open(gmailUrl, "_blank", "noopener,noreferrer");
+  };
 
   const fadeInUpVariants2 = {
     hidden: { y: 20 },
@@ -149,6 +161,26 @@ export const Hero = () => {
     numberingSystem: "beng",
   });
 
+  // Dhaka, Bangladesh
+  const nowBangladesh = DateTime.now().setZone("Asia/Dhaka");
+  const {
+    hour: hourBangladesh,
+    minute: minuteBangladesh,
+    second: secondBangladesh,
+  } = nowBangladesh.reconfigure({
+    numberingSystem: "beng",
+  });
+
+  // Jakarta, Indonesia
+  const nowIndonesia = DateTime.now().setZone("Asia/Jakarta");
+  const {
+    hour: hourIndonesia,
+    minute: minuteIndonesia,
+    second: secondIndonesia,
+  } = nowIndonesia.reconfigure({
+    numberingSystem: "beng",
+  });
+
   // Format time strings with padding
   const switzerlandTime = `${padTime(hourSwitzerland)}:${padTime(
     minuteSwitzerland
@@ -156,6 +188,12 @@ export const Hero = () => {
   const serbiaTime = `${padTime(hourSerbia)}:${padTime(minuteSerbia)}:${padTime(
     secondSerbia
   )}`;
+  const bangladeshTime = `${padTime(hourBangladesh)}:${padTime(
+    minuteBangladesh
+  )}:${padTime(secondBangladesh)}`;
+  const indonesiaTime = `${padTime(hourIndonesia)}:${padTime(
+    minuteIndonesia
+  )}:${padTime(secondIndonesia)}`;
 
   const firstCarouselVideos = [
     unrealEngineVideo,
@@ -168,10 +206,10 @@ export const Hero = () => {
   ];
 
   const secondCarouselVideos = [
-    metatribesSamuraiVideo,
+    metatribesVikingVideo,
     metatribesTouaregVideo,
     swatchVideo,
-    metatribesVikingVideo,
+    metatribesSamuraiVideo,
     paulForrestVideo,
     montbrillantVideo,
   ];
@@ -179,7 +217,7 @@ export const Hero = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveIndex((prevIndex) => (prevIndex + 1) % 5); // 5 technologies
-    }, 1000); // Adjust timing as needed
+    }, 2000); // Adjust timing as needed
 
     return () => clearInterval(interval);
   }, []);
@@ -336,9 +374,19 @@ export const Hero = () => {
             <span className={styles.timeDisplay}>{switzerlandTime}</span>
           </div>
           <div className={styles.gridCell}>
+            <p className={styles.cityName}>Dhaka</p>
+            <p className={styles.countryName}>Bangladesh</p>
+            <span className={styles.timeDisplay}>{bangladeshTime}</span>
+          </div>
+          <div className={styles.gridCell}>
             <p className={styles.cityName}>Novi Sad</p>
             <p className={styles.countryName}>Serbia</p>
             <span className={styles.timeDisplay}>{serbiaTime}</span>
+          </div>
+          <div className={styles.gridCell}>
+            <p className={styles.cityName}>Jakarta</p>
+            <p className={styles.countryName}>Indonesia</p>
+            <span className={styles.timeDisplay}>{indonesiaTime}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Neuchatel</p>
@@ -481,12 +529,7 @@ export const Hero = () => {
       </div>
       <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
         <div className={styles.btnContainer}>
-          <button
-            className={styles["animated-button"]}
-            onClick={() =>
-              (window.location.href = "mailto:inquiries@blackcode.ch")
-            }
-          >
+          <button className={styles["animated-button"]} onClick={handleSayHi}>
             <span className={styles.buttonText}>Say Hi</span>
           </button>
         </div>
@@ -494,12 +537,7 @@ export const Hero = () => {
           <p className={styles["footer-brand-name"]}>b/ackcode_</p>
           <div className={styles.contactSection}>
             <div className={styles.socialIcons2}>
-              <span
-                className={styles.email}
-                onClick={() =>
-                  (window.location.href = "mailto:inquiries@blackcode.ch")
-                }
-              >
+              <span className={styles.email} onClick={handleSayHi}>
                 inquiries@blackcode.ch
               </span>
               <a
