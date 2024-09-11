@@ -200,8 +200,6 @@ export const Hero = () => {
     challengerVideo,
     feteALaMaison,
     laPierretteVideo,
-    lacosteVideo,
-    louisMoinetVideo,
   ];
 
   const secondCarouselVideos = [
@@ -209,8 +207,13 @@ export const Hero = () => {
     metatribesTouaregVideo,
     swatchVideo,
     metatribesSamuraiVideo,
+  ];
+
+  const mobileThirdCarouselVideos = [
     paulForrestVideo,
     montbrillantVideo,
+    lacosteVideo,
+    louisMoinetVideo,
   ];
 
   useEffect(() => {
@@ -350,6 +353,7 @@ export const Hero = () => {
                 y="30%"
                 textAnchor="middle"
                 dominantBaseline="middle"
+                className={styles.globalWord}
               >
                 GLOBAL
               </text>
@@ -418,6 +422,7 @@ export const Hero = () => {
                 y="40%"
                 textAnchor="middle"
                 dominantBaseline="middle"
+                className={styles.premiumWord}
               >
                 PREMIUM
               </text>
@@ -434,6 +439,24 @@ export const Hero = () => {
           </svg>
         </div>
         {/* </motion.div> */}
+        <Carousel
+          videos={firstCarouselVideos}
+          className={styles.firstCarousel}
+          carouselIsInView={carouselIsInView}
+        />
+        <Carousel
+          videos={secondCarouselVideos}
+          className={styles.secondCarousel}
+          startInMiddle={true}
+          startOffset={100}
+          direction="left" // Add this line to make it move left to right
+          carouselIsInView={carouselIsInView}
+        />
+        <Carousel
+          videos={mobileThirdCarouselVideos}
+          className={styles.thirdCarousel}
+          carouselIsInView={carouselIsInView}
+        />
       </div>
       <div
         ref={carouselSectionRef}

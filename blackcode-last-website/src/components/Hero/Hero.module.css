@@ -126,7 +126,6 @@ video {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.25;
   opacity: 0.165;
 }
 
@@ -290,6 +289,11 @@ video {
   background-size: cover;
   background-position: bottom center;
   background-repeat: no-repeat;
+}
+
+.section:nth-child(4) .firstCarousel,
+.section:nth-child(4) .secondCarousel {
+  display: none;
 }
 
 .wrapperPremiumContainer {
@@ -1245,123 +1249,513 @@ video {
     font-size: 1.6rem;
   }
 
-  /* .contentWrapper {
-    display: none;
-  } */
+  /* SWISS BOUTIQUE AGENCY SECTION */
 
-  /* .contentWrapper {
-    flex-direction: column;
-  }
-
-  .title {
-    font-size: 16px;
-  }
-
-  .socialIcons {
-    margin-bottom: 5rem;
-  } */
-
-  /* .leftSection {
+  /* .backgroundVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.25;
+    opacity: 0.165;
+  } */
+
+  .contentWrapper {
+    flex-direction: column;
+    padding: 0 2.313rem;
+  }
+
+  .leftSection {
+    width: auto;
+    display: inline-block;
   }
 
   .rightSection {
+    width: auto;
+  }
+
+  /* GLOBAL PRESENCE SECTION */
+
+  .global-presence-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .globalPresenceBgVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+  }
+
+  .wrapperGlobal {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .wrapperGlobal video {
+    -webkit-transform: translateY(-12rem);
+    transform: translateY(-12rem);
+    width: 100%;
+    height: 100%;
+  }
+
+  .clipped-video-global {
+    -webkit-clip-path: url(#text-overlay-global);
+    clip-path: url(#text-overlay-global);
+  }
+
+  .svgGlobal {
+    display: block;
+    position: absolute;
+    height: 100%;
     width: 100%;
   }
 
-  .rightSection p {
-    font-size: 16px;
-    width: 300px;
-  } */
-
-  /* .wrapper {
-    display: none;
-  } */
-
-  /* .gridContainer {
-    display: none;
-  } */
-
-  /* .gridContainer {
-    grid-template-columns: 1fr;
-    grid-template-rows: repeat(3, 1fr);
-    gap: 2rem;
-    max-width: 80%;
-    width: 50%;
-  } */
-
-  /* .nextGen-title {
-    display: none;
-  } */
-
-  /*  .nextGen-title {
-    font-size: 30px;
-    font-weight: 900;
-  } */
-
-  /* .technology-title {
-    display: none;
-  } */
-
-  /* .technology-title {
-    font-size: 40px;
-  } */
-
-  /* .technologiesContainer {
-    display: none;
-  } */
-
-  /* .technologiesContainer {
-    margin-top: 60px;
-    flex-wrap: wrap;
-    gap: 10px;
-  } */
-
-  /* .technology {
-    margin: 0 10px 0 10px;
-    font-size: 10px;
+  .clipGlobal {
+    height: 100%;
+    width: 100%;
   }
 
+  .clipGlobal text {
+    font-family: "Poppins Bold", sans-serif;
+  }
+
+  .svgGlobal text {
+    font-size: 2.625rem;
+  }
+
+  .globalWord {
+    -webkit-transform: translateY(-4.375rem);
+    transform: translateY(-4.375rem);
+  }
+
+  .presenceWord {
+    -webkit-transform: translateY(-1.375rem);
+    transform: translateY(-1.375rem);
+  }
+
+  .gridContainer {
+    /* border: 1px solid red; */
+    position: absolute;
+    top: 94%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: "Inter Medium", sans-serif;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 8.375rem;
+    height: 50%;
+    margin-top: 0.625rem;
+    /* max-width: 80%;
+  width: 50%; */
+    z-index: 10;
+  }
+
+  .gridCell {
+    /* padding: 1.5rem; */
+    /* padding: 0 1.5rem 1.5rem 1.5rem; */
+    text-align: center;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    text-wrap: nowrap;
+  }
+
+  .cityName,
+  .countryName,
+  .timeDisplay {
+    font-size: 1.5rem;
+    color: white;
+  }
+
+  .cityName {
+    margin-bottom: 0;
+  }
+  .countryName {
+    margin: 0 0 1.875rem 0;
+  }
+
+  /* PREMIUM CLIENTS SECTION */
+
+  .section:nth-child(4) {
+    overflow: hidden;
+    background-image: url("../../assets/4th_Section_Background.jpg");
+    background-size: cover;
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .section:nth-child(4) .firstCarousel,
+  .section:nth-child(4) .secondCarousel,
+  .section:nth-child(4) .thirdCarousel {
+    display: flex;
+    position: absolute;
+  }
+
+  .section:nth-child(4) .firstCarousel {
+    top: 200px;
+  }
+
+  .section:nth-child(4) .secondCarousel {
+    top: 380px;
+  }
+
+  .section:nth-child(4) .thirdCarousel {
+    top: 560px;
+  }
+
+  .wrapperPremiumContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .wrapperPremium {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .wrapperPremium video {
+    -webkit-transform: translateY(-20rem);
+    transform: translateY(-20rem);
+    width: 100%;
+    height: 100%;
+  }
+
+  .videoContainer {
+    /* position: absolute; */
+    width: 100%;
+    height: 100%;
+  }
+
+  .clipped-video-premium {
+    -webkit-clip-path: url(#text-overlay-premium);
+    clip-path: url(#text-overlay-premium);
+  }
+
+  .svgPremium {
+    display: block;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+  }
+
+  .clipPremium {
+    height: 100%;
+    width: 100%;
+  }
+
+  .clipPremium text {
+    font-family: "Poppins Bold", sans-serif;
+  }
+
+  .svgPremium text {
+    font-size: 2.625rem;
+  }
+
+  .premiumWord {
+    -webkit-transform: translateY(-0.375rem);
+    transform: translateY(-15.375rem);
+  }
+
+  .clientsWord {
+    -webkit-transform: translateY(-1.375rem);
+    transform: translateY(-12.375rem);
+  }
+
+  /* BRANDS SECTION */
+
+  .brands-carousel-section {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-image: url("../../assets/5th_Section_Background.jpg");
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-repeat: no-repeat;
+    height: calc(100vh + 200px);
+  }
+
+  .brands-carousel-section.sticky {
+    top: -200px;
+  }
+
+  .firstCarousel {
+    padding-left: 120px;
+  }
+
+  .secondCarousel {
+    padding-right: 100px;
+  }
+
+  /* NEXT GEN SECTION */
+
+  .nextGenSection {
+    /* background-image: url("/row-1-column-1.jpg");
+  background-size: cover; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000; /* Assuming a dark background */
+    color: #fff;
+  }
+
+  .nextGenTitle {
+    text-align: center;
+    margin-bottom: 2rem;
+    z-index: 1;
+  }
+
+  .nextGen-title {
+    font-family: "Poppins Bold", sans-serif;
+    display: block;
+    font-size: 10rem;
+  }
+
+  /* .technology-title {
+  font-family: "Poppins", sans-serif;
+  display: block;
+  font-size: 100px;
+} */
+
+  .animatedWordContainer {
+    height: 247px;
+  }
+
+  /* .technologiesContainer {
+  margin-top: 123px;
+  display: flex;
+  justify-content: center;
+  gap: 7rem; // This is not working in Safari
+  z-index: 1;
+} */
+
+  .technologiesContainer {
+    margin-top: 123px;
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 7rem;
+    z-index: 1;
+  }
+
+  .technology {
+    font-family: "Inter Medium", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    color: #888;
+    transition: all 0.2s ease;
+  }
+
+  /* .technology:hover {
+  color: white;
+  transform: scale(1.2);
+} */
+
   .techIcon {
-    font-size: 1rem;
-    margin-right: 0.5rem;
-  } */
+    font-size: 3rem;
+    margin-right: 16px;
+  }
 
-  /* .btnContainer {
-    display: none;
-  } */
+  .active {
+    color: white;
+    transform: scale(1.2);
+  }
 
-  /* .sayHiButton {
-    font-size: 1rem;
-    padding: 2rem 6rem;
-  } */
+  /* SAY HI SECTION */
 
-  /* .footer {
-    display: none;
-  } */
+  .section:nth-child(7) {
+    background-image: url("../../assets/7th_Section_Background.png");
+    background-size: cover;
+  }
 
-  /* .email {
-    font-size: 12px;
+  .last {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .btnContainer {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+  }
+
+  .animated-button {
+    font-family: "Poppins Bold", sans-serif;
+    font-size: 6.25rem;
+    width: 49.375rem;
+    height: 16.25rem;
+    position: relative;
+    overflow: hidden;
+    color: #ffffff;
+    background-color: transparent;
+    border: 0.625rem solid #ffffff;
+    border-radius: 12.5rem;
+    transition: all 0.1s ease;
+    transition-delay: 0.1s;
+  }
+
+  .animated-button::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background: #ffffff;
+    border-radius: 50%;
+    transform: translate(-50%, -30%) scale(0); /* add webkit for firefox in all transform */
+    transition: transform 0.5s ease;
+    width: 150%;
+    padding-bottom: 150%;
+    border: none;
+  }
+
+  .animated-button:hover {
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+  }
+
+  .animated-button:hover::before {
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  .buttonText {
+    transition: all 0.4s ease;
+  }
+
+  .animated-button:hover .buttonText {
+    color: black;
+  }
+
+  .animated-button span {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* .sayHiButtonCircle {
+  position: absolute;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  background: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+ */
+  /* .sayHiButton:hover {
+  background-color: rgba(255, 255, 255);
+  color: #000;
+} */
+
+  .footer {
+    position: absolute;
+    bottom: 0;
+    margin-bottom: 7.063rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color: white;
   }
 
   .footer-brand-name {
-    font-size: 20px;
+    display: inline-block;
+    font-family: "Montserrat Bold", sans-serif;
+    font-size: 3.125rem;
+    margin: 0;
+    margin-left: 11rem;
+  }
+
+  .contactSection {
+    display: flex;
+    align-items: center;
+  }
+
+  /* .socialIcons2 {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 2.75rem;
+  margin-right: 11rem;
+} */
+
+  .socialIcons2 {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 2.75rem;
+    margin-right: 11rem;
+  }
+
+  .email {
+    position: absolute;
+    top: -3.58rem;
+    right: 0;
+    font-size: 1.5rem;
+    font-family: "Inter Medium", sans-serif;
+    text-decoration: underline;
+    transition: color 0.2s ease;
+  }
+
+  .email:hover {
+    cursor: pointer;
+    color: #494949;
   }
 
   .socialIcons2 a {
-    font-size: 1.4rem;
+    color: white;
+    font-size: 2.063rem;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s ease;
+  }
+
+  .socialIcons2 a:hover {
+    color: #494949;
+    cursor: pointer;
+  }
+
+  /* .section:nth-child(2) {
+    display: none;
   } */
 
-  .section:nth-child(2) {
+  /* .section:nth-child(3) {
     display: none;
-  }
-
-  .section:nth-child(3) {
+  } */
+  /* .section:nth-child(4) {
     display: none;
-  }
-  .section:nth-child(4) {
-    display: none;
-  }
+  } */
   .section:nth-child(5) {
     display: none;
   }
