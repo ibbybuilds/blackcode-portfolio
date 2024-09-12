@@ -292,7 +292,8 @@ video {
 }
 
 .section:nth-child(4) .firstCarousel,
-.section:nth-child(4) .secondCarousel {
+.section:nth-child(4) .secondCarousel,
+.section:nth-child(4) .thirdCarousel {
   display: none;
 }
 
@@ -378,7 +379,7 @@ video {
 }
 
 .secondCarousel {
-  padding-right: 100px;
+  padding-right: 120px;
 }
 
 /* NEXT GEN SECTION */
@@ -1409,10 +1410,12 @@ video {
 
   .section:nth-child(4) .firstCarousel {
     top: 200px;
+    padding: 0;
   }
 
   .section:nth-child(4) .secondCarousel {
     top: 380px;
+    padding: 0;
   }
 
   .section:nth-child(4) .thirdCarousel {

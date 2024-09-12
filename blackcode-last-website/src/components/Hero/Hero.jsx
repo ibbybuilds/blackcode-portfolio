@@ -200,6 +200,8 @@ export const Hero = () => {
     challengerVideo,
     feteALaMaison,
     laPierretteVideo,
+    lacosteVideo,
+    louisMoinetVideo,
   ];
 
   const secondCarouselVideos = [
@@ -207,6 +209,8 @@ export const Hero = () => {
     metatribesTouaregVideo,
     swatchVideo,
     metatribesSamuraiVideo,
+    paulForrestVideo,
+    montbrillantVideo,
   ];
 
   const mobileThirdCarouselVideos = [
