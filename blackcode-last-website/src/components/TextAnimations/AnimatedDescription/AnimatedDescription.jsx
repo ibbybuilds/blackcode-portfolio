@@ -194,9 +194,10 @@ const AnimatedDescription = () => {
         high-quality software solutions that drive success and growth.
       </p>
       <p>
-        b/ackcode is dedicated to pushing the boundaries of technology. Our team
-        of talented professionals delivers customized software solutions that
-        not only meet but exceed the expectations of our high-end clients.
+        <span>b/ackcode_</span> is dedicated to pushing the boundaries of
+        technology. Our team of talented professionals delivers customized
+        software solutions that not only meet but exceed the expectations of our
+        high-end clients.
       </p>
     </div>
   );
