@@ -1214,7 +1214,7 @@ video {
 
   .comingSoon {
     font-family: "Poppins Bold", sans-serif;
-    display: inline-block;
+    display: none;
     color: rgb(255, 255, 255);
     background: linear-gradient(45deg, #2c3e50, #bdc3c7, #ecf0f1);
     -webkit-background-clip: text;
@@ -1550,14 +1550,14 @@ video {
 
   .animated-button {
     font-family: "Poppins Bold", sans-serif;
-    font-size: 6.25rem;
-    width: 49.375rem;
-    height: 16.25rem;
+    font-size: 2.5rem;
+    width: 18.75rem;
+    height: 6.25rem;
     position: relative;
     overflow: hidden;
     color: #ffffff;
     background-color: transparent;
-    border: 0.625rem solid #ffffff;
+    border: 0.225rem solid #ffffff;
     border-radius: 12.5rem;
     transition: all 0.1s ease;
     transition-delay: 0.1s;
@@ -1621,20 +1621,17 @@ video {
     margin-bottom: 7.063rem;
     width: 100%;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     color: white;
   }
 
   .footer-brand-name {
-    display: inline-block;
-    font-family: "Montserrat Bold", sans-serif;
-    font-size: 3.125rem;
-    margin: 0;
-    margin-left: 11rem;
+    display: none;
   }
 
   .contactSection {
     display: flex;
+    justify-content: center;
     align-items: center;
   }
 
@@ -1652,15 +1649,15 @@ video {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     grid-template-rows: repeat(1, 1fr);
-    gap: 2.75rem;
-    margin-right: 11rem;
+    gap: 2.25rem;
+    margin-right: 0;
   }
 
   .email {
     position: absolute;
     top: -3.58rem;
-    right: 0;
-    font-size: 1.5rem;
+    right: 2.25rem;
+    font-size: 1.125rem;
     font-family: "Inter Medium", sans-serif;
     text-decoration: underline;
     transition: color 0.2s ease;
@@ -1673,7 +1670,7 @@ video {
 
   .socialIcons2 a {
     color: white;
-    font-size: 2.063rem;
+    font-size: 1.6rem;
     display: flex;
     align-items: center;
     transition: color 0.2s ease;
