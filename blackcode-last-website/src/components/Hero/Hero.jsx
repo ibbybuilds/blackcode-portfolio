@@ -36,6 +36,17 @@ import metatribesVikingVideo from "/Portfolio/Metatribes-Viking.mp4";
 import paulForrestVideo from "/Portfolio/Paul-Forrest.mp4";
 import montbrillantVideo from "/Portfolio/Montbrillant.mp4";
 import { DateTime } from "luxon";
+import { ImgCarousel } from "../ImgCarousel/ImgCarousel";
+import lacoste from "/Portfolio/Lacoste.png";
+import lacoste2 from "/Portfolio/Lacoste-2.png";
+import lacoste3 from "/Portfolio/Lacoste-3.png";
+import lacoste4 from "/Portfolio/Lacoste-4.png";
+import lacoste5 from "/Portfolio/Lacoste-5.png";
+import lacoste6 from "/Portfolio/Lacoste-6.png";
+import lacoste7 from "/Portfolio/Lacoste-7.png";
+import lacoste8 from "/Portfolio/Lacoste-8.png";
+import lacoste9 from "/Portfolio/Lacoste-9.png";
+import lacoste10 from "/Portfolio/Lacoste-10.png";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -218,6 +229,19 @@ export const Hero = () => {
     montbrillantVideo,
     lacosteVideo,
     louisMoinetVideo,
+  ];
+
+  const imagesCarousel = [
+    lacoste,
+    lacoste2,
+    lacoste3,
+    lacoste4,
+    lacoste5,
+    lacoste6,
+    lacoste7,
+    lacoste8,
+    lacoste9,
+    lacoste10,
   ];
 
   useEffect(() => {
@@ -443,7 +467,7 @@ export const Hero = () => {
           </svg>
         </div>
         {/* </motion.div> */}
-        <Carousel
+        {/* <Carousel
           videos={firstCarouselVideos}
           className={styles.firstCarousel}
           carouselIsInView={carouselIsInView}
@@ -453,12 +477,30 @@ export const Hero = () => {
           className={styles.secondCarousel}
           startInMiddle={true}
           startOffset={100}
-          direction="left" // Add this line to make it move left to right
+          direction="left" 
           carouselIsInView={carouselIsInView}
         />
         <Carousel
           videos={mobileThirdCarouselVideos}
           className={styles.thirdCarousel}
+          carouselIsInView={carouselIsInView}
+        /> */}
+        <ImgCarousel
+          images={imagesCarousel}
+          className={styles.firstImgCarousel}
+          carouselIsInView={carouselIsInView}
+        />
+        <ImgCarousel
+          images={imagesCarousel}
+          className={styles.secondImgCarousel}
+          carouselIsInView={carouselIsInView}
+          startInMiddle={true}
+          startOffset={100}
+          direction="left"
+        />
+        <ImgCarousel
+          images={imagesCarousel}
+          className={styles.thirdImgCarousel}
           carouselIsInView={carouselIsInView}
         />
       </div>

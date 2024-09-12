@@ -1195,6 +1195,12 @@ video {
 /* STYLES FOR SMARTPHONE DEVICES */
 
 @media only screen and (max-width: 768px) {
+  .section:nth-of-type(2),
+  .section:nth-of-type(6) {
+    position: relative;
+    z-index: 0;
+  }
+
   /* .backgroundVideo {
     display: none;
   } */
@@ -1447,6 +1453,24 @@ video {
 
   .secondCarousel {
     padding-right: 100px;
+  }
+
+  .firstImgCarousel,
+  .secondImgCarousel,
+  .thirdImgCarousel {
+    position: absolute;
+  }
+
+  .firstImgCarousel {
+    transform: translateY(-8rem);
+  }
+
+  .secondImgCarousel {
+    transform: translateY(3.3rem);
+  }
+
+  .thirdImgCarousel {
+    transform: translateY(14.6rem);
   }
 
   /* NEXT GEN SECTION */

@@ -1,0 +1,177 @@
+.carousel {
+  margin-bottom: 8.57px;
+  width: 100%;
+  height: 428.57px;
+  display: none;
+  overflow-x: scroll;
+  align-items: center;
+  justify-content: flex-start;
+  scrollbar-color: transparent transparent;
+  user-select: none;
+  scrollbar-width: 100px; /* For Firefox */
+  -ms-overflow-style: none; /* For Internet Explorer and Edge */
+  outline: none;
+  box-shadow: none;
+  background-color: transparent;
+}
+
+.carousel::-webkit-scrollbar {
+  height: 0;
+}
+
+.image {
+  pointer-events: none;
+}
+
+.imagePlaceholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.img-container {
+  border-radius: 11.43px;
+  margin: 0 17.14px;
+  width: 742.86px;
+  height: 400px;
+  flex-shrink: 0; /* Prevent shrinking */
+  overflow: hidden;
+  position: relative; /* Added for proper placeholder positioning */
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.spacer {
+  flex: 0 0 50%;
+}
+
+/* Styles for screens up to 1919px wide */ /* 88% of original size */
+@media only screen and (min-width: 1536px) and (max-width: 1919px) {
+  .carousel {
+    margin-bottom: 7.54px;
+    height: 377.14px;
+  }
+
+  .img-container {
+    border-radius: 10.06px;
+    margin: 0 15.08px;
+    width: 653.72px;
+    height: 352px;
+  }
+}
+
+/* Styles for screens up to 1535px wide */ /* 70% of original size */
+@media only screen and (min-width: 1366px) and (max-width: 1535px) {
+  .carousel {
+    margin-bottom: 6px;
+    height: 300px;
+  }
+
+  .img-container {
+    border-radius: 8px;
+    margin: 0 12px;
+    width: 500px;
+    height: 280px;
+  }
+}
+
+/* Styles for screens up to 1365px wide */ /* 66% of original size */
+@media only screen and (min-width: 896px) and (max-width: 1365px) {
+  .carousel {
+    margin-bottom: 5.66px;
+    height: 282.86px;
+  }
+
+  .img-container {
+    border-radius: 7.54px;
+    margin: 0 11.31px;
+    width: 490.29px;
+    height: 264px;
+  }
+}
+
+/* Styles for screens up to 895px wide */ /* 60% of original size */
+@media only screen and (min-width: 667px) and (max-width: 895px) {
+  .carousel {
+    margin-bottom: 5.14px;
+    height: 257.14px;
+  }
+
+  .img-container {
+    border-radius: 6.86px;
+    margin: 0 10.28px;
+    width: 445.72px;
+    height: 240px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .carousel {
+    margin-bottom: 0;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    overflow-x: scroll;
+    align-items: center;
+    justify-content: flex-start;
+    scrollbar-color: transparent transparent;
+    user-select: none;
+    scrollbar-width: 100px; /* For Firefox */
+    -ms-overflow-style: none; /* For Internet Explorer and Edge */
+    outline: none;
+    box-shadow: none;
+    background-color: transparent;
+  }
+
+  .carousel::-webkit-scrollbar {
+    height: 0;
+  }
+
+  .image {
+    pointer-events: none;
+  }
+
+  .imagePlaceholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    color: #333;
+  }
+
+  .img-container {
+    /* border: 1px solid red; */
+    border-radius: 8.43px;
+    margin: 0 10.14px;
+    width: 297.144px;
+    height: 160px;
+    flex-shrink: 0; /* Prevent shrinking */
+    overflow: hidden;
+  }
+
+  .image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .spacer {
+    flex: 0 0 50%;
+  }
+}
