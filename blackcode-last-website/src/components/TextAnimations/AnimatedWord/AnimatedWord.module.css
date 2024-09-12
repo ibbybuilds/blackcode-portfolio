@@ -43,3 +43,11 @@
     font-size: 7.822rem;
   }
 }
+
+/* STYLES FOR SMARTPHONE DEVICES */
+
+@media only screen and (max-width: 768px) {
+  .word {
+    font-size: 3.125rem;
+  }
+}

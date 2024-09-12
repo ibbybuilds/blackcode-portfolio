@@ -1456,7 +1456,7 @@ video {
   background-size: cover; */
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
     height: 100vh;
     background-color: #000; /* Assuming a dark background */
@@ -1465,14 +1465,14 @@ video {
 
   .nextGenTitle {
     text-align: center;
-    margin-bottom: 2rem;
+    margin-bottom: 0;
     z-index: 1;
   }
 
   .nextGen-title {
     font-family: "Poppins Bold", sans-serif;
     display: block;
-    font-size: 10rem;
+    font-size: 2.5rem;
   }
 
   /* .technology-title {
@@ -1482,7 +1482,7 @@ video {
 } */
 
   .animatedWordContainer {
-    height: 247px;
+    height: 100px;
   }
 
   /* .technologiesContainer {
@@ -1494,11 +1494,11 @@ video {
 } */
 
   .technologiesContainer {
-    margin-top: 123px;
+    margin-top: 0;
     display: grid;
-    grid-template-columns: repeat(5, auto);
-    grid-template-rows: repeat(1, 1fr);
-    gap: 7rem;
+    grid-template-columns: repeat(1, auto);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 2.813rem;
     z-index: 1;
   }
 
