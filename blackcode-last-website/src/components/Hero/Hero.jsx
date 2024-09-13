@@ -25,7 +25,7 @@ import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
 import unrealEngineVideo from "/Portfolio/Unreal-Engine.mp4";
 import norqainVideo from "/Portfolio/Norqain.mp4";
 import challengerVideo from "/Portfolio/Challenger.mp4";
-import feteALaMaison from "/Portfolio/Fete-A-La-Maison.mp4";
+import feteALaMaisonVideo from "/Portfolio/Fete-A-La-Maison.mp4";
 import laPierretteVideo from "/Portfolio/La-Pierrette.mp4";
 import lacosteVideo from "/Portfolio/Lacoste.mp4";
 import louisMoinetVideo from "/Portfolio/Louis-Moinet.mp4";
@@ -37,16 +37,63 @@ import paulForrestVideo from "/Portfolio/Paul-Forrest.mp4";
 import montbrillantVideo from "/Portfolio/Montbrillant.mp4";
 import { DateTime } from "luxon";
 import { ImgCarousel } from "../ImgCarousel/ImgCarousel";
-import lacoste from "/Portfolio/Lacoste.png";
-import lacoste2 from "/Portfolio/Lacoste-2.png";
-import lacoste3 from "/Portfolio/Lacoste-3.png";
-import lacoste4 from "/Portfolio/Lacoste-4.png";
-import lacoste5 from "/Portfolio/Lacoste-5.png";
-import lacoste6 from "/Portfolio/Lacoste-6.png";
-import lacoste7 from "/Portfolio/Lacoste-7.png";
-import lacoste8 from "/Portfolio/Lacoste-8.png";
-import lacoste9 from "/Portfolio/Lacoste-9.png";
-import lacoste10 from "/Portfolio/Lacoste-10.png";
+import lacoste from "/Portfolio/Mobile/Lacoste.jpg";
+import lacoste2 from "/Portfolio/Mobile/Lacoste-2.jpg";
+import lacoste3 from "/Portfolio/Mobile/Lacoste-3.jpg";
+import lacoste4 from "/Portfolio/Mobile/Lacoste-4.jpg";
+import lacoste5 from "/Portfolio/Mobile/Lacoste-5.jpg";
+import lacoste6 from "/Portfolio/Mobile/Lacoste-6.jpg";
+import lacoste7 from "/Portfolio/Mobile/Lacoste-7.jpg";
+import breitling from "/Portfolio/Mobile/Breitling.jpg";
+import breitling2 from "/Portfolio/Mobile/Breitling-2.jpg";
+import breitling3 from "/Portfolio/Mobile/Breitling-3.jpg";
+import challenger from "/Portfolio/Mobile/Challenger.png";
+import challenger2 from "/Portfolio/Mobile/Challenger-2.jpg";
+import challenger3 from "/Portfolio/Mobile/Challenger-3.png";
+import challenger4 from "/Portfolio/Mobile/Challenger-4.jpg";
+import feteALaMaison from "/Portfolio/Mobile/Fete-A-La-Maison.jpg";
+import feteALaMaison2 from "/Portfolio/Mobile/Fete-A-La-Maison-2.jpg";
+import laPierrette from "/Portfolio/Mobile/La-Pierrette.jpg";
+import laPierrette2 from "/Portfolio/Mobile/La-Pierrette-2.jpg";
+import laPierrette3 from "/Portfolio/Mobile/La-Pierrette-3.jpg";
+import laPierrette4 from "/Portfolio/Mobile/La-Pierrette-4.jpg";
+import louisMoinet from "/Portfolio/Mobile/Louis-Moinet.png";
+import louisMoinet2 from "/Portfolio/Mobile/Louis-Moinet-2.jpg";
+import metatribes from "/Portfolio/Mobile/Metatribes.jpg";
+import metatribesSamurai from "/Portfolio/Mobile/Metatribes-Samurai.jpg";
+import metatribesTouareg from "/Portfolio/Mobile/Metatribes-Touareg.jpg";
+import metatribesViking from "/Portfolio/Mobile/Metatribes-Viking.jpg";
+import metatribesViking2 from "/Portfolio/Mobile/Metatribes-Viking-2.jpg";
+import norqain from "/Portfolio/Mobile/Norqain.jpg";
+import norqain2 from "/Portfolio/Mobile/Norqain-2.jpg";
+import norqain3 from "/Portfolio/Mobile/Norqain-3.jpg";
+import norqain4 from "/Portfolio/Mobile/Norqain-4.jpg";
+import norqain5 from "/Portfolio/Mobile/Norqain-5.jpg";
+import norqain6 from "/Portfolio/Mobile/Norqain-6.jpg";
+import norqain7 from "/Portfolio/Mobile/Norqain-7.jpg";
+import norqain8 from "/Portfolio/Mobile/Norqain-8.jpg";
+import norqain9 from "/Portfolio/Mobile/Norqain-9.jpg";
+import norqain10 from "/Portfolio/Mobile/Norqain-10.jpg";
+import paulForrest from "/Portfolio/Mobile/Paul-Forrest.jpg";
+import paulForrest2 from "/Portfolio/Mobile/Paul-Forrest-2.jpg";
+import paulForrest3 from "/Portfolio/Mobile/Paul-Forrest-3.jpg";
+import paulForrest4 from "/Portfolio/Mobile/Paul-Forrest-4.jpg";
+import paulForrest5 from "/Portfolio/Mobile/Paul-Forrest-5.jpg";
+import swatch from "/Portfolio/Mobile/Swatch.jpg";
+import swatch2 from "/Portfolio/Mobile/Swatch-2.jpg";
+import swatch3 from "/Portfolio/Mobile/Swatch-3.jpg";
+import swatch4 from "/Portfolio/Mobile/Swatch-4.jpg";
+import swatch5 from "/Portfolio/Mobile/Swatch-5.jpg";
+import unrealEngine from "/Portfolio/Mobile/Unreal-Engine.jpg";
+import unrealEngine2 from "/Portfolio/Mobile/Unreal-Engine-2.jpg";
+import unrealEngine3 from "/Portfolio/Mobile/Unreal-Engine-3.jpg";
+import unrealEngine4 from "/Portfolio/Mobile/Unreal-Engine-4.jpg";
+import unrealEngine5 from "/Portfolio/Mobile/Unreal-Engine-5.jpg";
+import unrealEngine6 from "/Portfolio/Mobile/Unreal-Engine-6.jpg";
+import unrealEngine7 from "/Portfolio/Mobile/Unreal-Engine-7.jpg";
+import unrealEngine8 from "/Portfolio/Mobile/Unreal-Engine-8.jpg";
+import unrealEngine9 from "/Portfolio/Mobile/Unreal-Engine-9.jpg";
+import unrealEngine10 from "/Portfolio/Mobile/Unreal-Engine-10.jpg";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -209,7 +256,7 @@ export const Hero = () => {
     unrealEngineVideo,
     norqainVideo,
     challengerVideo,
-    feteALaMaison,
+    feteALaMaisonVideo,
     laPierretteVideo,
     lacosteVideo,
     louisMoinetVideo,
@@ -232,16 +279,34 @@ export const Hero = () => {
   ];
 
   const imagesCarousel = [
-    lacoste,
     lacoste2,
+    breitling,
+    swatch,
+    unrealEngine,
+    norqain2,
+    laPierrette2,
     lacoste3,
-    lacoste4,
+    metatribesTouareg,
+  ];
+  const imagesCarousel2 = [
+    norqain,
+    metatribesViking,
+    challenger2,
+    lacoste,
+    breitling2,
+    louisMoinet,
     lacoste5,
-    lacoste6,
+    feteALaMaison,
+  ];
+  const imagesCarousel3 = [
+    swatch3,
+    unrealEngine2,
+    paulForrest,
+    lacoste4,
+    challenger,
+    metatribesSamurai,
+    norqain3,
     lacoste7,
-    lacoste8,
-    lacoste9,
-    lacoste10,
   ];
 
   useEffect(() => {
@@ -491,7 +556,7 @@ export const Hero = () => {
           carouselIsInView={carouselIsInView}
         />
         <ImgCarousel
-          images={imagesCarousel}
+          images={imagesCarousel2}
           className={styles.secondImgCarousel}
           carouselIsInView={carouselIsInView}
           startInMiddle={true}
@@ -499,7 +564,7 @@ export const Hero = () => {
           direction="left"
         />
         <ImgCarousel
-          images={imagesCarousel}
+          images={imagesCarousel3}
           className={styles.thirdImgCarousel}
           carouselIsInView={carouselIsInView}
         />

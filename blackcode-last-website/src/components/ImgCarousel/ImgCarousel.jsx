@@ -316,7 +316,9 @@ export const ImgCarousel = ({ images, className, direction = "right" }) => {
               className={styles.image}
             />
             {!loadedImages.includes(`image-${index}`) && (
-              <div className={styles.imagePlaceholder}>Loading...</div>
+              <div className={styles.imagePlaceholder}>
+                <div className={styles.spinner}></div>
+              </div>
             )}
           </div>
         ))}
