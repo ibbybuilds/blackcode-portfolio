@@ -34,13 +34,32 @@ video {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #f0f0f0;
-  color: #333;
+  background-color: rgba(23, 23, 23, 0.899);
+  z-index: 1;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(67, 67, 67, 0.179);
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 .img-container {
   /* box-sizing: border-box; */
   /* border: 2px solid #fff; */
+  position: relative;
   border-radius: 11.43px;
   margin: 0 17.14px;
   /* min-width: 200px; */

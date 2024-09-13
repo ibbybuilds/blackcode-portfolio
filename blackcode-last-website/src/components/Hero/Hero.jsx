@@ -312,7 +312,7 @@ export const Hero = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveIndex((prevIndex) => (prevIndex + 1) % 5); // 5 technologies
-    }, 2000); // Adjust timing as needed
+    }, 2200); // Adjust timing as needed
 
     return () => clearInterval(interval);
   }, []);

@@ -130,7 +130,7 @@ const AnimatedWord = () => {
           strings={["TECHNOLOGY", "SOLUTIONS", "SYSTEM", "INNOVATION"]}
           typeSpeed={50}
           backSpeed={50}
-          backDelay={3200}
+          backDelay={3400}
           loop
           showCursor
           cursorChar="|"
