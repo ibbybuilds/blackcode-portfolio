@@ -177,14 +177,13 @@ export const Carousel = ({ videos, className, direction = "right" }) => {
 };
  */
 
-import { useRef, useState, useEffect } from "react";
+/* import { useRef, useState, useEffect } from "react";
 import styles from "./ImgCarousel.module.css";
 import { motion, useAnimation, useMotionValue } from "framer-motion";
 
 export const ImgCarousel = ({ images, className, direction = "right" }) => {
   const itemsRef = useRef();
   const imageRefs = useRef({});
-  const [loadedImages, setLoadedImages] = useState([]);
 
   const [isVisible, setIsVisible] = useState(false);
 
@@ -192,42 +191,6 @@ export const ImgCarousel = ({ images, className, direction = "right" }) => {
   const controls = useAnimation();
 
   const scrollInterval = 50000; // 50 seconds for one complete scroll
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const image = entry.target;
-            const src = image.getAttribute("data-src");
-            if (src) {
-              image.src = src;
-              image.removeAttribute("data-src");
-              setLoadedImages((prev) => [...prev, image.id]);
-            }
-            observer.unobserve(image);
-          }
-        });
-      },
-      { rootMargin: "100px" }
-    );
-
-    images.forEach((_, index) => {
-      const image = imageRefs.current[index];
-      if (image) {
-        observer.observe(image);
-      }
-    });
-
-    return () => {
-      images.forEach((_, index) => {
-        const image = imageRefs.current[index];
-        if (image) {
-          observer.unobserve(image);
-        }
-      });
-    };
-  }, [images]);
 
   useEffect(() => {
     const carousel = itemsRef.current;
@@ -311,18 +274,97 @@ export const ImgCarousel = ({ images, className, direction = "right" }) => {
             <img
               id={`image-${index}`}
               ref={(el) => (imageRefs.current[index] = el)}
-              data-src={image}
+              src={image}
               alt={`Carousel item ${index + 1}`}
               className={styles.image}
             />
-            {!loadedImages.includes(`image-${index}`) && (
-              <div className={styles.imagePlaceholder}>
-                <div className={styles.spinner}></div>
-              </div>
-            )}
           </div>
         ))}
       </motion.div>
+    </div>
+  );
+}; */
+
+import React, { useRef, useState, useEffect } from "react";
+import styles from "./ImgCarousel.module.css";
+
+export const ImgCarousel = ({
+  images,
+  className,
+  direction = "right",
+  speed = 50,
+}) => {
+  const containerRef = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
+  const [animationDuration, setAnimationDuration] = useState(0);
+
+  useEffect(() => {
+    const options = {
+      root: null,
+      rootMargin: "0px",
+      threshold: 0.1,
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, options);
+
+    if (containerRef.current) {
+      observer.observe(containerRef.current);
+    }
+
+    return () => {
+      if (containerRef.current) {
+        observer.unobserve(containerRef.current);
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    const calculateDuration = () => {
+      if (containerRef.current) {
+        const containerWidth = containerRef.current.offsetWidth;
+        const totalWidth = containerWidth * images.length;
+        const duration = totalWidth / speed;
+        setAnimationDuration(duration);
+      }
+    };
+
+    calculateDuration();
+    window.addEventListener("resize", calculateDuration);
+
+    return () => window.removeEventListener("resize", calculateDuration);
+  }, [images.length, speed]);
+
+  const carouselStyle = {
+    animationDirection: direction === "right" ? "normal" : "reverse",
+    animationDuration: `${animationDuration}s`,
+  };
+
+  return (
+    <div
+      className={`${styles.carousel} ${className} ${
+        isVisible ? styles.animate : ""
+      }`}
+      ref={containerRef}
+    >
+      <div className={styles.innerCarousel} style={carouselStyle}>
+        {images.concat(images).map((image, index) => (
+          <div key={index} className={styles["img-container"]}>
+            <img
+              src={image}
+              alt={`Carousel item ${(index % images.length) + 1}`}
+              className={styles.image}
+              loading="lazy"
+            />
+          </div>
+        ))}
+      </div>
     </div>
   );
 };

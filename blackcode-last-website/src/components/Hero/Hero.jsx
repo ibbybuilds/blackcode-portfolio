@@ -61,6 +61,7 @@ import louisMoinet from "/Portfolio/Mobile/Louis-Moinet.png";
 import louisMoinet2 from "/Portfolio/Mobile/Louis-Moinet-2.jpg";
 import metatribes from "/Portfolio/Mobile/Metatribes.jpg";
 import metatribesSamurai from "/Portfolio/Mobile/Metatribes-Samurai.jpg";
+import metatribesSamurai2 from "/Portfolio/Mobile/Metatribes-Samurai-2.jpg";
 import metatribesTouareg from "/Portfolio/Mobile/Metatribes-Touareg.jpg";
 import metatribesViking from "/Portfolio/Mobile/Metatribes-Viking.jpg";
 import metatribesViking2 from "/Portfolio/Mobile/Metatribes-Viking-2.jpg";
@@ -253,60 +254,53 @@ export const Hero = () => {
   )}:${padTime(secondIndonesia)}`;
 
   const firstCarouselVideos = [
-    unrealEngineVideo,
+    metatribesSamuraiVideo,
     norqainVideo,
-    challengerVideo,
+    unrealEngineVideo,
+    montbrillantVideo,
     feteALaMaisonVideo,
-    laPierretteVideo,
-    lacosteVideo,
     louisMoinetVideo,
+    metatribesVikingVideo,
   ];
 
   const secondCarouselVideos = [
     metatribesVikingVideo,
+    challengerVideo,
     metatribesTouaregVideo,
-    swatchVideo,
-    metatribesSamuraiVideo,
-    paulForrestVideo,
-    montbrillantVideo,
-  ];
-
-  const mobileThirdCarouselVideos = [
-    paulForrestVideo,
-    montbrillantVideo,
+    laPierretteVideo,
     lacosteVideo,
-    louisMoinetVideo,
+    swatchVideo,
+    paulForrestVideo,
   ];
 
   const imagesCarousel = [
-    lacoste2,
-    breitling,
-    swatch,
-    unrealEngine,
-    norqain2,
-    laPierrette2,
+    challenger2 /* good */,
+    norqain /* good */,
+    unrealEngine /* good */,
+    laPierrette /* good */,
+    paulForrest2 /* good */,
     lacoste3,
     metatribesTouareg,
   ];
+
   const imagesCarousel2 = [
-    norqain,
     metatribesViking,
     challenger2,
-    lacoste,
-    breitling2,
-    louisMoinet,
-    lacoste5,
-    feteALaMaison,
+    breitling /* good */,
+    norqain2 /* good */,
+    unrealEngine2 /* good */,
+    lacoste2 /* good */,
+    metatribesTouareg /* good */,
   ];
+
   const imagesCarousel3 = [
-    swatch3,
-    unrealEngine2,
-    paulForrest,
-    lacoste4,
+    paulForrest4 /* good */,
+    laPierrette2 /* good */,
+    swatch /* good */,
+    lacoste /* good */,
+    feteALaMaison /* good */,
     challenger,
     metatribesSamurai,
-    norqain3,
-    lacoste7,
   ];
 
   useEffect(() => {
@@ -559,8 +553,6 @@ export const Hero = () => {
           images={imagesCarousel2}
           className={styles.secondImgCarousel}
           carouselIsInView={carouselIsInView}
-          startInMiddle={true}
-          startOffset={100}
           direction="left"
         />
         <ImgCarousel

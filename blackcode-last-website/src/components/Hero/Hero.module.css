@@ -307,7 +307,7 @@ video {
 }
 
 .wrapperPremium {
-  position: relative;
+  position: absolute; /* I changed this to absolute but before it was relative */
   width: 100%;
   height: 100%;
   display: flex;
@@ -1462,15 +1462,15 @@ video {
   }
 
   .firstImgCarousel {
-    transform: translateY(-8rem);
+    transform: translateY(32px);
   }
 
   .secondImgCarousel {
-    transform: translateY(3.3rem);
+    transform: translateY(50px);
   }
 
   .thirdImgCarousel {
-    transform: translateY(14.6rem);
+    transform: translateY(70px);
   }
 
   /* NEXT GEN SECTION */

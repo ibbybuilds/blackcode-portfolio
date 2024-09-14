@@ -1,4 +1,4 @@
-.carousel {
+/* .carousel {
   margin-bottom: 8.57px;
   width: 100%;
   height: 428.57px;
@@ -8,8 +8,8 @@
   justify-content: flex-start;
   scrollbar-color: transparent transparent;
   user-select: none;
-  scrollbar-width: 100px; /* For Firefox */
-  -ms-overflow-style: none; /* For Internet Explorer and Edge */
+  scrollbar-width: 100px;
+  -ms-overflow-style: none;
   outline: none;
   box-shadow: none;
   background-color: transparent;
@@ -58,9 +58,9 @@
   margin: 0 17.14px;
   width: 742.86px;
   height: 400px;
-  flex-shrink: 0; /* Prevent shrinking */
+  flex-shrink: 0;
   overflow: hidden;
-  position: relative; /* Added for proper placeholder positioning */
+  position: relative;
 }
 
 .image {
@@ -73,7 +73,7 @@
   flex: 0 0 50%;
 }
 
-/* Styles for screens up to 1919px wide */ /* 88% of original size */
+// Styles for screens up to 1919px wide 88% of original size
 @media only screen and (min-width: 1536px) and (max-width: 1919px) {
   .carousel {
     margin-bottom: 7.54px;
@@ -88,7 +88,7 @@
   }
 }
 
-/* Styles for screens up to 1535px wide */ /* 70% of original size */
+// Styles for screens up to 1535px wide 70% of original size
 @media only screen and (min-width: 1366px) and (max-width: 1535px) {
   .carousel {
     margin-bottom: 6px;
@@ -103,7 +103,7 @@
   }
 }
 
-/* Styles for screens up to 1365px wide */ /* 66% of original size */
+// Styles for screens up to 1365px wide 66% of original size
 @media only screen and (min-width: 896px) and (max-width: 1365px) {
   .carousel {
     margin-bottom: 5.66px;
@@ -118,7 +118,7 @@
   }
 }
 
-/* Styles for screens up to 895px wide */ /* 60% of original size */
+// Styles for screens up to 895px wide 60% of original size
 @media only screen and (min-width: 667px) and (max-width: 895px) {
   .carousel {
     margin-bottom: 5.14px;
@@ -144,8 +144,8 @@
     justify-content: flex-start;
     scrollbar-color: transparent transparent;
     user-select: none;
-    scrollbar-width: 100px; /* For Firefox */
-    -ms-overflow-style: none; /* For Internet Explorer and Edge */
+    scrollbar-width: 100px;
+    -ms-overflow-style: none;
     outline: none;
     box-shadow: none;
     background-color: transparent;
@@ -159,43 +159,12 @@
     pointer-events: none;
   }
 
-  .imagePlaceholder {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: rgba(23, 23, 23, 0.899);
-  }
-
-  .spinner {
-    width: 40px;
-    height: 40px;
-    border: 3px solid rgba(67, 67, 67, 0.179);
-    border-top: 3px solid #3498db;
-    border-radius: 50%;
-    animation: spin 1s linear infinite;
-  }
-
-  @keyframes spin {
-    0% {
-      transform: rotate(0deg);
-    }
-    100% {
-      transform: rotate(360deg);
-    }
-  }
-
   .img-container {
-    /* border: 1px solid red; */
     border-radius: 8.43px;
     margin: 0 10.14px;
     width: 297.144px;
     height: 160px;
-    flex-shrink: 0; /* Prevent shrinking */
+    flex-shrink: 0;
     overflow: hidden;
   }
 
@@ -207,5 +176,59 @@
 
   .spacer {
     flex: 0 0 50%;
+  }
+}
+ */
+
+.carousel {
+  display: none;
+}
+
+.animate .innerCarousel {
+  animation: scroll linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-200%);
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .carousel {
+    display: inline-block;
+    height: 160px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .innerCarousel {
+    display: flex;
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 200%; /* Double the width to accommodate the duplicated images */
+  }
+
+  .img-container {
+    flex: 1 0 auto;
+    border-radius: 8.43px;
+    margin: 0 10.14px;
+    width: 297.144px;
+    height: 160px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
   }
 }
