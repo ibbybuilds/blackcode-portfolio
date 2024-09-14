@@ -812,11 +812,12 @@ export const Carousel = ({ videos, className, direction = "right" }) => {
               playsInline
               preload="auto"
               className={styles.video}
-            >
-              {!loadedVideos.includes(`video-${index}`) && (
-                <div className={styles.videoPlaceholder}>Loading...</div>
-              )}
-            </video>
+            />
+            {!loadedVideos.includes(`video-${index}`) && (
+              <div className={styles.videoPlaceholder}>
+                <div className={styles.spinner}></div>
+              </div>
+            )}
           </div>
         ))}
       </motion.div>

@@ -1,8 +1,8 @@
 .carousel {
   /* border: 1px solid red; */
-  margin-bottom: 8.57px;
   width: 100%;
-  height: 428.57px;
+  margin-bottom: 8.23px;
+  height: 411.43px;
   display: flex;
   overflow-x: scroll;
   align-items: center;
@@ -34,18 +34,36 @@ video {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #f0f0f0;
-  color: #333;
+  background-color: rgba(23, 23, 23, 0.899);
+  z-index: 1;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(67, 67, 67, 0.179);
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 .img-container {
   /* box-sizing: border-box; */
   /* border: 2px solid #fff; */
-  border-radius: 11.43px;
-  margin: 0 17.14px;
-  /* min-width: 200px; */
-  width: 742.86px;
-  height: 400px;
+  position: relative;
+  border-radius: 10.97px;
+  margin: 0 16.46px;
+  width: 685.71px;
+  height: 384.29px;
   flex-shrink: 0; /* Prevent shrinking */
   overflow: hidden;
 }
@@ -77,60 +95,60 @@ video {
 /* Styles for screens up to 1919px wide */ /* 88% of original size */
 @media only screen and (min-width: 1536px) and (max-width: 1919px) {
   .carousel {
-    margin-bottom: 7.54px;
-    height: 377.14px;
+    margin-bottom: 7.04px;
+    height: 361.68px;
   }
 
   .img-container {
-    border-radius: 10.06px;
-    margin: 0 15.08px;
-    width: 653.72px;
-    height: 352px;
+    border-radius: 9.68px;
+    margin: 0 14.08px;
+    width: 603.68px;
+    height: 337.92px;
   }
 }
 
 /* Styles for screens up to 1535px wide */ /* 70% of original size */
 @media only screen and (min-width: 1366px) and (max-width: 1535px) {
   .carousel {
-    margin-bottom: 6px;
-    height: 300px;
+    margin-bottom: 5.6px;
+    height: 287.7px;
   }
 
   .img-container {
-    border-radius: 8px;
-    margin: 0 12px;
-    width: 500px;
-    height: 280px;
+    border-radius: 7.7px;
+    margin: 0 11.2px;
+    width: 480.2px;
+    height: 268.8px;
   }
 }
 
 /* Styles for screens up to 1365px wide */ /* 66% of original size */
 @media only screen and (min-width: 896px) and (max-width: 1365px) {
   .carousel {
-    margin-bottom: 5.66px;
-    height: 282.86px;
+    margin-bottom: 5.28px;
+    height: 271.26px;
   }
 
   .img-container {
-    border-radius: 7.54px;
-    margin: 0 11.31px;
-    width: 490.29px;
-    height: 264px;
+    border-radius: 7.26px;
+    margin: 0 10.56px;
+    width: 452.76px;
+    height: 253.44px;
   }
 }
 
 /* Styles for screens up to 895px wide */ /* 60% of original size */
 @media only screen and (min-width: 667px) and (max-width: 895px) {
   .carousel {
-    margin-bottom: 5.14px;
-    height: 257.14px;
+    margin-bottom: 4.8px;
+    height: 246.6px;
   }
 
   .img-container {
-    border-radius: 6.86px;
-    margin: 0 10.28px;
-    width: 445.72px;
-    height: 240px;
+    border-radius: 6.6px;
+    margin: 0 9.6px;
+    width: 411.6px;
+    height: 230.4px;
   }
 }
 
