@@ -114,7 +114,7 @@ export const Hero = () => {
     amount: 0.1, // Trigger when 10% of the element is visible
   });
 
-  const handleSayHi = () => {
+  /* const handleSayHi = () => {
     const to = "inquiries@blackcode.ch";
     const subject = "Interested in your software solutions";
 
@@ -123,7 +123,11 @@ export const Hero = () => {
     )}&su=${encodeURIComponent(subject)}`;
 
     window.open(gmailUrl, "_blank", "noopener,noreferrer");
-  };
+  }; */
+
+  const email = "inquiries@blackcode.ch";
+  const subject = "Interested in your software solutions";
+  const mailtoLink = `mailto:${email}?subject=${encodeURIComponent(subject)}`;
 
   const fadeInUpVariants2 = {
     hidden: { y: 20 },
@@ -654,17 +658,17 @@ export const Hero = () => {
       </div>
       <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>
         <div className={styles.btnContainer}>
-          <button className={styles["animated-button"]} onClick={handleSayHi}>
+          <a href={mailtoLink} className={styles["animated-button"]}>
             <span className={styles.buttonText}>Say Hi</span>
-          </button>
+          </a>
         </div>
         <div className={styles.footer}>
           <p className={styles["footer-brand-name"]}>b/ackcode_</p>
           <div className={styles.contactSection}>
             <div className={styles.socialIcons2}>
-              <span className={styles.email} onClick={handleSayHi}>
+              <a className={styles.email} href={mailtoLink}>
                 inquiries@blackcode.ch
-              </span>
+              </a>
               <a
                 href="https://www.linkedin.com/company/b-ackcode-sa/mycompany/"
                 target="_blank"

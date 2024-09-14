@@ -481,6 +481,10 @@ video {
   flex-grow: 1;
 }
 
+.btnContainer a {
+  text-decoration: none;
+}
+
 .animated-button {
   font-family: "Poppins Bold", sans-serif;
   font-size: 6.25rem;
@@ -494,6 +498,12 @@ video {
   border-radius: 12.5rem;
   transition: all 0.1s ease;
   transition-delay: 0.1s;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .animated-button::before {
@@ -589,11 +599,14 @@ video {
   margin-right: 11rem;
 }
 
+.socialIcons2 a:nth-of-type(1) {
+  font-size: 1.5rem;
+}
+
 .email {
   position: absolute;
   top: -3.58rem;
   right: 0;
-  font-size: 1.5rem;
   font-family: "Inter Medium", sans-serif;
   text-decoration: underline;
   transition: color 0.2s ease;
@@ -750,9 +763,12 @@ video {
     margin-right: 9.68rem;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 1.32rem;
+  }
+
   .email {
     top: -3.15rem;
-    font-size: 1.32rem;
   }
 
   .socialIcons2 a {
@@ -876,9 +892,12 @@ video {
     margin-right: 7.7rem;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 1.05rem;
+  }
+
   .email {
     top: -2.5rem;
-    font-size: 1.05rem;
   }
 
   .socialIcons2 a {
@@ -1012,9 +1031,12 @@ video {
     margin-right: 7.26rem;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 0.99rem;
+  }
+
   .email {
     top: -2.36rem;
-    font-size: 0.99rem;
   }
 
   .socialIcons2 a {
@@ -1142,9 +1164,12 @@ video {
     margin-right: 6.6rem;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 0.9rem;
+  }
+
   .email {
     top: -2.15rem;
-    font-size: 0.9rem;
   }
 
   .socialIcons2 a {
@@ -1201,6 +1226,10 @@ video {
     z-index: 0;
   }
 
+  .section:nth-of-type(1) {
+    height: 100svh;
+  }
+
   /* .backgroundVideo {
     display: none;
   } */
@@ -1249,7 +1278,7 @@ video {
 
   .socialIcons {
     gap: 2.25rem;
-    margin-bottom: 120px;
+    margin-bottom: 4.938rem;
   }
 
   .socialIcons a {
@@ -1677,11 +1706,14 @@ video {
     margin-right: 0;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 1.125rem;
+  }
+
   .email {
     position: absolute;
     top: -3.58rem;
     right: 2.25rem;
-    font-size: 1.125rem;
     font-family: "Inter Medium", sans-serif;
     text-decoration: underline;
     transition: color 0.2s ease;
