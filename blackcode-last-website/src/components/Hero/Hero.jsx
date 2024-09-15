@@ -114,6 +114,29 @@ export const Hero = () => {
     amount: 0.1, // Trigger when 10% of the element is visible
   });
 
+  const countries = [
+    "Renens, Switzerland",
+    "New York, USA",
+    "Tokyo, Japan",
+    "London, UK",
+    "Sydney, Australia",
+  ];
+
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [isAnimating, setIsAnimating] = useState(false);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setIsAnimating(true);
+      setTimeout(() => {
+        setCurrentIndex((prevIndex) => (prevIndex + 1) % countries.length);
+        setIsAnimating(false);
+      }, 500); // Half of the transition duration
+    }, 3000);
+
+    return () => clearInterval(interval);
+  }, []);
+
   /* const handleSayHi = () => {
     const to = "inquiries@blackcode.ch";
     const subject = "Interested in your software solutions";
@@ -461,6 +484,7 @@ export const Hero = () => {
           </svg>
         </div>
         {/* </motion.div> */}
+
         <div className={styles.gridContainer}>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
@@ -487,6 +511,13 @@ export const Hero = () => {
             <p className={styles.countryName}>Switzerland</p>
             <span className={styles.timeDisplay}>{switzerlandTime}</span>
           </div>
+        </div>
+        <div
+          className={`${styles.animatedCountry} ${
+            isAnimating ? styles.animating : ""
+          }`}
+        >
+          {countries[currentIndex]}
         </div>
       </div>
       <div className={styles.section}>

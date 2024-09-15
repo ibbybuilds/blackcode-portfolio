@@ -277,6 +277,10 @@ video {
   margin: 0 0 1.875rem 0;
 }
 
+.animatedCountry {
+  display: none;
+}
+
 /* PREMIUM CLIENTS SECTION */
 
 .section:nth-child(4) {
@@ -1425,6 +1429,29 @@ video {
     margin: 0 0 1.075rem 0;
   }
 
+  .gridContainer {
+    display: none;
+  }
+
+  .animatedCountry {
+    display: inline;
+    z-index: 10;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 28px;
+    min-width: 100px;
+    text-align: center;
+    transition: opacity 1s ease, transform 1s ease;
+  }
+
+  .animating {
+    opacity: 0;
+    transform: translateX(-50%);
+  }
+
   /* PREMIUM CLIENTS SECTION */
 
   .section:nth-child(4) {
@@ -1459,17 +1486,18 @@ video {
   }
 
   .svgPremium text {
-    font-size: 2.625rem;
+    /* font-size: 2.625rem; */
+    font-size: 2.9rem;
   }
 
   .premiumWord {
     -webkit-transform: translateY(-15.375rem);
-    transform: translateY(-15.375rem);
+    transform: translateY(-13.375rem);
   }
 
   .clientsWord {
     -webkit-transform: translateY(-12.375rem);
-    transform: translateY(-12.375rem);
+    transform: translateY(-10.375rem);
   }
 
   .firstCarousel {
@@ -1487,15 +1515,15 @@ video {
   }
 
   .firstImgCarousel {
-    transform: translateY(32px);
+    transform: translateY(82px);
   }
 
   .secondImgCarousel {
-    transform: translateY(50px);
+    transform: translateY(98px);
   }
 
   .thirdImgCarousel {
-    transform: translateY(70px);
+    transform: translateY(116px);
   }
 
   /* NEXT GEN SECTION */
