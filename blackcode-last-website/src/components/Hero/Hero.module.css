@@ -54,10 +54,6 @@ video {
 
 /* HERO SECTION */
 
-.blackcode-section {
-  flex-direction: column;
-}
-
 .backgroundVideo {
   position: absolute;
   top: 0;

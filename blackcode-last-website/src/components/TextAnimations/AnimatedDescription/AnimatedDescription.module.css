@@ -2,50 +2,100 @@
   font-family: "Inter Light", sans-serif;
   line-height: 1.5;
   margin: 0;
-  max-width: 50rem;
-  height: 32.1786rem;
-  font-size: 1.79rem;
+  max-width: 49.8rem;
+  font-size: 1.7rem;
 }
 
-.description p:nth-of-type(1) {
-  margin-bottom: 50px;
+.contact-btn {
+  font-family: "Poppins Bold", sans-serif;
+  font-weight: bold;
+  color: white;
+  background-color: transparent;
+  border: 2px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 20px 46px;
+  font-size: 25.7px;
+  border-radius: 42.8px;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
 }
 
-.description p:nth-of-type(2) span {
+.contact-btn:hover {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+}
+
+p {
+  margin: 20px 0;
+}
+
+p:nth-of-type(2) {
+  margin-bottom: 24px;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+}
+
+span {
   font-weight: bold;
 }
 
 /* Styles for screens up to 1919px wide */ /* 88% of original size */
 @media only screen and (min-width: 1536px) and (max-width: 1919px) {
   .description {
-    max-width: 44rem;
-    height: 28.3172rem;
-    font-size: 1.58rem;
+    max-width: 43.824rem;
+    font-size: 1.496rem;
+  }
+
+  .contact-btn {
+    padding: 17.6px 40.48px;
+    font-size: 22.616px;
+    border-radius: 37.664px;
   }
 }
 
 /* Styles for screens up to 1535px wide */ /* 70% of original size */
 @media only screen and (min-width: 1366px) and (max-width: 1535px) {
   .description {
-    max-width: 35rem;
-    height: 22.525rem;
-    font-size: 1.25rem;
+    max-width: 34.86rem;
+    font-size: 1.19rem;
+  }
+
+  .contact-btn {
+    padding: 14px 32.2px;
+    font-size: 17.99px;
+    border-radius: 29.96px;
   }
 }
 
 /* Styles for screens up to 1365px wide */ /* 66% of original size */
 @media only screen and (min-width: 896px) and (max-width: 1365px) {
   .description {
-    max-width: 33rem;
-    height: 21.2379rem;
-    font-size: 1.18rem;
+    max-width: 32.868rem;
+    font-size: 1.122rem;
+  }
+
+  .contact-btn {
+    padding: 13.2px 30.36px;
+    font-size: 16.962px;
+    border-radius: 28.248px;
   }
 }
 
 @media only screen and (min-width: 1024px) and (max-width: 1079px) {
   .description {
-    height: 19.2379rem;
-    font-size: 1rem;
+    max-width: 29.88rem;
+    font-size: 1.02rem;
+  }
+
+  .contact-btn {
+    padding: 12px 27.6px;
+    font-size: 15.42px;
+    border-radius: 25.68px;
   }
 }
 
@@ -53,7 +103,6 @@
 @media only screen and (min-width: 667px) and (max-width: 895px) {
   .description {
     max-width: 30rem;
-    height: 19.3072rem;
     font-size: 1.07rem;
   }
 }
@@ -62,12 +111,12 @@
 
 @media only screen and (max-width: 768px) {
   .description {
-    line-height: 1.5;
-    height: auto;
     font-size: 1.125rem;
   }
 
-  .description p:nth-of-type(1) {
-    margin-bottom: 25px;
+  .contact-btn {
+    padding: 14px 32px;
+    font-size: 18px;
+    border-radius: 36px;
   }
 }
