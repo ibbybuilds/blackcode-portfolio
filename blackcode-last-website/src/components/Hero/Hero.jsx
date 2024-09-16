@@ -212,73 +212,45 @@ export const Hero = () => {
     },
   };
 
-  const itemVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
-        ease: "easeOut",
-      },
-    },
+  const [times, setTimes] = useState({
+    switzerlandTime: "",
+    serbiaTime: "",
+    bangladeshTime: "",
+    indonesiaTime: "",
+  });
+
+  const padTime = (num) => num.toString().padStart(2, "0");
+
+  const updateTimes = () => {
+    const nowSwitzerland = DateTime.now().setZone("Europe/Zurich");
+    const nowSerbia = DateTime.now().setZone("Europe/Belgrade");
+    const nowBangladesh = DateTime.now().setZone("Asia/Dhaka");
+    const nowIndonesia = DateTime.now().setZone("Asia/Jakarta");
+
+    setTimes({
+      switzerlandTime: `${padTime(nowSwitzerland.hour)}:${padTime(
+        nowSwitzerland.minute
+      )}:${padTime(nowSwitzerland.second)}`,
+      serbiaTime: `${padTime(nowSerbia.hour)}:${padTime(
+        nowSerbia.minute
+      )}:${padTime(nowSerbia.second)}`,
+      bangladeshTime: `${padTime(nowBangladesh.hour)}:${padTime(
+        nowBangladesh.minute
+      )}:${padTime(nowBangladesh.second)}`,
+      indonesiaTime: `${padTime(nowIndonesia.hour)}:${padTime(
+        nowIndonesia.minute
+      )}:${padTime(nowIndonesia.second)}`,
+    });
   };
 
-  const padTime = (num) => {
-    return num.toString().padStart(2, "0");
-  };
+  useEffect(() => {
+    // Update time immediately and then every second
+    updateTimes();
+    const intervalId = setInterval(updateTimes, 1000);
 
-  const nowSwitzerland = DateTime.now().setZone("Europe/Zurich");
-  const {
-    hour: hourSwitzerland,
-    minute: minuteSwitzerland,
-    second: secondSwitzerland,
-  } = nowSwitzerland.reconfigure({
-    numberingSystem: "beng",
+    // Clear the interval on component unmount
+    return () => clearInterval(intervalId);
   });
-
-  const nowSerbia = DateTime.now().setZone("Europe/Belgrade");
-  const {
-    hour: hourSerbia,
-    minute: minuteSerbia,
-    second: secondSerbia,
-  } = nowSerbia.reconfigure({
-    numberingSystem: "beng",
-  });
-
-  // Dhaka, Bangladesh
-  const nowBangladesh = DateTime.now().setZone("Asia/Dhaka");
-  const {
-    hour: hourBangladesh,
-    minute: minuteBangladesh,
-    second: secondBangladesh,
-  } = nowBangladesh.reconfigure({
-    numberingSystem: "beng",
-  });
-
-  // Jakarta, Indonesia
-  const nowIndonesia = DateTime.now().setZone("Asia/Jakarta");
-  const {
-    hour: hourIndonesia,
-    minute: minuteIndonesia,
-    second: secondIndonesia,
-  } = nowIndonesia.reconfigure({
-    numberingSystem: "beng",
-  });
-
-  // Format time strings with padding
-  const switzerlandTime = `${padTime(hourSwitzerland)}:${padTime(
-    minuteSwitzerland
-  )}:${padTime(secondSwitzerland)}`;
-  const serbiaTime = `${padTime(hourSerbia)}:${padTime(minuteSerbia)}:${padTime(
-    secondSerbia
-  )}`;
-  const bangladeshTime = `${padTime(hourBangladesh)}:${padTime(
-    minuteBangladesh
-  )}:${padTime(secondBangladesh)}`;
-  const indonesiaTime = `${padTime(hourIndonesia)}:${padTime(
-    minuteIndonesia
-  )}:${padTime(secondIndonesia)}`;
 
   const firstCarouselVideos = [
     metatribesSamuraiVideo,
@@ -301,33 +273,30 @@ export const Hero = () => {
   ];
 
   const imagesCarousel = [
-    challenger2 /* good */,
-    norqain /* good */,
-    unrealEngine /* good */,
-    laPierrette /* good */,
-    paulForrest2 /* good */,
-    lacoste3,
-    metatribesTouareg,
+    challenger2,
+    lacoste2,
+    unrealEngine,
+    laPierrette,
+    paulForrest2,
+    louisMoinet,
   ];
 
   const imagesCarousel2 = [
-    metatribesViking,
-    challenger2,
-    breitling /* good */,
-    norqain2 /* good */,
-    unrealEngine2 /* good */,
-    lacoste2 /* good */,
-    metatribesTouareg /* good */,
+    lacoste5,
+    breitling,
+    norqain2,
+    metatribesTouareg,
+    unrealEngine2,
+    norqain,
   ];
 
   const imagesCarousel3 = [
-    paulForrest4 /* good */,
-    laPierrette2 /* good */,
-    swatch /* good */,
-    lacoste /* good */,
-    feteALaMaison /* good */,
-    challenger,
-    metatribesSamurai,
+    paulForrest4,
+    laPierrette2,
+    swatch,
+    lacoste,
+    feteALaMaison,
+    norqain4,
   ];
 
   useEffect(() => {
@@ -422,13 +391,13 @@ export const Hero = () => {
           animate={isInView ? "visible" : "hidden"}
           variants={containerVariants}
         >
-          <motion.div className={styles.leftSection} variants={itemVariants}>
+          <div className={styles.leftSection}>
             <AgencyAnimation />
-          </motion.div>
-          <motion.div className={styles.rightSection} variants={itemVariants}>
+          </div>
+          <div className={styles.rightSection}>
             <AnimatedDescription />
             {/* <button className={styles.learnMoreButton}>Learn More</button> */}
-          </motion.div>
+          </div>
         </motion.div>
       </div>
       <div className={`${styles.section} ${styles["global-presence-section"]}`}>
@@ -489,27 +458,27 @@ export const Hero = () => {
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
             <p className={styles.countryName}>Switzerland</p>
-            <span className={styles.timeDisplay}>{switzerlandTime}</span>
+            <span className={styles.timeDisplay}>{times.switzerlandTime}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Dhaka</p>
             <p className={styles.countryName}>Bangladesh</p>
-            <span className={styles.timeDisplay}>{bangladeshTime}</span>
+            <span className={styles.timeDisplay}>{times.bangladeshTime}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Novi Sad</p>
             <p className={styles.countryName}>Serbia</p>
-            <span className={styles.timeDisplay}>{serbiaTime}</span>
+            <span className={styles.timeDisplay}>{times.serbiaTime}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Jakarta</p>
             <p className={styles.countryName}>Indonesia</p>
-            <span className={styles.timeDisplay}>{indonesiaTime}</span>
+            <span className={styles.timeDisplay}>{times.indonesiaTime}</span>
           </div>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Neuchatel</p>
             <p className={styles.countryName}>Switzerland</p>
-            <span className={styles.timeDisplay}>{switzerlandTime}</span>
+            <span className={styles.timeDisplay}>{times.switzerlandTime}</span>
           </div>
         </div>
         {/* <div
