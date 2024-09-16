@@ -20,7 +20,7 @@ import nextGenBgVideoMp4 from "/Background/NextGen.mp4";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import { useEffect, useRef, useState } from "react";
-import { delay, motion, useInView } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
 import unrealEngineVideo from "/Portfolio/Unreal-Engine.mp4";
 import norqainVideo from "/Portfolio/Norqain.mp4";
@@ -39,71 +39,27 @@ import { DateTime } from "luxon";
 import { ImgCarousel } from "../ImgCarousel/ImgCarousel";
 import lacoste from "/Portfolio/Mobile/Lacoste.jpg";
 import lacoste2 from "/Portfolio/Mobile/Lacoste-2.jpg";
-import lacoste3 from "/Portfolio/Mobile/Lacoste-3.jpg";
-import lacoste4 from "/Portfolio/Mobile/Lacoste-4.jpg";
 import lacoste5 from "/Portfolio/Mobile/Lacoste-5.jpg";
-import lacoste6 from "/Portfolio/Mobile/Lacoste-6.jpg";
-import lacoste7 from "/Portfolio/Mobile/Lacoste-7.jpg";
 import breitling from "/Portfolio/Mobile/Breitling.jpg";
-import breitling2 from "/Portfolio/Mobile/Breitling-2.jpg";
-import breitling3 from "/Portfolio/Mobile/Breitling-3.jpg";
-import challenger from "/Portfolio/Mobile/Challenger.png";
 import challenger2 from "/Portfolio/Mobile/Challenger-2.jpg";
-import challenger3 from "/Portfolio/Mobile/Challenger-3.png";
-import challenger4 from "/Portfolio/Mobile/Challenger-4.jpg";
 import feteALaMaison from "/Portfolio/Mobile/Fete-A-La-Maison.jpg";
-import feteALaMaison2 from "/Portfolio/Mobile/Fete-A-La-Maison-2.jpg";
 import laPierrette from "/Portfolio/Mobile/La-Pierrette.jpg";
 import laPierrette2 from "/Portfolio/Mobile/La-Pierrette-2.jpg";
-import laPierrette3 from "/Portfolio/Mobile/La-Pierrette-3.jpg";
-import laPierrette4 from "/Portfolio/Mobile/La-Pierrette-4.jpg";
 import louisMoinet from "/Portfolio/Mobile/Louis-Moinet.png";
-import louisMoinet2 from "/Portfolio/Mobile/Louis-Moinet-2.jpg";
-import metatribes from "/Portfolio/Mobile/Metatribes.jpg";
-import metatribesSamurai from "/Portfolio/Mobile/Metatribes-Samurai.jpg";
-import metatribesSamurai2 from "/Portfolio/Mobile/Metatribes-Samurai-2.jpg";
 import metatribesTouareg from "/Portfolio/Mobile/Metatribes-Touareg.jpg";
-import metatribesViking from "/Portfolio/Mobile/Metatribes-Viking.jpg";
-import metatribesViking2 from "/Portfolio/Mobile/Metatribes-Viking-2.jpg";
 import norqain from "/Portfolio/Mobile/Norqain.jpg";
 import norqain2 from "/Portfolio/Mobile/Norqain-2.jpg";
-import norqain3 from "/Portfolio/Mobile/Norqain-3.jpg";
 import norqain4 from "/Portfolio/Mobile/Norqain-4.jpg";
-import norqain5 from "/Portfolio/Mobile/Norqain-5.jpg";
-import norqain6 from "/Portfolio/Mobile/Norqain-6.jpg";
-import norqain7 from "/Portfolio/Mobile/Norqain-7.jpg";
-import norqain8 from "/Portfolio/Mobile/Norqain-8.jpg";
-import norqain9 from "/Portfolio/Mobile/Norqain-9.jpg";
-import norqain10 from "/Portfolio/Mobile/Norqain-10.jpg";
-import paulForrest from "/Portfolio/Mobile/Paul-Forrest.jpg";
 import paulForrest2 from "/Portfolio/Mobile/Paul-Forrest-2.jpg";
-import paulForrest3 from "/Portfolio/Mobile/Paul-Forrest-3.jpg";
 import paulForrest4 from "/Portfolio/Mobile/Paul-Forrest-4.jpg";
-import paulForrest5 from "/Portfolio/Mobile/Paul-Forrest-5.jpg";
 import swatch from "/Portfolio/Mobile/Swatch.jpg";
-import swatch2 from "/Portfolio/Mobile/Swatch-2.jpg";
-import swatch3 from "/Portfolio/Mobile/Swatch-3.jpg";
-import swatch4 from "/Portfolio/Mobile/Swatch-4.jpg";
-import swatch5 from "/Portfolio/Mobile/Swatch-5.jpg";
 import unrealEngine from "/Portfolio/Mobile/Unreal-Engine.jpg";
 import unrealEngine2 from "/Portfolio/Mobile/Unreal-Engine-2.jpg";
-import unrealEngine3 from "/Portfolio/Mobile/Unreal-Engine-3.jpg";
-import unrealEngine4 from "/Portfolio/Mobile/Unreal-Engine-4.jpg";
-import unrealEngine5 from "/Portfolio/Mobile/Unreal-Engine-5.jpg";
-import unrealEngine6 from "/Portfolio/Mobile/Unreal-Engine-6.jpg";
-import unrealEngine7 from "/Portfolio/Mobile/Unreal-Engine-7.jpg";
-import unrealEngine8 from "/Portfolio/Mobile/Unreal-Engine-8.jpg";
-import unrealEngine9 from "/Portfolio/Mobile/Unreal-Engine-9.jpg";
-import unrealEngine10 from "/Portfolio/Mobile/Unreal-Engine-10.jpg";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.7 });
-  /*   const globalRef = useRef(null);
-  const isGlobalInView = useInView(globalRef, { once: true, amount: 0.5 });
-  const premiumRef = useRef(null);
-  const isPremiumInView = useInView(premiumRef, { once: true, amount: 0.6 }); */
   const brandRef = useRef(null);
   const isBrandInView = useInView(brandRef, { once: true, amount: 0.7 });
   const nextGenRef = useRef(null);
@@ -111,42 +67,8 @@ export const Hero = () => {
   const carouselSectionRef = useRef(null);
   const carouselIsInView = useInView(carouselSectionRef, {
     once: false,
-    amount: 0.1, // Trigger when 10% of the element is visible
+    amount: 0.1,
   });
-
-  /* const countries = [
-    "Renens, Switzerland",
-    "Dhaka, Bangladesh",
-    "Novi Sad, Serbia",
-    "Jakarta, Indonesia",
-    "Neuchatel, Switzerland",
-  ];
-
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [isAnimating, setIsAnimating] = useState(false);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setIsAnimating(true);
-      setTimeout(() => {
-        setCurrentIndex((prevIndex) => (prevIndex + 1) % countries.length);
-        setIsAnimating(false);
-      }, 500); // Half of the transition duration
-    }, 3000);
-
-    return () => clearInterval(interval);
-  }, []); */
-
-  /* const handleSayHi = () => {
-    const to = "inquiries@blackcode.ch";
-    const subject = "Interested in your software solutions";
-
-    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=${encodeURIComponent(
-      to
-    )}&su=${encodeURIComponent(subject)}`;
-
-    window.open(gmailUrl, "_blank", "noopener,noreferrer");
-  }; */
 
   const email = "inquiries@blackcode.ch";
   const subject = "Interested in your software solutions";
@@ -174,30 +96,6 @@ export const Hero = () => {
       },
     },
   };
-
-  /* const premiumContainerVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
-        ease: "easeOut",
-      },
-    },
-  };
-
-  const globalContainerVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
-        ease: "easeOut",
-      },
-    },
-  }; */
 
   const containerVariants = {
     hidden: { opacity: 0, y: 20 },
@@ -244,11 +142,9 @@ export const Hero = () => {
   };
 
   useEffect(() => {
-    // Update time immediately and then every second
     updateTimes();
     const intervalId = setInterval(updateTimes, 1000);
 
-    // Clear the interval on component unmount
     return () => clearInterval(intervalId);
   });
 
@@ -301,8 +197,8 @@ export const Hero = () => {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setActiveIndex((prevIndex) => (prevIndex + 1) % 5); // 5 technologies
-    }, 2200); // Adjust timing as needed
+      setActiveIndex((prevIndex) => (prevIndex + 1) % 5);
+    }, 2200);
 
     return () => clearInterval(interval);
   }, []);
@@ -396,7 +292,6 @@ export const Hero = () => {
           </div>
           <div className={styles.rightSection}>
             <AnimatedDescription />
-            {/* <button className={styles.learnMoreButton}>Learn More</button> */}
           </div>
         </motion.div>
       </div>
@@ -409,22 +304,14 @@ export const Hero = () => {
           preload="auto"
           className={styles.globalPresenceBgVideo}
         >
-          {/* <source src={globalBgVideoWebm} type="video/webm"></source> */}
           <source src={globalBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
-        {/* <motion.div
-          ref={globalRef}
-          variants={globalContainerVariants}
-          initial="hidden"
-          animate={isGlobalInView ? "visible" : "hidden"}
-        > */}
         <div className={styles.wrapperGlobal}>
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
           >
             <video autoPlay muted loop playsInline>
-              {/* <source src={globalLettersBgVideoWebm} type="video/webm"></source> */}
               <source src={globalLettersBgVideoMp4} type="video/mp4"></source>
               Your browser does not support the video tag.
             </video>
@@ -452,8 +339,6 @@ export const Hero = () => {
             </clipPath>
           </svg>
         </div>
-        {/* </motion.div> */}
-
         <div className={styles.gridContainer}>
           <div className={styles.gridCell}>
             <p className={styles.cityName}>Renens</p>
@@ -481,21 +366,8 @@ export const Hero = () => {
             <span className={styles.timeDisplay}>{times.switzerlandTime}</span>
           </div>
         </div>
-        {/* <div
-          className={`${styles.animatedCountry} ${
-            isAnimating ? styles.animating : ""
-          }`}
-        >
-          {countries[currentIndex]}
-        </div> */}
       </div>
       <div className={styles.section}>
-        {/* <motion.div
-          ref={premiumRef}
-          variants={premiumContainerVariants}
-          initial="hidden"
-          animate={isPremiumInView ? "visible" : "hidden"}
-        > */}
         <div className={styles.wrapperPremium}>
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
@@ -504,18 +376,7 @@ export const Hero = () => {
               <source src={premiumBgVideoMp4} type="video/mp4"></source>
               Your browser does not support the video tag.
             </video>
-            {/* <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/hJ4Bz44nAjI?si=NGY7lEVenBTQrxQq&amp;controls=0&loop=1&autoplay=1&mute=1&playlist=hJ4Bz44nAjI"
-              title="YouTube video player"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe> */}
           </div>
-
           <svg className={styles.svgPremium}>
             <clipPath id="text-overlay-premium" className={styles.clipPremium}>
               <text
@@ -539,25 +400,6 @@ export const Hero = () => {
             </clipPath>
           </svg>
         </div>
-        {/* </motion.div> */}
-        {/* <Carousel
-          videos={firstCarouselVideos}
-          className={styles.firstCarousel}
-          carouselIsInView={carouselIsInView}
-        />
-        <Carousel
-          videos={secondCarouselVideos}
-          className={styles.secondCarousel}
-          startInMiddle={true}
-          startOffset={100}
-          direction="left" 
-          carouselIsInView={carouselIsInView}
-        />
-        <Carousel
-          videos={mobileThirdCarouselVideos}
-          className={styles.thirdCarousel}
-          carouselIsInView={carouselIsInView}
-        /> */}
         <ImgCarousel
           images={imagesCarousel}
           className={styles.firstImgCarousel}
@@ -589,7 +431,7 @@ export const Hero = () => {
           className={styles.secondCarousel}
           startInMiddle={true}
           startOffset={100}
-          direction="left" // Add this line to make it move left to right
+          direction="left"
           carouselIsInView={carouselIsInView}
         />
       </div>
@@ -603,7 +445,6 @@ export const Hero = () => {
           playsInline
           className={styles.backgroundVideo}
         >
-          {/* <source src={nextGenBgVideoWebm} type="video/webm"></source> */}
           <source src={nextGenBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
