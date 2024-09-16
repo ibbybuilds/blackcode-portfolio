@@ -20,7 +20,7 @@ import nextGenBgVideoMp4 from "/Background/NextGen.mp4";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import { useEffect, useRef, useState } from "react";
-import { motion, useInView } from "framer-motion";
+import { delay, motion, useInView } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
 import unrealEngineVideo from "/Portfolio/Unreal-Engine.mp4";
 import norqainVideo from "/Portfolio/Norqain.mp4";
@@ -114,12 +114,12 @@ export const Hero = () => {
     amount: 0.1, // Trigger when 10% of the element is visible
   });
 
-  const countries = [
+  /* const countries = [
     "Renens, Switzerland",
-    "New York, USA",
-    "Tokyo, Japan",
-    "London, UK",
-    "Sydney, Australia",
+    "Dhaka, Bangladesh",
+    "Novi Sad, Serbia",
+    "Jakarta, Indonesia",
+    "Neuchatel, Switzerland",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -135,7 +135,7 @@ export const Hero = () => {
     }, 3000);
 
     return () => clearInterval(interval);
-  }, []);
+  }, []); */
 
   /* const handleSayHi = () => {
     const to = "inquiries@blackcode.ch";
@@ -512,13 +512,13 @@ export const Hero = () => {
             <span className={styles.timeDisplay}>{switzerlandTime}</span>
           </div>
         </div>
-        <div
+        {/* <div
           className={`${styles.animatedCountry} ${
             isAnimating ? styles.animating : ""
           }`}
         >
           {countries[currentIndex]}
-        </div>
+        </div> */}
       </div>
       <div className={styles.section}>
         {/* <motion.div
@@ -532,11 +532,21 @@ export const Hero = () => {
             className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
           >
             <video autoPlay muted loop playsInline>
-              {/* <source src={premiumBgVideoWebm} type="video/webm"></source> */}
               <source src={premiumBgVideoMp4} type="video/mp4"></source>
               Your browser does not support the video tag.
             </video>
+            {/* <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/hJ4Bz44nAjI?si=NGY7lEVenBTQrxQq&amp;controls=0&loop=1&autoplay=1&mute=1&playlist=hJ4Bz44nAjI"
+              title="YouTube video player"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe> */}
           </div>
+
           <svg className={styles.svgPremium}>
             <clipPath id="text-overlay-premium" className={styles.clipPremium}>
               <text
