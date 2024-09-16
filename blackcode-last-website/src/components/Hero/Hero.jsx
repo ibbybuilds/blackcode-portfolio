@@ -226,7 +226,6 @@ export const Hero = () => {
         >
           <div className={styles.content}>
             <h1 className={styles.brandName}>b/ackcode_</h1>
-            <p className={styles.comingSoon}>COMING SOON</p>
           </div>
         </motion.div>
         <div className={styles.socialIcons}>
