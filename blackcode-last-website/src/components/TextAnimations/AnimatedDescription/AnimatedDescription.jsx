@@ -166,40 +166,43 @@ export default AnimatedDescription;
 import styles from "./AnimatedDescription.module.css";
 
 const AnimatedDescription = () => {
+  const email = "inquiries@blackcode.ch";
+  const subject = "Interested in your software solutions";
+  const mailtoLink = `mailto:${email}?subject=${encodeURIComponent(subject)}`;
+
   return (
-    <div className={styles.description}>
-      {/* <p>
-        We specialize in creating bespoke software solutions tailored to meet
-        the unique needs of luxury brands and enterprises. Our team of expert
-        developers and designers is dedicated to delivering excellence in every
-        project.
-      </p>
-      <p>
-        At b/ackcode, our mission is to elevate businesses through innovative,
-        high-quality software solutions that not only meet but exceed the
-        expectations of our high-end clients, blending Swiss precision with
-        global vision.
-      </p>
-      <p>
-        As a boutique agency with an international outlook, we infuse each
-        project with a unique blend of mastery and forward-thinking. Merging
-        cutting-edge solutions with careful execution, we elevate luxury brands
-        in the digital realm.
-      </p> */}
-      <p>
-        We specialize in creating bespoke software solutions tailored to meet
-        the unique needs of luxury brands and enterprises. Our team of expert
-        developers and designers is dedicated to delivering excellence in every
-        project. Our mission is to elevate businesses through innovative,
-        high-quality software solutions that drive success and growth.
-      </p>
-      <p>
-        <span>b/ackcode_</span> is dedicated to pushing the boundaries of
-        technology. Our team of talented professionals delivers customized
-        software solutions that not only meet but exceed the expectations of our
-        high-end clients.
-      </p>
-    </div>
+    <>
+      <div className={styles.description}>
+        {/* <p>
+      We specialize in creating bespoke software solutions tailored to meet
+      the unique needs of luxury brands and enterprises. Our team of expert
+      developers and designers is dedicated to delivering excellence in every
+      project. Our mission is to elevate businesses through innovative,
+      high-quality software solutions that drive success and growth.
+    </p>
+    <p>
+      <span>b/ackcode_</span> is dedicated to pushing the boundaries of
+      technology. Our team of talented professionals delivers customized
+      software solutions that not only meet but exceed the expectations of our
+      high-end clients.
+    </p> */}
+        <p>
+          We specialize in creating bespoke software solutions tailored to meet
+          the unique needs of luxury brands and enterprises across the globe.
+          Our mission is to elevate businesses to unprecedented heights of
+          success through innovative, premium software solutions.
+        </p>
+
+        <p>
+          At <span>b/ackcode_</span>, our team of expert developers and
+          designers leverages cutting-edge technologies, transforming complex
+          challenges into streamlined digital experiences.
+        </p>
+      </div>
+      <a className={styles["contact-btn"]} href={mailtoLink}>
+        Say Hi
+      </a>
+    </>
   );
 };
 

@@ -54,10 +54,6 @@ video {
 
 /* HERO SECTION */
 
-.blackcode-section {
-  flex-direction: column;
-}
-
 .backgroundVideo {
   position: absolute;
   top: 0;
@@ -171,6 +167,11 @@ video {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  background-color: black;
+  /* background-image: url("/Background/Global-bg-3.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-x: right; */
 }
 
 /* .section:nth-child(3) {
@@ -187,6 +188,7 @@ video {
 } */
 
 .globalPresenceBgVideo {
+  /* display: none; */
   position: absolute;
   top: 0;
   left: 0;
@@ -194,6 +196,7 @@ video {
   height: 100%;
   object-fit: cover;
   pointer-events: none;
+  opacity: 0.6;
 }
 
 .wrapperGlobal {
@@ -281,6 +284,10 @@ video {
   margin: 0 0 1.875rem 0;
 }
 
+.animatedCountry {
+  display: none;
+}
+
 /* PREMIUM CLIENTS SECTION */
 
 .section:nth-child(4) {
@@ -316,6 +323,16 @@ video {
 }
 
 .wrapperPremium video {
+  width: 100%;
+  height: 100%;
+  /* filter: brightness(0.9); */
+}
+
+/* .wrapperPremium .videoContainer {
+  display: none;
+} */
+
+.wrapperPremium iframe {
   width: 100%;
   height: 100%;
 }
@@ -435,13 +452,17 @@ video {
   z-index: 1;
 }
 
+.technologiesContainerMobile {
+  display: none;
+}
+
 .technology {
   font-family: "Inter Medium", sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
   font-size: 1.5rem;
-  color: #888;
+  color: #404040;
   transition: all 0.2s ease;
 }
 
@@ -481,6 +502,10 @@ video {
   flex-grow: 1;
 }
 
+.btnContainer a {
+  text-decoration: none;
+}
+
 .animated-button {
   font-family: "Poppins Bold", sans-serif;
   font-size: 6.25rem;
@@ -494,6 +519,12 @@ video {
   border-radius: 12.5rem;
   transition: all 0.1s ease;
   transition-delay: 0.1s;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .animated-button::before {
@@ -589,11 +620,14 @@ video {
   margin-right: 11rem;
 }
 
+.socialIcons2 a:nth-of-type(1) {
+  font-size: 1.5rem;
+}
+
 .email {
   position: absolute;
   top: -3.58rem;
   right: 0;
-  font-size: 1.5rem;
   font-family: "Inter Medium", sans-serif;
   text-decoration: underline;
   transition: color 0.2s ease;
@@ -750,9 +784,12 @@ video {
     margin-right: 9.68rem;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 1.32rem;
+  }
+
   .email {
     top: -3.15rem;
-    font-size: 1.32rem;
   }
 
   .socialIcons2 a {
@@ -876,9 +913,12 @@ video {
     margin-right: 7.7rem;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 1.05rem;
+  }
+
   .email {
     top: -2.5rem;
-    font-size: 1.05rem;
   }
 
   .socialIcons2 a {
@@ -1012,9 +1052,12 @@ video {
     margin-right: 7.26rem;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 0.99rem;
+  }
+
   .email {
     top: -2.36rem;
-    font-size: 0.99rem;
   }
 
   .socialIcons2 a {
@@ -1142,9 +1185,12 @@ video {
     margin-right: 6.6rem;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 0.9rem;
+  }
+
   .email {
     top: -2.15rem;
-    font-size: 0.9rem;
   }
 
   .socialIcons2 a {
@@ -1201,6 +1247,10 @@ video {
     z-index: 0;
   }
 
+  .section:nth-of-type(1) {
+    height: 100svh;
+  }
+
   /* .backgroundVideo {
     display: none;
   } */
@@ -1249,7 +1299,7 @@ video {
 
   .socialIcons {
     gap: 2.25rem;
-    margin-bottom: 120px;
+    margin-bottom: 4.938rem;
   }
 
   .socialIcons a {
@@ -1291,16 +1341,22 @@ video {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    /* background-image: url("/Background/Global-bg.png");
+    background-image: url("/Background/Global-bg-3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-x: right; */
   }
 
   .globalPresenceBgVideo {
+    /* display: none; */
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
     pointer-events: none;
+    opacity: 0.4;
   }
 
   .wrapperGlobal {
@@ -1341,7 +1397,7 @@ video {
   }
 
   .svgGlobal text {
-    font-size: 2.625rem;
+    font-size: 2.9rem;
   }
 
   .globalWord {
@@ -1362,7 +1418,7 @@ video {
     transform: translate(-50%, -50%);
     font-family: "Inter Medium", sans-serif;
     display: grid;
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(3, 1fr);
     gap: 3.275rem;
     height: 50%;
@@ -1372,10 +1428,10 @@ video {
     z-index: 10;
   }
 
-  .gridContainer div:nth-of-type(2),
+  /* .gridContainer div:nth-of-type(2),
   .gridContainer div:nth-of-type(4) {
     display: none;
-  }
+  } */
 
   .gridCell {
     /* padding: 1.5rem; */
@@ -1386,10 +1442,14 @@ video {
     text-wrap: nowrap;
   }
 
+  .gridCell:nth-of-type(5) {
+    transform: translateX(4.8rem);
+  }
+
   .cityName,
   .countryName,
   .timeDisplay {
-    font-size: 1.2rem;
+    font-size: 1.3rem;
     color: white;
   }
 
@@ -1399,6 +1459,30 @@ video {
   .countryName {
     margin: 0 0 1.075rem 0;
   }
+
+  .timeDisplay {
+    font-size: 1.1rem;
+  }
+
+  /* .animatedCountry {
+    font-family: "Inter Medium", sans-serif;
+    min-width: 300px;
+    display: inline;
+    z-index: 10;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+    text-align: center;
+    transition: opacity 1s ease, transform 1s ease;
+  }
+
+  .animating {
+    opacity: 0;
+    transform: translateX(-50%);
+  } */
 
   /* PREMIUM CLIENTS SECTION */
 
@@ -1434,17 +1518,18 @@ video {
   }
 
   .svgPremium text {
-    font-size: 2.625rem;
+    /* font-size: 2.625rem; */
+    font-size: 2.9rem;
   }
 
   .premiumWord {
     -webkit-transform: translateY(-15.375rem);
-    transform: translateY(-15.375rem);
+    transform: translateY(-13.375rem);
   }
 
   .clientsWord {
     -webkit-transform: translateY(-12.375rem);
-    transform: translateY(-12.375rem);
+    transform: translateY(-10.375rem);
   }
 
   .firstCarousel {
@@ -1462,15 +1547,15 @@ video {
   }
 
   .firstImgCarousel {
-    transform: translateY(32px);
+    transform: translateY(82px);
   }
 
   .secondImgCarousel {
-    transform: translateY(50px);
+    transform: translateY(98px);
   }
 
   .thirdImgCarousel {
-    transform: translateY(70px);
+    transform: translateY(116px);
   }
 
   /* NEXT GEN SECTION */
@@ -1531,9 +1616,7 @@ video {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 1.5rem;
-    color: #888;
-    transition: all 0.2s ease;
+    font-size: 1.2rem;
   }
 
   /* .technology:hover {
@@ -1547,7 +1630,7 @@ video {
   }
 
   .active {
-    color: white;
+    color: rgb(255, 255, 255);
     transform: scale(1.2);
   }
 
@@ -1677,11 +1760,14 @@ video {
     margin-right: 0;
   }
 
+  .socialIcons2 a:nth-of-type(1) {
+    font-size: 1.125rem;
+  }
+
   .email {
     position: absolute;
     top: -3.58rem;
     right: 2.25rem;
-    font-size: 1.125rem;
     font-family: "Inter Medium", sans-serif;
     text-decoration: underline;
     transition: color 0.2s ease;
