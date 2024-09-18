@@ -22,19 +22,32 @@ import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedD
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
-import unrealEngineVideo from "/Portfolio/Unreal-Engine.mp4";
-import norqainVideo from "/Portfolio/Norqain.mp4";
-import challengerVideo from "/Portfolio/Challenger.mp4";
-import feteALaMaisonVideo from "/Portfolio/Fete-A-La-Maison.mp4";
-import laPierretteVideo from "/Portfolio/La-Pierrette.mp4";
-import lacosteVideo from "/Portfolio/Lacoste.mp4";
-import louisMoinetVideo from "/Portfolio/Louis-Moinet.mp4";
-import metatribesSamuraiVideo from "/Portfolio/Metatribes-Samurai.mp4";
-import metatribesTouaregVideo from "/Portfolio/Metatribes-Touareg.mp4";
-import swatchVideo from "/Portfolio/Swatch.mp4";
-import metatribesVikingVideo from "/Portfolio/Metatribes-Viking.mp4";
-import paulForrestVideo from "/Portfolio/Paul-Forrest.mp4";
-import montbrillantVideo from "/Portfolio/Montbrillant.mp4";
+import unrealEngineVideo from "/Portfolio/Desktop/Unreal-Engine.mp4";
+import norqainVideo from "/Portfolio/Desktop/Norqain.mp4";
+import challengerVideo from "/Portfolio/Desktop/Challenger.mp4";
+import feteALaMaisonVideo from "/Portfolio/Desktop/Fete-A-La-Maison.mp4";
+import laPierretteVideo from "/Portfolio/Desktop/La-Pierrette.mp4";
+import lacosteVideo from "/Portfolio/Desktop/Lacoste.mp4";
+import louisMoinetVideo from "/Portfolio/Desktop/Louis-Moinet.mp4";
+import metatribesSamuraiVideo from "/Portfolio/Desktop/Metatribes-Samurai.mp4";
+import metatribesTouaregVideo from "/Portfolio/Desktop/Metatribes-Touareg.mp4";
+import swatchVideo from "/Portfolio/Desktop/Swatch.mp4";
+import metatribesVikingVideo from "/Portfolio/Desktop/Metatribes-Viking.mp4";
+import paulForrestVideo from "/Portfolio/Desktop/Paul-Forrest.mp4";
+import montbrillantVideo from "/Portfolio/Desktop/Montbrillant.mp4";
+import unrealEngineThumbnail from "/Portfolio/Desktop/Thumbnails/Unreal-Engine.jpg";
+import swatchThumbnail from "/Portfolio/Desktop/Thumbnails/Swatch.jpg";
+import paulForrestThumbnail from "/Portfolio/Desktop/Thumbnails/Paul-Forrest.jpg";
+import louisMoinetThumbnail from "/Portfolio/Desktop/Thumbnails/Louis-Moinet.jpg";
+import challengerThumbnail from "/Portfolio/Desktop/Thumbnails/Challenger.jpg";
+import norqainThumbnail from "/Portfolio/Desktop/Thumbnails/Norqain.jpg";
+import breitlingThumbnail from "/Portfolio/Desktop/Thumbnails/Breitling.jpg";
+import metatribesVikingThumbnail from "/Portfolio/Desktop/Thumbnails/Metatribes-Viking.jpg";
+import metatribesTouaregThumbnail from "/Portfolio/Desktop/Thumbnails/Metatribes-Touareg.jpg";
+import metatribesSamuraiThumbnail from "/Portfolio/Desktop/Thumbnails/Metatribes-Samurai.jpg";
+import laPierretteThumbnail from "/Portfolio/Desktop/Thumbnails/La-Pierrette.jpg";
+import lacosteThumbnail from "/Portfolio/Desktop/Thumbnails/Lacoste.jpg";
+import feteALaMaisonThumbnail from "/Portfolio/Desktop/Thumbnails/Fete-A-La-Maison.jpg";
 import { DateTime } from "luxon";
 import { ImgCarousel } from "../ImgCarousel/ImgCarousel";
 import lacoste from "/Portfolio/Mobile/Lacoste.jpg";
@@ -159,13 +172,32 @@ export const Hero = () => {
   ];
 
   const secondCarouselVideos = [
-    metatribesVikingVideo,
+    /* metatribesVikingVideo, */
     challengerVideo,
     metatribesTouaregVideo,
     laPierretteVideo,
     lacosteVideo,
     swatchVideo,
     paulForrestVideo,
+  ];
+
+  const firstCarouselPosters = [
+    metatribesSamuraiThumbnail,
+    norqainThumbnail,
+    unrealEngineThumbnail,
+    breitlingThumbnail,
+    feteALaMaisonThumbnail,
+    louisMoinetThumbnail,
+    metatribesVikingThumbnail,
+  ];
+
+  const secondCarouselPosters = [
+    challengerThumbnail,
+    metatribesTouaregThumbnail,
+    laPierretteThumbnail,
+    lacosteThumbnail,
+    swatchThumbnail,
+    paulForrestThumbnail,
   ];
 
   const imagesCarousel = [
@@ -422,11 +454,13 @@ export const Hero = () => {
       >
         <Carousel
           videos={firstCarouselVideos}
+          posters={firstCarouselPosters}
           className={styles.firstCarousel}
           carouselIsInView={carouselIsInView}
         />
         <Carousel
           videos={secondCarouselVideos}
+          posters={secondCarouselPosters}
           className={styles.secondCarousel}
           startInMiddle={true}
           startOffset={100}

@@ -2,10 +2,13 @@ import { useRef, useState, useEffect } from "react";
 import styles from "./Carousel.module.css";
 import { motion, useAnimation, useMotionValue } from "framer-motion";
 
-export const Carousel = ({ videos, className, direction = "right" }) => {
+export const Carousel = ({
+  videos,
+  posters,
+  className,
+  direction = "right",
+}) => {
   const itemsRef = useRef();
-  const videoRefs = useRef({});
-  const [loadedVideos, setLoadedVideos] = useState([]);
   const [containerWidth, setContainerWidth] = useState(0);
   const [contentWidth, setContentWidth] = useState(0);
   const [isVisible, setIsVisible] = useState(false);
@@ -14,42 +17,6 @@ export const Carousel = ({ videos, className, direction = "right" }) => {
   const controls = useAnimation();
 
   const scrollInterval = 50000;
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const video = entry.target;
-            const src = video.getAttribute("data-src");
-            if (src) {
-              video.src = src;
-              video.removeAttribute("data-src");
-              setLoadedVideos((prev) => [...prev, video.id]);
-            }
-            observer.unobserve(video);
-          }
-        });
-      },
-      { rootMargin: "100px" }
-    );
-
-    videos.forEach((_, index) => {
-      const video = videoRefs.current[index];
-      if (video) {
-        observer.observe(video);
-      }
-    });
-
-    return () => {
-      videos.forEach((_, index) => {
-        const video = videoRefs.current[index];
-        if (video) {
-          observer.unobserve(video);
-        }
-      });
-    };
-  }, [videos]);
 
   useEffect(() => {
     const carousel = itemsRef.current;
@@ -156,20 +123,15 @@ export const Carousel = ({ videos, className, direction = "right" }) => {
           >
             <video
               id={`video-${index}`}
-              ref={(el) => (videoRefs.current[index] = el)}
-              data-src={video}
+              src={video}
               autoPlay
               loop
               muted
               playsInline
               preload="auto"
               className={styles.video}
+              poster={posters[index]}
             />
-            {!loadedVideos.includes(`video-${index}`) && (
-              <div className={styles.videoPlaceholder}>
-                <div className={styles.spinner}></div>
-              </div>
-            )}
           </div>
         ))}
       </motion.div>
