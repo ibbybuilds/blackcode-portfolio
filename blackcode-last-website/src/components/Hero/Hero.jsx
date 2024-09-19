@@ -299,7 +299,7 @@ export const Hero = () => {
         </div>
       </div>
       <div
-        className={`${styles.section} ${styles.sticky} ${styles["blackcode-section"]}`}
+        className={`${styles.section} ${styles.sticky} ${styles["agency-section"]}`}
       >
         <video
           autoPlay
