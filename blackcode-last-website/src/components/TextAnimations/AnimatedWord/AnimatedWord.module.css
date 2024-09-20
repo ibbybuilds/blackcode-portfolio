@@ -16,28 +16,28 @@
   position: absolute;
 }
 
-/* Styles for screens up to 1919px wide */ /* 88% of original size */
+/* Styles for screens up to 1919px wide - 88% of original size */
 @media only screen and (min-width: 1536px) and (max-width: 1919px) {
   .word {
     font-size: 11.472rem;
   }
 }
 
-/* Styles for screens up to 1535px wide */ /* 70% of original size */
+/* Styles for screens up to 1535px wide - 70% of original size */
 @media only screen and (min-width: 1366px) and (max-width: 1535px) {
   .word {
     font-size: 9.1252rem;
   }
 }
 
-/* Styles for screens up to 1365px wide */ /* 66% of original size */
+/* Styles for screens up to 1365px wide - 66% of original size */
 @media only screen and (min-width: 896px) and (max-width: 1365px) {
   .word {
     font-size: 8.603rem;
   }
 }
 
-/* Styles for screens up to 895px wide */ /* 60% of original size */
+/* Styles for screens up to 895px wide - 60% of original size */
 @media only screen and (min-width: 667px) and (max-width: 895px) {
   .word {
     font-size: 7.822rem;
@@ -48,6 +48,6 @@
 
 @media only screen and (max-width: 768px) {
   .word {
-    font-size: 3.125rem;
+    font-size: 2.65625rem;
   }
 }

@@ -41,7 +41,7 @@
   font-weight: bold;
 }
 
-/* Styles for screens up to 1919px wide */ /* 88% of original size */
+/* Styles for screens up to 1919px wide - 88% of original size */
 @media only screen and (min-width: 1536px) and (max-width: 1919px) {
   .description {
     max-width: 43.824rem;
@@ -55,7 +55,7 @@
   }
 }
 
-/* Styles for screens up to 1535px wide */ /* 70% of original size */
+/* Styles for screens up to 1535px wide - 70% of original size */
 @media only screen and (min-width: 1366px) and (max-width: 1535px) {
   .description {
     max-width: 34.86rem;
@@ -69,7 +69,7 @@
   }
 }
 
-/* Styles for screens up to 1365px wide */ /* 66% of original size */
+/* Styles for screens up to 1365px wide - 66% of original size */
 @media only screen and (min-width: 896px) and (max-width: 1365px) {
   .description {
     max-width: 32.868rem;
@@ -96,7 +96,7 @@
   }
 }
 
-/* Styles for screens up to 895px wide */ /* 60% of original size */
+/* Styles for screens up to 895px wide - 60% of original size */
 @media only screen and (min-width: 667px) and (max-width: 895px) {
   .description {
     max-width: 30rem;
@@ -109,9 +109,11 @@
 @media only screen and (max-width: 768px) {
   .description {
     font-size: 1.125rem;
+    line-height: 1.5;
   }
 
   .contact-btn {
+    display: none;
     padding: 14px 32px;
     font-size: 18px;
     border-radius: 36px;
