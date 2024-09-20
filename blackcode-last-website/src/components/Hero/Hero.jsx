@@ -49,8 +49,6 @@ export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.7 });
-  const brandRef = useRef(null);
-  const isBrandInView = useInView(brandRef, { once: true, amount: 0.7 });
   const nextGenRef = useRef(null);
   const isNextGenInView = useInView(nextGenRef, { once: true, amount: 0.8 });
   const carouselSectionRef = useRef(null);
@@ -92,18 +90,6 @@ export const Hero = () => {
       y: 0,
       transition: {
         duration: 0.7,
-        ease: "easeOut",
-      },
-    },
-  };
-
-  const fadeInUpVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
         ease: "easeOut",
       },
     },
@@ -211,28 +197,21 @@ export const Hero = () => {
           <source src={blackcodeBgVideoMp4} type="video/mp4"></source>
           Your browser does not support the video tag.
         </video>
-        <motion.div
-          ref={brandRef}
-          variants={fadeInUpVariants}
-          initial="hidden"
-          animate={isBrandInView ? "visible" : "hidden"}
-        >
-          <div className={styles.content}>
-            <h1 className={styles.brandName}>
-              <ReactTyped
-                strings={["black", "b/ackcode"]}
-                typeSpeed={100}
-                backSpeed={50}
-                backDelay={10}
-                startDelay={300}
-                showCursor={true}
-                cursorChar="_"
-                smartBackspace={true}
-                loop={false}
-              />
-            </h1>
-          </div>
-        </motion.div>
+        <div className={styles.content}>
+          <h1 className={styles.brandName}>
+            <ReactTyped
+              strings={["black", "b/ackcode"]}
+              typeSpeed={100}
+              backSpeed={50}
+              backDelay={10}
+              startDelay={300}
+              showCursor={true}
+              cursorChar="_"
+              smartBackspace={true}
+              loop={false}
+            />
+          </h1>
+        </div>
         <div className={styles.socialIcons}>
           <a
             href="https://www.linkedin.com/company/b-ackcode-sa/mycompany/"
