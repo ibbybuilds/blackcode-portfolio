@@ -1,4 +1,3 @@
-import { Carousel } from "../Carousel/Carousel";
 import styles from "./Hero.module.css";
 import {
   FaLinkedin,
@@ -11,63 +10,40 @@ import { FaXTwitter } from "react-icons/fa6";
 import { SiPlaycanvas } from "react-icons/si";
 import { SiThreedotjs, SiUnrealengine, SiTensorflow } from "react-icons/si";
 import blackcodeBgImg from "../../assets/1st_Section_Background.jpg";
-import blackcodeBgVideoMp4 from "/Background/Blackcode.mp4";
-import agencyBgVideoMp4 from "/Background/Agency.mp4";
-import globalBgVideoMp4 from "/Background/Global.mp4";
-import globalLettersBgVideoMp4 from "/Background/GlobalLetters.mp4";
-import premiumBgVideoMp4 from "/Background/PremiumLetters.mp4";
-import nextGenBgVideoMp4 from "/Background/NextGen.mp4";
+import blackcodeBgVideoMp4 from "../../assets/Background/Blackcode.mp4";
+import agencyBgVideoMp4 from "../../assets/Background/Agency.mp4";
+import globalBgVideoMp4 from "../../assets/Background/Global.mp4";
+import globalLettersBgVideoMp4 from "../../assets/Background/GlobalLetters.mp4";
+import premiumBgVideoMp4 from "../../assets/Background/PremiumLetters.mp4";
+import nextGenBgVideoMp4 from "../../assets/Background/NextGen.mp4";
 import AnimatedWord from "../TextAnimations/AnimatedWord/AnimatedWord";
 import AnimatedDescription from "../TextAnimations/AnimatedDescription/AnimatedDescription";
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import AgencyAnimation from "../TextAnimations/AgencyAnimation/AgencyAnimation";
-import unrealEngineVideo from "/Portfolio/Desktop/Unreal-Engine.mp4";
-import norqainVideo from "/Portfolio/Desktop/Norqain.mp4";
-import challengerVideo from "/Portfolio/Desktop/Challenger.mp4";
-import feteALaMaisonVideo from "/Portfolio/Desktop/Fete-A-La-Maison.mp4";
-import laPierretteVideo from "/Portfolio/Desktop/La-Pierrette.mp4";
-import lacosteVideo from "/Portfolio/Desktop/Lacoste.mp4";
-import louisMoinetVideo from "/Portfolio/Desktop/Louis-Moinet.mp4";
-import metatribesSamuraiVideo from "/Portfolio/Desktop/Metatribes-Samurai.mp4";
-import metatribesTouaregVideo from "/Portfolio/Desktop/Metatribes-Touareg.mp4";
-import swatchVideo from "/Portfolio/Desktop/Swatch.mp4";
-import metatribesVikingVideo from "/Portfolio/Desktop/Metatribes-Viking.mp4";
-import paulForrestVideo from "/Portfolio/Desktop/Paul-Forrest.mp4";
-import montbrillantVideo from "/Portfolio/Desktop/Montbrillant.mp4";
-import unrealEngineThumbnail from "/Portfolio/Desktop/Thumbnails/Unreal-Engine.jpg";
-import swatchThumbnail from "/Portfolio/Desktop/Thumbnails/Swatch.jpg";
-import paulForrestThumbnail from "/Portfolio/Desktop/Thumbnails/Paul-Forrest.jpg";
-import louisMoinetThumbnail from "/Portfolio/Desktop/Thumbnails/Louis-Moinet.jpg";
-import challengerThumbnail from "/Portfolio/Desktop/Thumbnails/Challenger.jpg";
-import norqainThumbnail from "/Portfolio/Desktop/Thumbnails/Norqain.jpg";
-import breitlingThumbnail from "/Portfolio/Desktop/Thumbnails/Breitling.jpg";
-import metatribesVikingThumbnail from "/Portfolio/Desktop/Thumbnails/Metatribes-Viking.jpg";
-import metatribesTouaregThumbnail from "/Portfolio/Desktop/Thumbnails/Metatribes-Touareg.jpg";
-import metatribesSamuraiThumbnail from "/Portfolio/Desktop/Thumbnails/Metatribes-Samurai.jpg";
-import laPierretteThumbnail from "/Portfolio/Desktop/Thumbnails/La-Pierrette.jpg";
-import lacosteThumbnail from "/Portfolio/Desktop/Thumbnails/Lacoste.jpg";
-import feteALaMaisonThumbnail from "/Portfolio/Desktop/Thumbnails/Fete-A-La-Maison.jpg";
 import { DateTime } from "luxon";
 import { ImgCarousel } from "../ImgCarousel/ImgCarousel";
-import lacoste from "/Portfolio/Mobile/Lacoste.jpg";
-import lacoste2 from "/Portfolio/Mobile/Lacoste-2.jpg";
-import lacoste5 from "/Portfolio/Mobile/Lacoste-5.jpg";
-import breitling from "/Portfolio/Mobile/Breitling.jpg";
-import challenger2 from "/Portfolio/Mobile/Challenger-2.jpg";
-import feteALaMaison from "/Portfolio/Mobile/Fete-A-La-Maison.jpg";
-import laPierrette from "/Portfolio/Mobile/La-Pierrette.jpg";
-import laPierrette2 from "/Portfolio/Mobile/La-Pierrette-2.jpg";
-import louisMoinet from "/Portfolio/Mobile/Louis-Moinet.png";
-import metatribesTouareg from "/Portfolio/Mobile/Metatribes-Touareg.jpg";
-import norqain from "/Portfolio/Mobile/Norqain.jpg";
-import norqain2 from "/Portfolio/Mobile/Norqain-2.jpg";
-import norqain4 from "/Portfolio/Mobile/Norqain-4.jpg";
-import paulForrest2 from "/Portfolio/Mobile/Paul-Forrest-2.jpg";
-import paulForrest4 from "/Portfolio/Mobile/Paul-Forrest-4.jpg";
-import swatch from "/Portfolio/Mobile/Swatch.jpg";
-import unrealEngine from "/Portfolio/Mobile/Unreal-Engine.jpg";
-import unrealEngine2 from "/Portfolio/Mobile/Unreal-Engine-2.jpg";
+import lacoste from "../../assets/Portfolio/Mobile/Lacoste.jpg";
+import lacoste2 from "../../assets/Portfolio/Mobile/Lacoste-2.jpg";
+import lacoste5 from "../../assets/Portfolio/Mobile/Lacoste-5.jpg";
+import breitling from "../../assets/Portfolio/Mobile/Breitling.jpg";
+import challenger2 from "../../assets/Portfolio/Mobile/Challenger-2.jpg";
+import feteALaMaison from "../../assets/Portfolio/Mobile/Fete-A-La-Maison.jpg";
+import laPierrette from "../../assets/Portfolio/Mobile/La-Pierrette.jpg";
+import laPierrette2 from "../../assets/Portfolio/Mobile/La-Pierrette-2.jpg";
+import louisMoinet from "../../assets/Portfolio/Mobile/Louis-Moinet.png";
+import metatribes from "../../assets/Portfolio/Mobile/Metatribes.jpg";
+import metatribesTouareg from "../../assets/Portfolio/Mobile/Metatribes-Touareg.jpg";
+import norqain from "../../assets/Portfolio/Mobile/Norqain.jpg";
+import norqain2 from "../../assets/Portfolio/Mobile/Norqain-2.jpg";
+import norqain4 from "../../assets/Portfolio/Mobile/Norqain-4.jpg";
+import paulForrest2 from "../../assets/Portfolio/Mobile/Paul-Forrest-2.jpg";
+import paulForrest4 from "../../assets/Portfolio/Mobile/Paul-Forrest-4.jpg";
+import swatch from "../../assets/Portfolio/Mobile/Swatch.jpg";
+import unrealEngine2 from "../../assets/Portfolio/Mobile/Unreal-Engine-2.jpg";
+import useIsMobile from "../../hooks/useIsMobile";
+import { Portfolio } from "../Portfolio/Portfolio";
+import { ReactTyped } from "react-typed";
 
 export const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -82,6 +58,29 @@ export const Hero = () => {
     once: false,
     amount: 0.1,
   });
+  const isMobile = useIsMobile();
+  const technologies = [
+    { icon: SiThreedotjs, name: "three.js" },
+    { icon: SiUnrealengine, name: "Unreal Engine 5" },
+    { icon: SiTensorflow, name: "TensorFlow" },
+    { icon: SiPlaycanvas, name: "PlayCanvas" },
+    { icon: FaUnity, name: "Unity" },
+  ];
+
+  const [items, setItems] = useState(technologies);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setItems((prevItems) => {
+        const newItems = [...prevItems];
+        const lastItem = newItems.pop();
+        newItems.unshift(lastItem);
+        return newItems;
+      });
+    }, 2000);
+
+    return () => clearInterval(interval);
+  }, []);
 
   const email = "inquiries@blackcode.ch";
   const subject = "Interested in your software solutions";
@@ -159,51 +158,12 @@ export const Hero = () => {
     const intervalId = setInterval(updateTimes, 1000);
 
     return () => clearInterval(intervalId);
-  });
-
-  const firstCarouselVideos = [
-    metatribesSamuraiVideo,
-    norqainVideo,
-    unrealEngineVideo,
-    montbrillantVideo,
-    feteALaMaisonVideo,
-    louisMoinetVideo,
-    metatribesVikingVideo,
-  ];
-
-  const secondCarouselVideos = [
-    /* metatribesVikingVideo, */
-    challengerVideo,
-    metatribesTouaregVideo,
-    laPierretteVideo,
-    lacosteVideo,
-    swatchVideo,
-    paulForrestVideo,
-  ];
-
-  const firstCarouselPosters = [
-    metatribesSamuraiThumbnail,
-    norqainThumbnail,
-    unrealEngineThumbnail,
-    breitlingThumbnail,
-    feteALaMaisonThumbnail,
-    louisMoinetThumbnail,
-    metatribesVikingThumbnail,
-  ];
-
-  const secondCarouselPosters = [
-    challengerThumbnail,
-    metatribesTouaregThumbnail,
-    laPierretteThumbnail,
-    lacosteThumbnail,
-    swatchThumbnail,
-    paulForrestThumbnail,
-  ];
+  }, []);
 
   const imagesCarousel = [
     challenger2,
     lacoste2,
-    unrealEngine,
+    metatribes,
     laPierrette,
     paulForrest2,
     louisMoinet,
@@ -244,6 +204,7 @@ export const Hero = () => {
           muted
           playsInline
           preload="auto"
+          disablePictureInPicture
           className={styles.backgroundVideo}
           poster={blackcodeBgImg}
         >
@@ -257,7 +218,19 @@ export const Hero = () => {
           animate={isBrandInView ? "visible" : "hidden"}
         >
           <div className={styles.content}>
-            <h1 className={styles.brandName}>b/ackcode_</h1>
+            <h1 className={styles.brandName}>
+              <ReactTyped
+                strings={["black", "b/ackcode"]}
+                typeSpeed={100}
+                backSpeed={50}
+                backDelay={10}
+                startDelay={300}
+                showCursor={true}
+                cursorChar="_"
+                smartBackspace={true}
+                loop={false}
+              />
+            </h1>
           </div>
         </motion.div>
         <div className={styles.socialIcons}>
@@ -306,6 +279,8 @@ export const Hero = () => {
           loop
           muted
           playsInline
+          preload="auto"
+          disablePictureInPicture
           className={styles.backgroundVideo}
         >
           <source src={agencyBgVideoMp4} type="video/mp4"></source>
@@ -333,6 +308,7 @@ export const Hero = () => {
           muted
           playsInline
           preload="auto"
+          disablePictureInPicture
           className={styles.globalPresenceBgVideo}
         >
           <source src={globalBgVideoMp4} type="video/mp4"></source>
@@ -342,7 +318,14 @@ export const Hero = () => {
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-global"]}`}
           >
-            <video autoPlay muted loop playsInline>
+            <video
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              disablePictureInPicture
+            >
               <source src={globalLettersBgVideoMp4} type="video/mp4"></source>
               Your browser does not support the video tag.
             </video>
@@ -403,7 +386,14 @@ export const Hero = () => {
           <div
             className={`${styles.videoContainer} ${styles["clipped-video-premium"]}`}
           >
-            <video autoPlay muted loop playsInline>
+            <video
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              disablePictureInPicture
+            >
               <source src={premiumBgVideoMp4} type="video/mp4"></source>
               Your browser does not support the video tag.
             </video>
@@ -431,51 +421,47 @@ export const Hero = () => {
             </clipPath>
           </svg>
         </div>
-        <ImgCarousel
-          images={imagesCarousel}
-          className={styles.firstImgCarousel}
-          carouselIsInView={carouselIsInView}
-        />
-        <ImgCarousel
-          images={imagesCarousel2}
-          className={styles.secondImgCarousel}
-          carouselIsInView={carouselIsInView}
-          direction="left"
-        />
-        <ImgCarousel
-          images={imagesCarousel3}
-          className={styles.thirdImgCarousel}
-          carouselIsInView={carouselIsInView}
-        />
       </div>
       <div
-        ref={carouselSectionRef}
+        /* ref={carouselSectionRef} */
         className={`${styles.section} ${styles.sticky} ${styles["brands-carousel-section"]}`}
       >
-        <Carousel
-          videos={firstCarouselVideos}
-          posters={firstCarouselPosters}
-          className={styles.firstCarousel}
-          carouselIsInView={carouselIsInView}
-        />
-        <Carousel
-          videos={secondCarouselVideos}
-          posters={secondCarouselPosters}
-          className={styles.secondCarousel}
-          startInMiddle={true}
-          startOffset={100}
-          direction="left"
-          carouselIsInView={carouselIsInView}
-        />
+        {!isMobile && (
+          <>
+            <Portfolio />
+          </>
+        )}
+        {isMobile && (
+          <>
+            <ImgCarousel
+              images={imagesCarousel}
+              className={styles.firstImgCarousel}
+              carouselIsInView={carouselIsInView}
+            />
+            <ImgCarousel
+              images={imagesCarousel2}
+              className={styles.secondImgCarousel}
+              carouselIsInView={carouselIsInView}
+              direction="left"
+            />
+            <ImgCarousel
+              images={imagesCarousel3}
+              className={styles.thirdImgCarousel}
+              carouselIsInView={carouselIsInView}
+            />
+          </>
+        )}
       </div>
       <div
         className={`${styles.section} ${styles.sticky} ${styles.nextGenSection}`}
       >
         <video
           autoPlay
-          loop
           muted
+          loop
           playsInline
+          preload="auto"
+          disablePictureInPicture
           className={styles.backgroundVideo}
         >
           <source src={nextGenBgVideoMp4} type="video/mp4"></source>
@@ -538,6 +524,19 @@ export const Hero = () => {
             <FaUnity className={styles.techIcon} />
             <span>Unity</span>
           </div>
+        </div>
+        <div className={styles.technologiesContainerMobile}>
+          {items.map((tech, index) => (
+            <div
+              key={tech.name}
+              className={`${styles.technology} ${
+                styles[`technology${index + 1}`]
+              }`}
+            >
+              <tech.icon className={styles.techIcon} />
+              <span>{tech.name}</span>
+            </div>
+          ))}
         </div>
       </div>
       <div className={`${styles.section} ${styles.sticky} ${styles.last}`}>

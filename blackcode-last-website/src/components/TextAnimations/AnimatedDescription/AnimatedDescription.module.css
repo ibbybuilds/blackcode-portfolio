@@ -109,9 +109,11 @@
 @media only screen and (max-width: 768px) {
   .description {
     font-size: 1.125rem;
+    line-height: 1.5;
   }
 
   .contact-btn {
+    display: none;
     padding: 14px 32px;
     font-size: 18px;
     border-radius: 36px;
